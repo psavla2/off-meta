@@ -74,8 +74,8 @@ export default function PrivacyPage() {
           To make rarity scoring work, we record aggregate pick counts per prompt and anonymous run totals (LP and rank) for daily score distributions. Typed guesses may be logged anonymously so we can improve typo matching and aliases. If you voluntarily click &ldquo;This should count&rdquo; or submit a question idea, we store the submitted text for review.
         </PolicySection>
 
-        <PolicySection title="5. No Ads or Third-Party Trackers">
-          We do not sell your data, run behavioral advertising networks, or embed cross-site tracking pixels.
+        <PolicySection title="5. Privacy-Friendly Analytics &amp; No Ads">
+          We do not sell your data, run behavioral advertising networks, or embed cross-site tracking pixels. We use cookie-less Vercel Web Analytics and Speed Insights to measure aggregate page views and page load performance without storing personal identifiers.
         </PolicySection>
 
         <PolicySection title="6. Clearing Your Data">

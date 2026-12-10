@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SettingsSync } from "@/components/SettingsSync";
 import { getSiteUrl } from "@/lib/site";
 
@@ -97,6 +99,8 @@ export default function RootLayout({
       <body className="min-h-dvh flex flex-col">
         <SettingsSync />
         {children}
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
