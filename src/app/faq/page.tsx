@@ -1,12 +1,13 @@
-"use client";
-
-import { useState } from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
+import { FaqAccordion, type FaqItem } from "@/components/faq/FaqAccordion";
 
-interface FaqItem {
-  question: string;
-  answer: string;
-}
+export const metadata: Metadata = {
+  title: "FAQ — How Off-Meta Works",
+  description:
+    "Learn how Off-Meta's League of Legends rare-answer scoring, Daily vs Unlimited modes, typo confirmation, and answer reporting work.",
+  alternates: { canonical: "/faq" },
+};
 
 const FAQ_ITEMS: FaqItem[] = [
   {
@@ -22,22 +23,22 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "What happens if I misspell an answer?",
     answer:
-      "Off-Meta includes lenient typo detection. If your guess is a close misspelling of a valid answer, the game asks \"Did you mean <answer>?\" so you can press Enter or click Yes to confirm it — without penalizing you or showing a hint dropdown while you type.",
+      'Off-Meta includes lenient typo detection. If your guess is a close misspelling of a valid answer, the game asks "Did you mean <answer>?" so you can press Enter or click Yes to confirm it — without penalizing you or showing a hint dropdown while you type.',
   },
   {
     question: "What if I think my rejected guess should have counted?",
     answer:
-      "At the end of your run, expand any prompt in the Breakdown panel. Any guesses that weren't accepted are listed with a \"This should count\" button. Clicking it submits the prompt and guess to our review queue so we can add missing aliases or fix edge cases.",
+      'At the end of your run, expand any prompt in the Breakdown panel. Any guesses that weren\'t accepted are listed with a "This should count" button. Clicking it submits the prompt and guess to our review queue so we can add missing aliases or fix edge cases.',
   },
   {
     question: "What is the difference between Daily and Unlimited mode?",
     answer:
-      "Daily mode gives everyone the exact same 7 prompts for the day, tracks your daily streak, and compares your LP against other players who finished today's puzzle. Daily resets at midnight local time. Unlimited mode deals 7 random prompts so you can keep playing as many runs as you want.",
+      "Daily mode gives everyone the exact same 7 prompts for the day, tracks your daily streak, and compares your LP against other players who finished today's puzzle. Daily resets at 00:00 UTC. Unlimited mode deals 7 random prompts so you can keep playing as many runs as you want.",
   },
   {
     question: "Can I suggest a new trivia prompt?",
     answer:
-      "Yes! At the bottom of the end-screen Breakdown panel, open \"Got an idea for a question?\" to send us a prompt idea along with optional example answers.",
+      'Yes! At the bottom of the end-screen Breakdown panel, open "Got an idea for a question?" to send us a prompt idea along with optional example answers.',
   },
   {
     question: "Are there accessibility or low-power display options?",
@@ -51,11 +52,27 @@ const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
-export default function FaqPage() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+const FAQ_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQ_ITEMS.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
+    },
+  })),
+};
 
+export default function FaqPage() {
   return (
     <main className="min-h-dvh flex flex-col px-6 py-10 max-w-2xl mx-auto w-full">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD) }}
+      />
+
       {/* Top nav */}
       <div className="mb-8">
         <Link
@@ -88,50 +105,8 @@ export default function FaqPage() {
         </p>
       </div>
 
-      {/* Accordion */}
-      <div className="space-y-2.5">
-        {FAQ_ITEMS.map((item, i) => {
-          const isOpen = openIndex === i;
-          return (
-            <div
-              key={item.question}
-              className="rounded-xl border border-card-border bg-card/70 overflow-hidden"
-            >
-              <button
-                type="button"
-                onClick={() => setOpenIndex(isOpen ? null : i)}
-                aria-expanded={isOpen}
-                className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left hover:bg-white/[0.03] transition-colors cursor-pointer"
-              >
-                <span className="text-sm sm:text-base font-semibold text-foreground">
-                  {item.question}
-                </span>
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 12 12"
-                  className={`shrink-0 text-muted transition-transform duration-200 ${
-                    isOpen ? "rotate-180" : ""
-                  }`}
-                >
-                  <path
-                    d="M3 4.5l3 3 3-3"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                    fill="none"
-                    strokeLinecap="round"
-                  />
-                </svg>
-              </button>
-              {isOpen && (
-                <div className="px-5 pb-4 pt-0 text-sm text-muted leading-relaxed border-t border-white/[0.05]">
-                  <p className="pt-3">{item.answer}</p>
-                </div>
-              )}
-            </div>
-          );
-        })}
-      </div>
+      {/* Interactive accordion (all answers rendered in HTML for SEO/GEO crawlers) */}
+      <FaqAccordion items={FAQ_ITEMS} />
 
       {/* Quick link to settings */}
       <div className="mt-8 rounded-xl border border-accent/30 bg-accent/5 px-5 py-4 flex flex-wrap items-center justify-between gap-3">

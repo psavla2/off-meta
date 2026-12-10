@@ -1,16 +1,55 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { SettingsSync } from "@/components/SettingsSync";
+import { getSiteUrl } from "@/lib/site";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://offmeta.gg"),
-  title: "Off-Meta — Rare Answer Trivia",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Off-Meta — Daily League of Legends Rare-Answer Trivia",
+    template: "%s | Off-Meta",
+  },
   description:
-    "How well do you really know League of Legends? Score higher for answers nobody else thinks of.",
+    "Seven League of Legends prompts a day, 25 seconds each. Popular answers score Iron; rare off-meta answers climb to Challenger. Free browser trivia — no login required.",
+  keywords: [
+    "League of Legends trivia",
+    "LoL daily game",
+    "League Wordle",
+    "LoLdle alternative",
+    "rare answer trivia",
+    "League of Legends quiz",
+    "LoL esports trivia",
+    "Off-Meta",
+  ],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Off-Meta — Rare Answer Trivia",
-    description: "Score higher for answers nobody else thinks of.",
+    title: "Off-Meta — Daily League of Legends Rare-Answer Trivia",
+    description:
+      "Seven League prompts a day. Popular answers score Iron. Pick what nobody else would.",
+    url: siteUrl,
+    siteName: "Off-Meta",
     type: "website",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Off-Meta — Daily League of Legends Rare-Answer Trivia",
+    description:
+      "Seven League prompts a day. Popular answers score Iron. Pick what nobody else would.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 
@@ -22,6 +61,26 @@ export const viewport: Viewport = {
   themeColor: "#0a1628",
 };
 
+const APP_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  name: "Off-Meta",
+  url: siteUrl,
+  description:
+    "Free daily League of Legends rare-answer trivia game in the browser. Seven prompts a day, 25 seconds each — rarer answers score higher LP from Iron (+5 LP) up to Challenger (+100 LP).",
+  genre: ["Trivia", "Puzzle", "Daily Game"],
+  gamePlatform: ["Web Browser"],
+  applicationCategory: "GameApplication",
+  operatingSystem: "Any",
+  playMode: "SinglePlayer",
+  isAccessibleForFree: true,
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "USD",
+  },
+};
+
 export default function RootLayout({
   children,
 }: {
@@ -29,6 +88,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(APP_JSON_LD) }}
+        />
+      </head>
       <body className="min-h-dvh flex flex-col">
         <SettingsSync />
         {children}
