@@ -1,0 +1,25 @@
+{
+  "id": "league",
+  "title": "League of Legends",
+  "tierNames": {
+    "iron": "Iron",
+    "silver": "Silver",
+    "gold": "Gold",
+    "diamond": "Diamond",
+    "master": "Master",
+    "challenger": "Challenger"
+  },
+  "palette": {
+    "bg": "#0a1628",
+    "cardBg": "#0f2035",
+    "accent": "#c8aa6e",
+    "accentSecondary": "#0ac8b9",
+    "text": "#f0e6d2",
+    "textMuted": "#a09b8c"
+  },
+  "background": "summoners-rift",
+  "spritesheet": {
+    "src": "/sprites/champions.png",
+    "mapSrc": "/sprites/sprite-map.json"
+  }
+}

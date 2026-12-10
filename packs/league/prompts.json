@@ -1,0 +1,732 @@
+[
+  {
+    "id": "ionia-champions",
+    "text": "Name a champion from Ionia",
+    "filter": {
+      "faction": "ionia"
+    },
+    "fameOverrides": {
+      "Lillia": 5
+    }
+  },
+  {
+    "id": "noxus-champions",
+    "text": "Name a champion from Noxus",
+    "filter": {
+      "faction": "noxus"
+    },
+    "fameOverrides": {
+      "Kled": 5
+    }
+  },
+  {
+    "id": "demacia-champions",
+    "text": "Name a champion from Demacia",
+    "filter": {
+      "faction": "demacia"
+    }
+  },
+  {
+    "id": "freljord-champions",
+    "text": "Name a champion from the Freljord",
+    "filter": {
+      "faction": "freljord"
+    }
+  },
+  {
+    "id": "shadow-isles-champions",
+    "text": "Name a champion from the Shadow Isles",
+    "filter": {
+      "faction": "shadow-isles"
+    }
+  },
+  {
+    "id": "bilgewater-champions",
+    "text": "Name a champion from Bilgewater",
+    "filter": {
+      "faction": "bilgewater"
+    }
+  },
+  {
+    "id": "piltover-zaun-champions",
+    "text": "Name a champion from Piltover or Zaun",
+    "filter": {
+      "faction": [
+        "piltover",
+        "zaun"
+      ]
+    },
+    "fameOverrides": {
+      "Twitch": 5,
+      "Urgot": 5,
+      "Zeri": 5
+    }
+  },
+  {
+    "id": "shurima-champions",
+    "text": "Name a champion from Shurima",
+    "filter": {
+      "faction": "shurima"
+    },
+    "fameOverrides": {
+      "K'Sante": 5
+    }
+  },
+  {
+    "id": "champion-void",
+    "text": "Name a champion from the Void",
+    "filter": {
+      "faction": "void"
+    }
+  },
+  {
+    "id": "adc-champions",
+    "text": "Name a champion commonly played as ADC",
+    "filter": {
+      "position": "BOTTOM"
+    },
+    "fameOverrides": {
+      "Twitch": 5
+    }
+  },
+  {
+    "id": "support-champions",
+    "text": "Name a champion commonly played as support",
+    "filter": {
+      "position": "SUPPORT"
+    },
+    "fameOverrides": {
+      "Milio": 5,
+      "Rell": 5,
+      "Renata Glasc": 5
+    }
+  },
+  {
+    "id": "jungle-champions",
+    "text": "Name a champion commonly played as jungler",
+    "filter": {
+      "position": "JUNGLE"
+    },
+    "fameOverrides": {
+      "Bel'Veth": 5,
+      "Fiddlesticks": 5,
+      "Ivern": 5,
+      "Lillia": 5,
+      "Udyr": 5
+    }
+  },
+  {
+    "id": "champion-manaless",
+    "text": "Name a champion that doesn't use mana",
+    "filter": {
+      "resourceNot": "MANA"
+    },
+    "fameOverrides": {
+      "Kled": 5
+    }
+  },
+  {
+    "id": "champion-released-recent",
+    "text": "Name a champion released in 2023 or later",
+    "filter": {
+      "releasedBetween": [
+        "2023-01-01",
+        "2026-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Milio": 5
+    }
+  },
+  {
+    "id": "stealth-champions",
+    "text": "Name a champion with stealth or invisibility",
+    "filter": {
+      "tag": "stealth"
+    },
+    "fameOverrides": {
+      "Twitch": 2,
+      "Aurora": 6
+    }
+  },
+  {
+    "id": "champion-with-hook",
+    "text": "Name a champion with a hook ability",
+    "filter": {
+      "tag": "hook"
+    },
+    "fameOverrides": {
+      "Kled": 5
+    }
+  },
+  {
+    "id": "champion-dash-ability",
+    "text": "Name a champion with a dash or blink ability",
+    "filter": {
+      "tag": "dash"
+    }
+  },
+  {
+    "id": "champion-shield",
+    "text": "Name a champion that can shield allies",
+    "filter": {
+      "tag": "shield-allies"
+    },
+    "fameOverrides": {
+      "Ivern": 5,
+      "Milio": 5
+    }
+  },
+  {
+    "id": "champion-revive",
+    "text": "Name a champion with a revive or resurrection mechanic",
+    "filter": {
+      "tag": "revive"
+    }
+  },
+  {
+    "id": "champion-execute",
+    "text": "Name a champion with an execute ability",
+    "filter": {
+      "tag": "execute"
+    }
+  },
+  {
+    "id": "champion-pet",
+    "text": "Name a champion that summons a pet or minion",
+    "filter": {
+      "tag": "pet-summon"
+    },
+    "fameOverrides": {
+      "Ivern": 5,
+      "Yorick": 5
+    }
+  },
+  {
+    "id": "champion-healing",
+    "text": "Name a champion known for healing",
+    "filter": {
+      "tag": "healing"
+    }
+  },
+  {
+    "id": "champion-cc-ult",
+    "text": "Name a champion whose ultimate is a crowd control ability",
+    "filter": {
+      "tag": "cc-ult"
+    }
+  },
+  {
+    "id": "champion-with-wall",
+    "text": "Name a champion that creates terrain or a wall",
+    "filter": {
+      "tag": "wall"
+    }
+  },
+  {
+    "id": "champion-clone",
+    "text": "Name a champion that can create a clone of themselves",
+    "filter": {
+      "tag": "clone"
+    }
+  },
+  {
+    "id": "global-ult",
+    "text": "Name a champion with a global or semi-global ultimate",
+    "filter": {
+      "tag": "global-ult"
+    }
+  },
+  {
+    "id": "champion-transform",
+    "text": "Name a champion that transforms or shapeshifts",
+    "filter": {
+      "tag": "transform"
+    }
+  },
+  {
+    "id": "yordle-champions",
+    "text": "Name a yordle champion",
+    "filter": {
+      "tag": "yordle"
+    },
+    "fameOverrides": {
+      "Kled": 5
+    }
+  },
+  {
+    "id": "pro-player-champ",
+    "text": "Name a champion associated with Faker",
+    "hint": "Champions Faker is iconic for playing",
+    "filter": {
+      "tag": "faker-champ"
+    }
+  },
+  {
+    "id": "item-boots",
+    "text": "Name an upgraded pair of boots",
+    "hint": "Any tier-2 boots from the shop",
+    "source": "items",
+    "filter": {
+      "isBoots": true
+    },
+    "fameOverrides": {
+      "Swiftmarch": 5
+    }
+  },
+  {
+    "id": "item-lifesteal",
+    "text": "Name an item that gives lifesteal",
+    "source": "items",
+    "filter": {
+      "itemTag": "LifeSteal",
+      "isCompleted": true
+    }
+  },
+  {
+    "id": "item-crit",
+    "text": "Name an item that gives critical strike chance",
+    "source": "items",
+    "filter": {
+      "itemTag": "CriticalStrike",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Atma's Reckoning": 5,
+      "Fiendhunter Bolts": 5,
+      "Sword of the Divine": 5
+    }
+  },
+  {
+    "id": "item-armor",
+    "text": "Name an item that gives armor",
+    "hint": "Completed items only",
+    "source": "items",
+    "filter": {
+      "itemTag": "Armor",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Demon King's Crown": 5,
+      "Shield of Molten Stone": 5
+    }
+  },
+  {
+    "id": "item-mr",
+    "text": "Name an item that gives magic resistance",
+    "hint": "Completed items only",
+    "source": "items",
+    "filter": {
+      "itemTag": "SpellBlock",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Bandlepipes": 5
+    }
+  },
+  {
+    "id": "item-active",
+    "text": "Name an item with an active effect",
+    "source": "items",
+    "filter": {
+      "hasActive": true,
+      "isCompleted": true
+    }
+  },
+  {
+    "id": "item-attack-speed",
+    "text": "Name an item that gives attack speed",
+    "source": "items",
+    "filter": {
+      "itemTag": "AttackSpeed",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Bandlepipes": 5,
+      "Demon King's Crown": 5
+    }
+  },
+  {
+    "id": "item-magic-pen",
+    "text": "Name an item that gives magic penetration",
+    "source": "items",
+    "filter": {
+      "itemTag": "MagicPenetration",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Bloodletter's Curse": 5,
+      "Gambler's Blade": 5
+    }
+  },
+  {
+    "id": "item-armor-pen",
+    "text": "Name an item that gives lethality or armor penetration",
+    "source": "items",
+    "filter": {
+      "itemTag": "ArmorPenetration",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Flesheater": 5,
+      "Gambler's Blade": 5
+    }
+  },
+  {
+    "id": "item-mana",
+    "text": "Name an item that gives mana",
+    "source": "items",
+    "filter": {
+      "itemTag": "Mana",
+      "isCompleted": true
+    }
+  },
+  {
+    "id": "item-expensive",
+    "text": "Name an item that costs 3000 gold or more",
+    "hint": "Completed items only",
+    "source": "items",
+    "filter": {
+      "minGold": 3000,
+      "isCompleted": true
+    }
+  },
+  {
+    "id": "worlds-winners",
+    "text": "Name a Worlds championship-winning team",
+    "hint": "Any org that has won the League of Legends World Championship",
+    "source": "teams",
+    "filter": {
+      "tag": "worlds-winner"
+    },
+    "fameOverrides": {
+      "Weibo Gaming": 5
+    }
+  },
+  {
+    "id": "worlds-finalists",
+    "text": "Name a team that has played in a Worlds final",
+    "hint": "Any org that reached the Worlds grand finals",
+    "source": "teams",
+    "filter": {
+      "tag": "worlds-finalist"
+    },
+    "fameOverrides": {
+      "Weibo Gaming": 5
+    }
+  },
+  {
+    "id": "msi-winners",
+    "text": "Name an MSI-winning team",
+    "hint": "Any org that has won the Mid-Season Invitational",
+    "source": "teams",
+    "filter": {
+      "tag": "msi-winner"
+    }
+  },
+  {
+    "id": "team-lck",
+    "text": "Name an LCK team",
+    "hint": "Any team that competes or has competed in the LCK",
+    "source": "teams",
+    "filter": {
+      "region": "lck"
+    },
+    "fameOverrides": {
+      "Kwangdong Freecs": 5,
+      "BNK FearX": 5
+    }
+  },
+  {
+    "id": "team-lpl",
+    "text": "Name an LPL team",
+    "hint": "Any team that competes or has competed in the LPL",
+    "source": "teams",
+    "filter": {
+      "region": "lpl"
+    },
+    "fameOverrides": {
+      "Weibo Gaming": 5,
+      "LNG Esports": 5
+    }
+  },
+  {
+    "id": "player-worlds-winner",
+    "text": "Name a player who has won the World Championship",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-winner"
+    },
+    "fameOverrides": {
+      "Wolf": 5,
+      "MaRin": 5,
+      "Baolan": 5,
+      "GimGoon": 5,
+      "Looper": 5,
+      "PawN": 5,
+      "Yellowstar": 5,
+      "Bebe": 5,
+      "LaMiaZeaLoT": 5
+    }
+  },
+  {
+    "id": "player-msi-winner",
+    "text": "Name a player who has won MSI",
+    "source": "players",
+    "filter": {
+      "tag": "msi-winner"
+    },
+    "fameOverrides": {
+      "Wolf": 5
+    }
+  },
+  {
+    "id": "player-worlds-mvp",
+    "text": "Name a Worlds Finals MVP",
+    "hint": "Players awarded MVP of the Worlds grand finals",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-mvp"
+    }
+  },
+  {
+    "id": "player-worlds-mid",
+    "text": "Name a mid laner who has won Worlds",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-winner",
+      "role": "mid"
+    }
+  },
+  {
+    "id": "player-worlds-adc",
+    "text": "Name an ADC who has won Worlds",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-winner",
+      "role": "adc"
+    },
+    "fameOverrides": {
+      "Bebe": 5
+    }
+  },
+  {
+    "id": "player-lec",
+    "text": "Name a European pro player",
+    "hint": "Players who have competed in the LEC or EU LCS",
+    "source": "players",
+    "filter": {
+      "tag": "lec"
+    },
+    "fameOverrides": {
+      "Yellowstar": 5
+    }
+  },
+  {
+    "id": "summoner-spells",
+    "text": "Name a summoner spell",
+    "answers": [
+      {
+        "canonical": "Flash",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Ignite",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Teleport",
+        "aliases": [
+          "tp"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Heal",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Exhaust",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Smite",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Barrier",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Cleanse",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Ghost",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Snowball",
+        "aliases": [
+          "mark"
+        ],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "dragon-types",
+    "text": "Name a type of elemental dragon",
+    "answers": [
+      {
+        "canonical": "Infernal",
+        "aliases": [
+          "infernal drake",
+          "fire"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Mountain",
+        "aliases": [
+          "mountain drake",
+          "earth"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Ocean",
+        "aliases": [
+          "ocean drake",
+          "water"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Cloud",
+        "aliases": [
+          "cloud drake",
+          "air",
+          "wind"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Hextech",
+        "aliases": [
+          "hextech drake"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Chemtech",
+        "aliases": [
+          "chemtech drake"
+        ],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "objectives-on-rift",
+    "text": "Name an objective on Summoner's Rift",
+    "answers": [
+      {
+        "canonical": "Baron Nashor",
+        "aliases": [
+          "baron",
+          "nash"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Dragon",
+        "aliases": [
+          "drake"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Rift Herald",
+        "aliases": [
+          "herald",
+          "shelly"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Elder Dragon",
+        "aliases": [
+          "elder"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Turret",
+        "aliases": [
+          "tower",
+          "turrets",
+          "towers"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Inhibitor",
+        "aliases": [
+          "inhib"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Nexus",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Voidgrubs",
+        "aliases": [
+          "voidgrub",
+          "grubs"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Atakhan",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Blue Buff",
+        "aliases": [
+          "blue sentinel",
+          "blue"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Red Buff",
+        "aliases": [
+          "red brambleback",
+          "red"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Scuttle Crab",
+        "aliases": [
+          "scuttle",
+          "rift scuttler"
+        ],
+        "fame": 6
+      }
+    ]
+  }
+]

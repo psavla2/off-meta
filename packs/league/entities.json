@@ -1,0 +1,1982 @@
+[
+  {
+    "name": "100 Thieves",
+    "category": "team"
+  },
+  {
+    "name": "369",
+    "category": "player"
+  },
+  {
+    "name": "Aatrox",
+    "category": "champion"
+  },
+  {
+    "name": "Abyssal Mask",
+    "category": "item"
+  },
+  {
+    "name": "Actualizer",
+    "category": "item"
+  },
+  {
+    "name": "Ahri",
+    "category": "champion"
+  },
+  {
+    "name": "Akali",
+    "category": "champion"
+  },
+  {
+    "name": "Akshan",
+    "category": "champion"
+  },
+  {
+    "name": "Alistar",
+    "category": "champion"
+  },
+  {
+    "name": "Ambessa",
+    "category": "champion"
+  },
+  {
+    "name": "Ambition",
+    "category": "player"
+  },
+  {
+    "name": "Amumu",
+    "category": "champion"
+  },
+  {
+    "name": "Anivia",
+    "category": "champion"
+  },
+  {
+    "name": "Annie",
+    "category": "champion"
+  },
+  {
+    "name": "Aphelios",
+    "category": "champion"
+  },
+  {
+    "name": "Archangel's Staff",
+    "category": "item"
+  },
+  {
+    "name": "Ardent Censer",
+    "category": "item"
+  },
+  {
+    "name": "Armored Advance",
+    "category": "item"
+  },
+  {
+    "name": "Ashe",
+    "category": "champion"
+  },
+  {
+    "name": "Atakhan",
+    "category": "objective"
+  },
+  {
+    "name": "Atma's Reckoning",
+    "category": "item"
+  },
+  {
+    "name": "Aurelion Sol",
+    "category": "champion"
+  },
+  {
+    "name": "Aurora",
+    "category": "champion"
+  },
+  {
+    "name": "Axiom Arc",
+    "category": "item"
+  },
+  {
+    "name": "Azir",
+    "category": "champion"
+  },
+  {
+    "name": "Bandle City",
+    "category": "region"
+  },
+  {
+    "name": "Bandlepipes",
+    "category": "item"
+  },
+  {
+    "name": "Bang",
+    "category": "player"
+  },
+  {
+    "name": "Banshee's Veil",
+    "category": "item"
+  },
+  {
+    "name": "Baolan",
+    "category": "player"
+  },
+  {
+    "name": "Bard",
+    "category": "champion"
+  },
+  {
+    "name": "Baron Nashor",
+    "category": "objective"
+  },
+  {
+    "name": "Barrier",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "Bastionbreaker",
+    "category": "item"
+  },
+  {
+    "name": "BDD",
+    "category": "player"
+  },
+  {
+    "name": "Bebe",
+    "category": "player"
+  },
+  {
+    "name": "Bel'Veth",
+    "category": "champion"
+  },
+  {
+    "name": "Bengi",
+    "category": "player"
+  },
+  {
+    "name": "Berserker's Greaves",
+    "category": "item"
+  },
+  {
+    "name": "BeryL",
+    "category": "player"
+  },
+  {
+    "name": "Bilgewater",
+    "category": "region"
+  },
+  {
+    "name": "Bilibili Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Bin",
+    "category": "player"
+  },
+  {
+    "name": "Bjergsen",
+    "category": "player"
+  },
+  {
+    "name": "Blaber",
+    "category": "player"
+  },
+  {
+    "name": "Black Cleaver",
+    "category": "item"
+  },
+  {
+    "name": "Blackfire Torch",
+    "category": "item"
+  },
+  {
+    "name": "Blade of The Ruined King",
+    "category": "item"
+  },
+  {
+    "name": "Blitzcrank",
+    "category": "champion"
+  },
+  {
+    "name": "Bloodletter's Curse",
+    "category": "item"
+  },
+  {
+    "name": "Bloodsong",
+    "category": "item"
+  },
+  {
+    "name": "Bloodthirster",
+    "category": "item"
+  },
+  {
+    "name": "Blue Buff",
+    "category": "objective"
+  },
+  {
+    "name": "BNK FearX",
+    "category": "team"
+  },
+  {
+    "name": "Boots of Swiftness",
+    "category": "item"
+  },
+  {
+    "name": "Brand",
+    "category": "champion"
+  },
+  {
+    "name": "Braum",
+    "category": "champion"
+  },
+  {
+    "name": "Briar",
+    "category": "champion"
+  },
+  {
+    "name": "Caitlyn",
+    "category": "champion"
+  },
+  {
+    "name": "Camille",
+    "category": "champion"
+  },
+  {
+    "name": "Canyon",
+    "category": "player"
+  },
+  {
+    "name": "Caps",
+    "category": "player"
+  },
+  {
+    "name": "Cassiopeia",
+    "category": "champion"
+  },
+  {
+    "name": "Celestial Opposition",
+    "category": "item"
+  },
+  {
+    "name": "Chainlaced Crushers",
+    "category": "item"
+  },
+  {
+    "name": "Chempunk Chainsword",
+    "category": "item"
+  },
+  {
+    "name": "Chemtech",
+    "category": "dragon"
+  },
+  {
+    "name": "Cho'Gath",
+    "category": "champion"
+  },
+  {
+    "name": "Chovy",
+    "category": "player"
+  },
+  {
+    "name": "Cleanse",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "Cloak of Starry Night",
+    "category": "item"
+  },
+  {
+    "name": "Cloud",
+    "category": "dragon"
+  },
+  {
+    "name": "Cloud9",
+    "category": "team"
+  },
+  {
+    "name": "CoreJJ",
+    "category": "player"
+  },
+  {
+    "name": "Corki",
+    "category": "champion"
+  },
+  {
+    "name": "Cosmic Drive",
+    "category": "item"
+  },
+  {
+    "name": "Counter Logic Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Crimson Lucidity",
+    "category": "item"
+  },
+  {
+    "name": "Crisp",
+    "category": "player"
+  },
+  {
+    "name": "Crown",
+    "category": "player"
+  },
+  {
+    "name": "Crown of the Shattered Queen",
+    "category": "item"
+  },
+  {
+    "name": "Cruelty",
+    "category": "item"
+  },
+  {
+    "name": "Cryptbloom",
+    "category": "item"
+  },
+  {
+    "name": "Cull",
+    "category": "item"
+  },
+  {
+    "name": "CuVee",
+    "category": "player"
+  },
+  {
+    "name": "DAMWON Gaming",
+    "category": "team"
+  },
+  {
+    "name": "DanDy",
+    "category": "player"
+  },
+  {
+    "name": "Darius",
+    "category": "champion"
+  },
+  {
+    "name": "Dawncore",
+    "category": "item"
+  },
+  {
+    "name": "Dead Man's Plate",
+    "category": "item"
+  },
+  {
+    "name": "Death's Dance",
+    "category": "item"
+  },
+  {
+    "name": "Deft",
+    "category": "team"
+  },
+  {
+    "name": "Demacia",
+    "category": "region"
+  },
+  {
+    "name": "Demon King's Crown",
+    "category": "item"
+  },
+  {
+    "name": "DetonatioN FocusMe",
+    "category": "team"
+  },
+  {
+    "name": "Diana",
+    "category": "champion"
+  },
+  {
+    "name": "DoinB",
+    "category": "player"
+  },
+  {
+    "name": "Doran's Blade",
+    "category": "item"
+  },
+  {
+    "name": "Doran's Bow",
+    "category": "item"
+  },
+  {
+    "name": "Doran's Helm",
+    "category": "item"
+  },
+  {
+    "name": "Doran's Ring",
+    "category": "item"
+  },
+  {
+    "name": "Doran's Shield",
+    "category": "item"
+  },
+  {
+    "name": "Doublelift",
+    "category": "player"
+  },
+  {
+    "name": "Dr. Mundo",
+    "category": "champion"
+  },
+  {
+    "name": "Dragon",
+    "category": "objective"
+  },
+  {
+    "name": "Draven",
+    "category": "champion"
+  },
+  {
+    "name": "Dream Maker",
+    "category": "item"
+  },
+  {
+    "name": "DRX",
+    "category": "team"
+  },
+  {
+    "name": "Duke",
+    "category": "player"
+  },
+  {
+    "name": "Dusk and Dawn",
+    "category": "item"
+  },
+  {
+    "name": "Echoes of Helia",
+    "category": "item"
+  },
+  {
+    "name": "Eclipse",
+    "category": "item"
+  },
+  {
+    "name": "Edge of Night",
+    "category": "item"
+  },
+  {
+    "name": "EDward Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Ekko",
+    "category": "champion"
+  },
+  {
+    "name": "Elder",
+    "category": "dragon"
+  },
+  {
+    "name": "Elder Dragon",
+    "category": "objective"
+  },
+  {
+    "name": "Elise",
+    "category": "champion"
+  },
+  {
+    "name": "Elixir of Iron",
+    "category": "item"
+  },
+  {
+    "name": "Elixir of Sorcery",
+    "category": "item"
+  },
+  {
+    "name": "Elixir of Wrath",
+    "category": "item"
+  },
+  {
+    "name": "Elk",
+    "category": "player"
+  },
+  {
+    "name": "Endless Hunger",
+    "category": "item"
+  },
+  {
+    "name": "Essence Reaver",
+    "category": "item"
+  },
+  {
+    "name": "Evelynn",
+    "category": "champion"
+  },
+  {
+    "name": "Evil Geniuses",
+    "category": "team"
+  },
+  {
+    "name": "Exhaust",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "Experimental Hexplate",
+    "category": "item"
+  },
+  {
+    "name": "Ezreal",
+    "category": "champion"
+  },
+  {
+    "name": "Faker",
+    "category": "player"
+  },
+  {
+    "name": "Fiddlesticks",
+    "category": "champion"
+  },
+  {
+    "name": "Fiendhunter Bolts",
+    "category": "item"
+  },
+  {
+    "name": "Fiora",
+    "category": "champion"
+  },
+  {
+    "name": "Fizz",
+    "category": "champion"
+  },
+  {
+    "name": "Flandre",
+    "category": "player"
+  },
+  {
+    "name": "Flash",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "Flash Wolves",
+    "category": "team"
+  },
+  {
+    "name": "Flesheater",
+    "category": "item"
+  },
+  {
+    "name": "FlyQuest",
+    "category": "team"
+  },
+  {
+    "name": "Fnatic",
+    "category": "team"
+  },
+  {
+    "name": "Force of Nature",
+    "category": "item"
+  },
+  {
+    "name": "Freljord",
+    "category": "region"
+  },
+  {
+    "name": "Frozen Heart",
+    "category": "item"
+  },
+  {
+    "name": "FunPlus Phoenix",
+    "category": "team"
+  },
+  {
+    "name": "G2 Esports",
+    "category": "team"
+  },
+  {
+    "name": "GALA",
+    "category": "player"
+  },
+  {
+    "name": "Galio",
+    "category": "champion"
+  },
+  {
+    "name": "GAM Esports",
+    "category": "team"
+  },
+  {
+    "name": "Gambler's Blade",
+    "category": "item"
+  },
+  {
+    "name": "Gangplank",
+    "category": "champion"
+  },
+  {
+    "name": "Garen",
+    "category": "champion"
+  },
+  {
+    "name": "Gargoyle Stoneplate",
+    "category": "item"
+  },
+  {
+    "name": "Gen.G",
+    "category": "team"
+  },
+  {
+    "name": "Ghost",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "GimGoon",
+    "category": "player"
+  },
+  {
+    "name": "Gluttonous Greaves",
+    "category": "item"
+  },
+  {
+    "name": "Gnar",
+    "category": "champion"
+  },
+  {
+    "name": "Gragas",
+    "category": "champion"
+  },
+  {
+    "name": "Graves",
+    "category": "champion"
+  },
+  {
+    "name": "Guardian Angel",
+    "category": "item"
+  },
+  {
+    "name": "Guardian's Blade",
+    "category": "item"
+  },
+  {
+    "name": "Guardian's Hammer",
+    "category": "item"
+  },
+  {
+    "name": "Guardian's Horn",
+    "category": "item"
+  },
+  {
+    "name": "Guardian's Orb",
+    "category": "item"
+  },
+  {
+    "name": "Guinsoo's Rageblade",
+    "category": "item"
+  },
+  {
+    "name": "Gumayusi",
+    "category": "player"
+  },
+  {
+    "name": "Gunmetal Greaves",
+    "category": "item"
+  },
+  {
+    "name": "Gustwalker Hatchling",
+    "category": "item"
+  },
+  {
+    "name": "Gwen",
+    "category": "champion"
+  },
+  {
+    "name": "Hanwha Life Esports",
+    "category": "team"
+  },
+  {
+    "name": "Heal",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "Heartsteel",
+    "category": "item"
+  },
+  {
+    "name": "Hecarim",
+    "category": "champion"
+  },
+  {
+    "name": "Heimerdinger",
+    "category": "champion"
+  },
+  {
+    "name": "Hexoptics C44",
+    "category": "item"
+  },
+  {
+    "name": "Hextech",
+    "category": "dragon"
+  },
+  {
+    "name": "Hextech Gunblade",
+    "category": "item"
+  },
+  {
+    "name": "Hextech Rocketbelt",
+    "category": "item"
+  },
+  {
+    "name": "Hollow Radiance",
+    "category": "item"
+  },
+  {
+    "name": "Horizon Focus",
+    "category": "item"
+  },
+  {
+    "name": "Hubris",
+    "category": "item"
+  },
+  {
+    "name": "Hullbreaker",
+    "category": "item"
+  },
+  {
+    "name": "Hwei",
+    "category": "champion"
+  },
+  {
+    "name": "Iceborn Gauntlet",
+    "category": "item"
+  },
+  {
+    "name": "Ignite",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "Illaoi",
+    "category": "champion"
+  },
+  {
+    "name": "Immortal Path",
+    "category": "item"
+  },
+  {
+    "name": "Immortal Shieldbow",
+    "category": "item"
+  },
+  {
+    "name": "Imp",
+    "category": "player"
+  },
+  {
+    "name": "Impact",
+    "category": "player"
+  },
+  {
+    "name": "Imperial Mandate",
+    "category": "item"
+  },
+  {
+    "name": "Infernal",
+    "category": "dragon"
+  },
+  {
+    "name": "Infinity Edge",
+    "category": "item"
+  },
+  {
+    "name": "Inhibitor",
+    "category": "objective"
+  },
+  {
+    "name": "Invictus Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Ionia",
+    "category": "region"
+  },
+  {
+    "name": "Ionian Boots of Lucidity",
+    "category": "item"
+  },
+  {
+    "name": "Irelia",
+    "category": "champion"
+  },
+  {
+    "name": "Ivern",
+    "category": "champion"
+  },
+  {
+    "name": "Ixtal",
+    "category": "region"
+  },
+  {
+    "name": "JackeyLove",
+    "category": "player"
+  },
+  {
+    "name": "Jak'Sho, The Protean",
+    "category": "item"
+  },
+  {
+    "name": "Jankos",
+    "category": "player"
+  },
+  {
+    "name": "Janna",
+    "category": "champion"
+  },
+  {
+    "name": "Jarvan IV",
+    "category": "champion"
+  },
+  {
+    "name": "Jax",
+    "category": "champion"
+  },
+  {
+    "name": "Jayce",
+    "category": "champion"
+  },
+  {
+    "name": "JD Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Jhin",
+    "category": "champion"
+  },
+  {
+    "name": "JieJie",
+    "category": "player"
+  },
+  {
+    "name": "Jinx",
+    "category": "champion"
+  },
+  {
+    "name": "K'Sante",
+    "category": "champion"
+  },
+  {
+    "name": "Kaenic Rookern",
+    "category": "item"
+  },
+  {
+    "name": "Kai'Sa",
+    "category": "champion"
+  },
+  {
+    "name": "Kalista",
+    "category": "champion"
+  },
+  {
+    "name": "Karma",
+    "category": "champion"
+  },
+  {
+    "name": "Karthus",
+    "category": "champion"
+  },
+  {
+    "name": "Kassadin",
+    "category": "champion"
+  },
+  {
+    "name": "Katarina",
+    "category": "champion"
+  },
+  {
+    "name": "Kayle",
+    "category": "champion"
+  },
+  {
+    "name": "Kayn",
+    "category": "champion"
+  },
+  {
+    "name": "Kennen",
+    "category": "champion"
+  },
+  {
+    "name": "Keria",
+    "category": "player"
+  },
+  {
+    "name": "Kha'Zix",
+    "category": "champion"
+  },
+  {
+    "name": "Khan",
+    "category": "player"
+  },
+  {
+    "name": "Kindred",
+    "category": "champion"
+  },
+  {
+    "name": "Kingen",
+    "category": "player"
+  },
+  {
+    "name": "Kled",
+    "category": "champion"
+  },
+  {
+    "name": "knight",
+    "category": "player"
+  },
+  {
+    "name": "Knight's Vow",
+    "category": "item"
+  },
+  {
+    "name": "Kog'Maw",
+    "category": "champion"
+  },
+  {
+    "name": "Kraken Slayer",
+    "category": "item"
+  },
+  {
+    "name": "KT Rolster",
+    "category": "team"
+  },
+  {
+    "name": "Kwangdong Freecs",
+    "category": "team"
+  },
+  {
+    "name": "LeBlanc",
+    "category": "champion"
+  },
+  {
+    "name": "Lee Sin",
+    "category": "champion"
+  },
+  {
+    "name": "Lehends",
+    "category": "player"
+  },
+  {
+    "name": "Leona",
+    "category": "champion"
+  },
+  {
+    "name": "Liandry's Torment",
+    "category": "item"
+  },
+  {
+    "name": "Lich Bane",
+    "category": "item"
+  },
+  {
+    "name": "Lillia",
+    "category": "champion"
+  },
+  {
+    "name": "Lissandra",
+    "category": "champion"
+  },
+  {
+    "name": "LNG Esports",
+    "category": "team"
+  },
+  {
+    "name": "Locke",
+    "category": "champion"
+  },
+  {
+    "name": "Locket of the Iron Solari",
+    "category": "item"
+  },
+  {
+    "name": "Looper",
+    "category": "player"
+  },
+  {
+    "name": "Lord Dominik's Regards",
+    "category": "item"
+  },
+  {
+    "name": "LOUD",
+    "category": "team"
+  },
+  {
+    "name": "Lucian",
+    "category": "champion"
+  },
+  {
+    "name": "Luden's Echo",
+    "category": "item"
+  },
+  {
+    "name": "Lulu",
+    "category": "champion"
+  },
+  {
+    "name": "Lux",
+    "category": "champion"
+  },
+  {
+    "name": "LWX",
+    "category": "player"
+  },
+  {
+    "name": "MAD Lions",
+    "category": "team"
+  },
+  {
+    "name": "Malignance",
+    "category": "item"
+  },
+  {
+    "name": "Malphite",
+    "category": "champion"
+  },
+  {
+    "name": "Malzahar",
+    "category": "champion"
+  },
+  {
+    "name": "Manamune",
+    "category": "item"
+  },
+  {
+    "name": "Maokai",
+    "category": "champion"
+  },
+  {
+    "name": "MaRin",
+    "category": "player"
+  },
+  {
+    "name": "Master Yi",
+    "category": "champion"
+  },
+  {
+    "name": "Mata",
+    "category": "player"
+  },
+  {
+    "name": "Maw of Malmortius",
+    "category": "item"
+  },
+  {
+    "name": "Meiko",
+    "category": "player"
+  },
+  {
+    "name": "Mejai's Soulstealer",
+    "category": "item"
+  },
+  {
+    "name": "Mel",
+    "category": "champion"
+  },
+  {
+    "name": "Mercurial Scimitar",
+    "category": "item"
+  },
+  {
+    "name": "Mercury's Treads",
+    "category": "item"
+  },
+  {
+    "name": "Mikael's Blessing",
+    "category": "item"
+  },
+  {
+    "name": "Mikyx",
+    "category": "player"
+  },
+  {
+    "name": "Milio",
+    "category": "champion"
+  },
+  {
+    "name": "Ming",
+    "category": "player"
+  },
+  {
+    "name": "Misfits Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Miss Fortune",
+    "category": "champion"
+  },
+  {
+    "name": "Moonstone Renewer",
+    "category": "item"
+  },
+  {
+    "name": "Mordekaiser",
+    "category": "champion"
+  },
+  {
+    "name": "Morellonomicon",
+    "category": "item"
+  },
+  {
+    "name": "Morgana",
+    "category": "champion"
+  },
+  {
+    "name": "Mortal Reminder",
+    "category": "item"
+  },
+  {
+    "name": "Mosstomper Seedling",
+    "category": "item"
+  },
+  {
+    "name": "Mountain",
+    "category": "dragon"
+  },
+  {
+    "name": "Naafiri",
+    "category": "champion"
+  },
+  {
+    "name": "Nami",
+    "category": "champion"
+  },
+  {
+    "name": "Nashor's Tooth",
+    "category": "item"
+  },
+  {
+    "name": "Nasus",
+    "category": "champion"
+  },
+  {
+    "name": "Nautilus",
+    "category": "champion"
+  },
+  {
+    "name": "Navori Flickerblade",
+    "category": "item"
+  },
+  {
+    "name": "Neeko",
+    "category": "champion"
+  },
+  {
+    "name": "Nexus",
+    "category": "objective"
+  },
+  {
+    "name": "Nidalee",
+    "category": "champion"
+  },
+  {
+    "name": "Nilah",
+    "category": "champion"
+  },
+  {
+    "name": "Ning",
+    "category": "player"
+  },
+  {
+    "name": "Nocturne",
+    "category": "champion"
+  },
+  {
+    "name": "Nongshim RedForce",
+    "category": "team"
+  },
+  {
+    "name": "Noxus",
+    "category": "region"
+  },
+  {
+    "name": "Nuguri",
+    "category": "player"
+  },
+  {
+    "name": "Nunu & Willump",
+    "category": "champion"
+  },
+  {
+    "name": "Ocean",
+    "category": "dragon"
+  },
+  {
+    "name": "Oh My God",
+    "category": "team"
+  },
+  {
+    "name": "OKSavingsBank BRION",
+    "category": "team"
+  },
+  {
+    "name": "Olaf",
+    "category": "champion"
+  },
+  {
+    "name": "ON",
+    "category": "player"
+  },
+  {
+    "name": "Oner",
+    "category": "player"
+  },
+  {
+    "name": "Orianna",
+    "category": "champion"
+  },
+  {
+    "name": "Ornn",
+    "category": "champion"
+  },
+  {
+    "name": "Overlord's Bloodmail",
+    "category": "item"
+  },
+  {
+    "name": "paiN Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Pantheon",
+    "category": "champion"
+  },
+  {
+    "name": "PawN",
+    "category": "player"
+  },
+  {
+    "name": "Perkz",
+    "category": "player"
+  },
+  {
+    "name": "Peyz",
+    "category": "player"
+  },
+  {
+    "name": "Phantom Dancer",
+    "category": "item"
+  },
+  {
+    "name": "Piglet",
+    "category": "player"
+  },
+  {
+    "name": "Piltover",
+    "category": "region"
+  },
+  {
+    "name": "Plated Steelcaps",
+    "category": "item"
+  },
+  {
+    "name": "PoohManDu",
+    "category": "player"
+  },
+  {
+    "name": "Poppy",
+    "category": "champion"
+  },
+  {
+    "name": "Profane Hydra",
+    "category": "item"
+  },
+  {
+    "name": "Protoplasm Harness",
+    "category": "item"
+  },
+  {
+    "name": "PSG Talon",
+    "category": "team"
+  },
+  {
+    "name": "Pyke",
+    "category": "champion"
+  },
+  {
+    "name": "Pyosik",
+    "category": "player"
+  },
+  {
+    "name": "Qiyana",
+    "category": "champion"
+  },
+  {
+    "name": "Quinn",
+    "category": "champion"
+  },
+  {
+    "name": "Rabadon's Deathcap",
+    "category": "item"
+  },
+  {
+    "name": "Rakan",
+    "category": "champion"
+  },
+  {
+    "name": "Rammus",
+    "category": "champion"
+  },
+  {
+    "name": "Randuin's Omen",
+    "category": "item"
+  },
+  {
+    "name": "Rapid Firecannon",
+    "category": "item"
+  },
+  {
+    "name": "Ravenous Hydra",
+    "category": "item"
+  },
+  {
+    "name": "Red Buff",
+    "category": "objective"
+  },
+  {
+    "name": "Redemption",
+    "category": "item"
+  },
+  {
+    "name": "Rek'Sai",
+    "category": "champion"
+  },
+  {
+    "name": "Rekkles",
+    "category": "player"
+  },
+  {
+    "name": "Rell",
+    "category": "champion"
+  },
+  {
+    "name": "Renata Glasc",
+    "category": "champion"
+  },
+  {
+    "name": "Renekton",
+    "category": "champion"
+  },
+  {
+    "name": "Rengar",
+    "category": "champion"
+  },
+  {
+    "name": "Rift Herald",
+    "category": "objective"
+  },
+  {
+    "name": "Riftmaker",
+    "category": "item"
+  },
+  {
+    "name": "Riven",
+    "category": "champion"
+  },
+  {
+    "name": "Rod of Ages",
+    "category": "item"
+  },
+  {
+    "name": "Rogue",
+    "category": "team"
+  },
+  {
+    "name": "Rookie",
+    "category": "player"
+  },
+  {
+    "name": "Royal Never Give Up",
+    "category": "team"
+  },
+  {
+    "name": "Ruler",
+    "category": "player"
+  },
+  {
+    "name": "Rumble",
+    "category": "champion"
+  },
+  {
+    "name": "Runaan's Hurricane",
+    "category": "item"
+  },
+  {
+    "name": "Runeterra",
+    "category": "region"
+  },
+  {
+    "name": "Rylai's Crystal Scepter",
+    "category": "item"
+  },
+  {
+    "name": "Ryze",
+    "category": "champion"
+  },
+  {
+    "name": "Samira",
+    "category": "champion"
+  },
+  {
+    "name": "Samsung Galaxy",
+    "category": "team"
+  },
+  {
+    "name": "Scorchclaw Pup",
+    "category": "item"
+  },
+  {
+    "name": "Scout",
+    "category": "player"
+  },
+  {
+    "name": "Scuttle Crab",
+    "category": "objective"
+  },
+  {
+    "name": "Sejuani",
+    "category": "champion"
+  },
+  {
+    "name": "Senna",
+    "category": "champion"
+  },
+  {
+    "name": "Seraphine",
+    "category": "champion"
+  },
+  {
+    "name": "Serpent's Fang",
+    "category": "item"
+  },
+  {
+    "name": "Serylda's Grudge",
+    "category": "item"
+  },
+  {
+    "name": "Sett",
+    "category": "champion"
+  },
+  {
+    "name": "Shaco",
+    "category": "champion"
+  },
+  {
+    "name": "Shadow Isles",
+    "category": "region"
+  },
+  {
+    "name": "Shadowflame",
+    "category": "item"
+  },
+  {
+    "name": "Shen",
+    "category": "champion"
+  },
+  {
+    "name": "Shield of Molten Stone",
+    "category": "item"
+  },
+  {
+    "name": "ShowMaker",
+    "category": "player"
+  },
+  {
+    "name": "Shurelya's Battlesong",
+    "category": "item"
+  },
+  {
+    "name": "Shurima",
+    "category": "region"
+  },
+  {
+    "name": "Shyvana",
+    "category": "champion"
+  },
+  {
+    "name": "Singed",
+    "category": "champion"
+  },
+  {
+    "name": "Sion",
+    "category": "champion"
+  },
+  {
+    "name": "Sivir",
+    "category": "champion"
+  },
+  {
+    "name": "SK Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Skarner",
+    "category": "champion"
+  },
+  {
+    "name": "Smite",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "Smolder",
+    "category": "champion"
+  },
+  {
+    "name": "Sneaky",
+    "category": "player"
+  },
+  {
+    "name": "Snowball",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "sOAZ",
+    "category": "player"
+  },
+  {
+    "name": "Solstice Sleigh",
+    "category": "item"
+  },
+  {
+    "name": "Sona",
+    "category": "champion"
+  },
+  {
+    "name": "Soraka",
+    "category": "champion"
+  },
+  {
+    "name": "Sorcerer's Shoes",
+    "category": "item"
+  },
+  {
+    "name": "Spear of Shojin",
+    "category": "item"
+  },
+  {
+    "name": "Spellslinger's Shoes",
+    "category": "item"
+  },
+  {
+    "name": "Spirit Visage",
+    "category": "item"
+  },
+  {
+    "name": "Staff of Flowing Water",
+    "category": "item"
+  },
+  {
+    "name": "Statikk Shiv",
+    "category": "item"
+  },
+  {
+    "name": "Sterak's Gage",
+    "category": "item"
+  },
+  {
+    "name": "Stormrazor",
+    "category": "item"
+  },
+  {
+    "name": "Stormsurge",
+    "category": "item"
+  },
+  {
+    "name": "Stridebreaker",
+    "category": "item"
+  },
+  {
+    "name": "Sundered Sky",
+    "category": "item"
+  },
+  {
+    "name": "Sunfire Aegis",
+    "category": "item"
+  },
+  {
+    "name": "Suning",
+    "category": "team"
+  },
+  {
+    "name": "Swain",
+    "category": "champion"
+  },
+  {
+    "name": "Swiftmarch",
+    "category": "item"
+  },
+  {
+    "name": "Sword of Blossoming Dawn",
+    "category": "item"
+  },
+  {
+    "name": "Sword of the Divine",
+    "category": "item"
+  },
+  {
+    "name": "Sylas",
+    "category": "champion"
+  },
+  {
+    "name": "Syndra",
+    "category": "champion"
+  },
+  {
+    "name": "T1",
+    "category": "team"
+  },
+  {
+    "name": "Tahm Kench",
+    "category": "champion"
+  },
+  {
+    "name": "Taipei Assassins",
+    "category": "team"
+  },
+  {
+    "name": "Taliyah",
+    "category": "champion"
+  },
+  {
+    "name": "Talon",
+    "category": "champion"
+  },
+  {
+    "name": "Targon",
+    "category": "region"
+  },
+  {
+    "name": "Taric",
+    "category": "champion"
+  },
+  {
+    "name": "Team BDS",
+    "category": "team"
+  },
+  {
+    "name": "Team Dignitas",
+    "category": "team"
+  },
+  {
+    "name": "Team Liquid",
+    "category": "team"
+  },
+  {
+    "name": "Team Vitality",
+    "category": "team"
+  },
+  {
+    "name": "Team WE",
+    "category": "team"
+  },
+  {
+    "name": "Teemo",
+    "category": "champion"
+  },
+  {
+    "name": "Teleport",
+    "category": "summoner-spell"
+  },
+  {
+    "name": "Terminus",
+    "category": "item"
+  },
+  {
+    "name": "The Collector",
+    "category": "item"
+  },
+  {
+    "name": "TheShy",
+    "category": "player"
+  },
+  {
+    "name": "Thornmail",
+    "category": "item"
+  },
+  {
+    "name": "Thresh",
+    "category": "champion"
+  },
+  {
+    "name": "Tian",
+    "category": "player"
+  },
+  {
+    "name": "Titanic Hydra",
+    "category": "item"
+  },
+  {
+    "name": "Top Esports",
+    "category": "team"
+  },
+  {
+    "name": "Toyz",
+    "category": "player"
+  },
+  {
+    "name": "Trinity Force",
+    "category": "item"
+  },
+  {
+    "name": "Tristana",
+    "category": "champion"
+  },
+  {
+    "name": "Trundle",
+    "category": "champion"
+  },
+  {
+    "name": "Tryndamere",
+    "category": "champion"
+  },
+  {
+    "name": "TSM",
+    "category": "team"
+  },
+  {
+    "name": "Turret",
+    "category": "objective"
+  },
+  {
+    "name": "Twisted Fate",
+    "category": "champion"
+  },
+  {
+    "name": "Twitch",
+    "category": "champion"
+  },
+  {
+    "name": "Udyr",
+    "category": "champion"
+  },
+  {
+    "name": "Umbral Glaive",
+    "category": "item"
+  },
+  {
+    "name": "Unending Despair",
+    "category": "item"
+  },
+  {
+    "name": "Urgot",
+    "category": "champion"
+  },
+  {
+    "name": "Uzi",
+    "category": "player"
+  },
+  {
+    "name": "Varus",
+    "category": "champion"
+  },
+  {
+    "name": "Vayne",
+    "category": "champion"
+  },
+  {
+    "name": "Veigar",
+    "category": "champion"
+  },
+  {
+    "name": "Veigar's Talisman of Ascension",
+    "category": "item"
+  },
+  {
+    "name": "Vel'Koz",
+    "category": "champion"
+  },
+  {
+    "name": "Vex",
+    "category": "champion"
+  },
+  {
+    "name": "Vi",
+    "category": "champion"
+  },
+  {
+    "name": "Viego",
+    "category": "champion"
+  },
+  {
+    "name": "Viktor",
+    "category": "champion"
+  },
+  {
+    "name": "Viper",
+    "category": "player"
+  },
+  {
+    "name": "Vladimir",
+    "category": "champion"
+  },
+  {
+    "name": "Void",
+    "category": "region"
+  },
+  {
+    "name": "Void Staff",
+    "category": "item"
+  },
+  {
+    "name": "Voidgrubs",
+    "category": "objective"
+  },
+  {
+    "name": "Volibear",
+    "category": "champion"
+  },
+  {
+    "name": "Voltaic Cyclosword",
+    "category": "item"
+  },
+  {
+    "name": "Warmog's Armor",
+    "category": "item"
+  },
+  {
+    "name": "Warwick",
+    "category": "champion"
+  },
+  {
+    "name": "Wei",
+    "category": "player"
+  },
+  {
+    "name": "Weibo Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Winter's Approach",
+    "category": "item"
+  },
+  {
+    "name": "Wit's End",
+    "category": "item"
+  },
+  {
+    "name": "Wolf",
+    "category": "player"
+  },
+  {
+    "name": "World Atlas",
+    "category": "item"
+  },
+  {
+    "name": "Wukong",
+    "category": "champion"
+  },
+  {
+    "name": "Wunder",
+    "category": "player"
+  },
+  {
+    "name": "Xayah",
+    "category": "champion"
+  },
+  {
+    "name": "Xerath",
+    "category": "champion"
+  },
+  {
+    "name": "Xiaohu",
+    "category": "player"
+  },
+  {
+    "name": "Xin Zhao",
+    "category": "champion"
+  },
+  {
+    "name": "xPeke",
+    "category": "player"
+  },
+  {
+    "name": "Yagao",
+    "category": "player"
+  },
+  {
+    "name": "Yasuo",
+    "category": "champion"
+  },
+  {
+    "name": "Yellowstar",
+    "category": "player"
+  },
+  {
+    "name": "Yone",
+    "category": "champion"
+  },
+  {
+    "name": "Yorick",
+    "category": "champion"
+  },
+  {
+    "name": "Youmuu's Ghostblade",
+    "category": "item"
+  },
+  {
+    "name": "Yun Tal Wildarrows",
+    "category": "item"
+  },
+  {
+    "name": "Yunara",
+    "category": "champion"
+  },
+  {
+    "name": "Yuumi",
+    "category": "champion"
+  },
+  {
+    "name": "Zaahen",
+    "category": "champion"
+  },
+  {
+    "name": "Zac",
+    "category": "champion"
+  },
+  {
+    "name": "Zaun",
+    "category": "region"
+  },
+  {
+    "name": "Zaz'Zak's Realmspike",
+    "category": "item"
+  },
+  {
+    "name": "Zed",
+    "category": "champion"
+  },
+  {
+    "name": "Zeka",
+    "category": "player"
+  },
+  {
+    "name": "Zeke's Convergence",
+    "category": "item"
+  },
+  {
+    "name": "Zephyr",
+    "category": "item"
+  },
+  {
+    "name": "Zeri",
+    "category": "champion"
+  },
+  {
+    "name": "Zeus",
+    "category": "player"
+  },
+  {
+    "name": "Zhonya's Hourglass",
+    "category": "item"
+  },
+  {
+    "name": "Ziggs",
+    "category": "champion"
+  },
+  {
+    "name": "Zilean",
+    "category": "champion"
+  },
+  {
+    "name": "Zoe",
+    "category": "champion"
+  },
+  {
+    "name": "Zyra",
+    "category": "champion"
+  },
+  {
+    "name": "LaMiaZeaLoT",
+    "category": "player"
+  }
+]

@@ -1,0 +1,1232 @@
+{
+  "generatedAt": "2026-12-09T00:00:00.000Z",
+  "players": [
+    {
+      "name": "Faker",
+      "aliases": [
+        "hide on bush",
+        "lee sang-hyeok"
+      ],
+      "fame": 1,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "msi-winner",
+        "worlds-mvp",
+        "lck"
+      ]
+    },
+    {
+      "name": "Bengi",
+      "aliases": [
+        "bae seong-ung"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Bang",
+      "aliases": [
+        "bae jun-sik"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "msi-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Wolf",
+      "aliases": [
+        "lee jae-wan"
+      ],
+      "fame": 6,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "msi-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "MaRin",
+      "aliases": [
+        "jang gyeong-hwan"
+      ],
+      "fame": 6,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "lck"
+      ]
+    },
+    {
+      "name": "Duke",
+      "aliases": [
+        "lee ho-seong"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Impact",
+      "aliases": [
+        "jeong eon-yeong"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Piglet",
+      "aliases": [
+        "chae gwang-jin"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "PoohManDu",
+      "aliases": [],
+      "fame": 6,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Gumayusi",
+      "aliases": [
+        "guma",
+        "lee min-hyeong"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "msi-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Keria",
+      "aliases": [
+        "ryu min-seok"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "msi-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Oner",
+      "aliases": [
+        "moon hyeon-jun"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "msi-winner",
+        "worlds-mvp",
+        "lck"
+      ]
+    },
+    {
+      "name": "Zeus",
+      "aliases": [
+        "choi woo-je"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "msi-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Ruler",
+      "aliases": [
+        "park jae-hyuk"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "lck"
+      ]
+    },
+    {
+      "name": "CoreJJ",
+      "aliases": [
+        "jo yong-in"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck",
+        "lcs"
+      ]
+    },
+    {
+      "name": "CuVee",
+      "aliases": [
+        "lee seong-jin"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Ambition",
+      "aliases": [
+        "kang chan-yong"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Crown",
+      "aliases": [
+        "lee min-ho"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Canyon",
+      "aliases": [
+        "kim geon-bu"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "lck"
+      ]
+    },
+    {
+      "name": "ShowMaker",
+      "aliases": [
+        "heo su"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Ghost",
+      "aliases": [
+        "jang yong-jun"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "BeryL",
+      "aliases": [
+        "cho geon-hee"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Khan",
+      "aliases": [
+        "kim dong-ha"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Nuguri",
+      "aliases": [
+        "jang ha-gwon"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Deft",
+      "aliases": [
+        "kim hyuk-kyu"
+      ],
+      "fame": 1,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "lck"
+      ]
+    },
+    {
+      "name": "Zeka",
+      "aliases": [
+        "kim geon-woo"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "lck"
+      ]
+    },
+    {
+      "name": "Pyosik",
+      "aliases": [
+        "hong chang-hyeon"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Kingen",
+      "aliases": [
+        "hwang seong-hoon"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "BDD",
+      "aliases": [
+        "gwak bo-seong"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lck"
+      ]
+    },
+    {
+      "name": "Chovy",
+      "aliases": [
+        "jeong ji-hoon"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lck"
+      ]
+    },
+    {
+      "name": "Viper",
+      "aliases": [
+        "park do-hyeon"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Meiko",
+      "aliases": [
+        "tian ye"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "msi-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Scout",
+      "aliases": [
+        "lee ye-chan"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "lpl"
+      ]
+    },
+    {
+      "name": "JieJie",
+      "aliases": [
+        "zhao li-jie"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Flandre",
+      "aliases": [
+        "li xuan-jun"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "TheShy",
+      "aliases": [
+        "kang seung-lok"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Rookie",
+      "aliases": [
+        "song eui-jin"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl",
+        "lck"
+      ]
+    },
+    {
+      "name": "JackeyLove",
+      "aliases": [
+        "jackeylove",
+        "yu wen-bo"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Ning",
+      "aliases": [
+        "gao zhen-ning"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Baolan",
+      "aliases": [
+        "wang liu-yi"
+      ],
+      "fame": 6,
+      "country": "cn",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Tian",
+      "aliases": [
+        "gao tian-liang"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "lpl"
+      ]
+    },
+    {
+      "name": "DoinB",
+      "aliases": [
+        "kim tae-sang"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "LWX",
+      "aliases": [
+        "lin wei-xiang"
+      ],
+      "fame": 5,
+      "country": "cn",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Crisp",
+      "aliases": [
+        "liu qing-song"
+      ],
+      "fame": 5,
+      "country": "cn",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "GimGoon",
+      "aliases": [
+        "kim han-saem"
+      ],
+      "fame": 6,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Uzi",
+      "aliases": [
+        "jian zi-hao"
+      ],
+      "fame": 1,
+      "country": "cn",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Mata",
+      "aliases": [
+        "cho se-hyeong"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "lck"
+      ]
+    },
+    {
+      "name": "Imp",
+      "aliases": [
+        "gu seung-bin"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Looper",
+      "aliases": [
+        "jang hyeong-seok"
+      ],
+      "fame": 6,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "DanDy",
+      "aliases": [
+        "choi in-kyu"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "PawN",
+      "aliases": [
+        "heo won-seok"
+      ],
+      "fame": 6,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "msi-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "xPeke",
+      "aliases": [
+        "enrique cedeño"
+      ],
+      "fame": 4,
+      "country": "es",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lec"
+      ]
+    },
+    {
+      "name": "Caps",
+      "aliases": [
+        "rasmus winther"
+      ],
+      "fame": 1,
+      "country": "dk",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lec"
+      ]
+    },
+    {
+      "name": "Jankos",
+      "aliases": [
+        "marcin jankowski"
+      ],
+      "fame": 2,
+      "country": "pl",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lec"
+      ]
+    },
+    {
+      "name": "Perkz",
+      "aliases": [
+        "luka perkovic"
+      ],
+      "fame": 2,
+      "country": "hr",
+      "roles": [
+        "mid",
+        "adc"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Wunder",
+      "aliases": [
+        "martin hansen"
+      ],
+      "fame": 3,
+      "country": "dk",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lec"
+      ]
+    },
+    {
+      "name": "Mikyx",
+      "aliases": [
+        "mihael mehle"
+      ],
+      "fame": 5,
+      "country": "si",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lec"
+      ]
+    },
+    {
+      "name": "Rekkles",
+      "aliases": [
+        "martin larsson"
+      ],
+      "fame": 2,
+      "country": "se",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lec"
+      ]
+    },
+    {
+      "name": "sOAZ",
+      "aliases": [
+        "paul boyer"
+      ],
+      "fame": 5,
+      "country": "fr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lec"
+      ]
+    },
+    {
+      "name": "Yellowstar",
+      "aliases": [
+        "bora kim"
+      ],
+      "fame": 6,
+      "country": "fr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lec"
+      ]
+    },
+    {
+      "name": "Doublelift",
+      "aliases": [
+        "yiliang peng",
+        "dlift"
+      ],
+      "fame": 2,
+      "country": "us",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Bjergsen",
+      "aliases": [
+        "soren bjerg"
+      ],
+      "fame": 2,
+      "country": "dk",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Sneaky",
+      "aliases": [
+        "zachary scuderi"
+      ],
+      "fame": 3,
+      "country": "us",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Blaber",
+      "aliases": [
+        "robert huang"
+      ],
+      "fame": 3,
+      "country": "us",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Bin",
+      "aliases": [
+        "chen ze-bin"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Elk",
+      "aliases": [
+        "ma chao"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lpl"
+      ]
+    },
+    {
+      "name": "ON",
+      "aliases": [
+        "liu sheng-yu"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Wei",
+      "aliases": [
+        "yan yang-wei"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "GALA",
+      "aliases": [
+        "chen wei"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "msi-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Xiaohu",
+      "aliases": [
+        "li yuan-hao"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "mid",
+        "top"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Ming",
+      "aliases": [
+        "shi sen-ming"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Toyz",
+      "aliases": [
+        "liu yu-chun"
+      ],
+      "fame": 5,
+      "country": "hk",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "pcs"
+      ]
+    },
+    {
+      "name": "Bebe",
+      "aliases": [
+        "chang bo-wei"
+      ],
+      "fame": 6,
+      "country": "tw",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "pcs"
+      ]
+    },
+    {
+      "name": "Peyz",
+      "aliases": [
+        "kim su-hwan"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lck"
+      ]
+    },
+    {
+      "name": "Lehends",
+      "aliases": [
+        "son si-woo"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lck"
+      ]
+    },
+    {
+      "name": "knight",
+      "aliases": [
+        "zhuo ding"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lpl"
+      ]
+    },
+    {
+      "name": "369",
+      "aliases": [
+        "bai jia-hao"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Yagao",
+      "aliases": [
+        "zeng qi"
+      ],
+      "fame": 5,
+      "country": "cn",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lpl"
+      ]
+    },
+    {
+      "name": "LaMiaZeaLoT",
+      "aliases": [
+        "lamia",
+        "lamiazealot"
+      ],
+      "fame": 6,
+      "country": "DE",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lec"
+      ]
+    }
+  ]
+}

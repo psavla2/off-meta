@@ -1,0 +1,3503 @@
+{
+  "patch": "16.24.1",
+  "generatedAt": "2026-12-09T15:39:40.250Z",
+  "champions": [
+    {
+      "name": "Aatrox",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "dash",
+        "healing"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "BLOOD_WELL",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2013-06-13"
+    },
+    {
+      "name": "Ahri",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "faker-champ"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "BURST",
+        "MAGE"
+      ],
+      "releaseDate": "2011-12-14"
+    },
+    {
+      "name": "Akali",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "dash",
+        "stealth"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "ENERGY",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN"
+      ],
+      "releaseDate": "2010-05-11"
+    },
+    {
+      "name": "Akshan",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "execute",
+        "revive",
+        "stealth"
+      ],
+      "faction": "shurima",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2021-07-22"
+    },
+    {
+      "name": "Alistar",
+      "aliases": [
+        "ali"
+      ],
+      "fame": 3,
+      "tags": [],
+      "faction": "unaffiliated",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "SUPPORT",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Ambessa",
+      "aliases": [],
+      "fame": 4,
+      "tags": [],
+      "faction": "noxus",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "ENERGY",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2024-11-06"
+    },
+    {
+      "name": "Amumu",
+      "aliases": [],
+      "fame": 3,
+      "tags": [
+        "cc-ult",
+        "yordle"
+      ],
+      "faction": "shurima",
+      "positions": [
+        "JUNGLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "SUPPORT",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2009-06-26"
+    },
+    {
+      "name": "Anivia",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "wall",
+        "revive"
+      ],
+      "faction": "freljord",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BATTLEMAGE",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2009-07-10"
+    },
+    {
+      "name": "Annie",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "pet-summon"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Aphelios",
+      "aliases": [
+        "aph"
+      ],
+      "fame": 3,
+      "tags": [],
+      "faction": "mount-targon",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN"
+      ],
+      "releaseDate": "2019-12-11"
+    },
+    {
+      "name": "Ashe",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "global-ult"
+      ],
+      "faction": "freljord",
+      "positions": [
+        "BOTTOM",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN",
+        "SUPPORT"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Aurelion Sol",
+      "aliases": [
+        "asol"
+      ],
+      "fame": 5,
+      "tags": [],
+      "faction": "unaffiliated",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BATTLEMAGE",
+        "MAGE"
+      ],
+      "releaseDate": "2016-03-24"
+    },
+    {
+      "name": "Aurora",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "stealth"
+      ],
+      "faction": "freljord",
+      "positions": [
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "BURST",
+        "MAGE"
+      ],
+      "releaseDate": "2024-07-17"
+    },
+    {
+      "name": "Azir",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "faker-champ",
+        "pet-summon",
+        "wall"
+      ],
+      "faction": "shurima",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "MARKSMAN",
+        "SPECIALIST"
+      ],
+      "releaseDate": "2014-09-16"
+    },
+    {
+      "name": "Bard",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "cc-ult"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "CATCHER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2015-03-12"
+    },
+    {
+      "name": "Bel'Veth",
+      "aliases": [
+        "belveth"
+      ],
+      "fame": 6,
+      "tags": [],
+      "faction": "void",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "NONE",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2022-06-09"
+    },
+    {
+      "name": "Blitzcrank",
+      "aliases": [
+        "blitz"
+      ],
+      "fame": 1,
+      "tags": [
+        "hook"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "CATCHER",
+        "SUPPORT",
+        "TANK"
+      ],
+      "releaseDate": "2009-09-02"
+    },
+    {
+      "name": "Brand",
+      "aliases": [],
+      "fame": 4,
+      "tags": [],
+      "faction": "unaffiliated",
+      "positions": [
+        "JUNGLE",
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2011-04-12"
+    },
+    {
+      "name": "Braum",
+      "aliases": [],
+      "fame": 2,
+      "tags": [],
+      "faction": "freljord",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "SUPPORT",
+        "TANK",
+        "WARDEN"
+      ],
+      "releaseDate": "2014-05-12"
+    },
+    {
+      "name": "Briar",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "noxus",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "FRENZY",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "FIGHTER"
+      ],
+      "releaseDate": "2023-09-14"
+    },
+    {
+      "name": "Caitlyn",
+      "aliases": [
+        "cait"
+      ],
+      "fame": 1,
+      "tags": [],
+      "faction": "piltover",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN"
+      ],
+      "releaseDate": "2011-01-04"
+    },
+    {
+      "name": "Camille",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "hook"
+      ],
+      "faction": "piltover",
+      "positions": [
+        "SUPPORT",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "FIGHTER"
+      ],
+      "releaseDate": "2016-12-07"
+    },
+    {
+      "name": "Cassiopeia",
+      "aliases": [
+        "cass"
+      ],
+      "fame": 3,
+      "tags": [
+        "faker-champ"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BATTLEMAGE",
+        "MAGE"
+      ],
+      "releaseDate": "2010-12-14"
+    },
+    {
+      "name": "Cho'Gath",
+      "aliases": [
+        "cho",
+        "chogath"
+      ],
+      "fame": 2,
+      "tags": [
+        "execute"
+      ],
+      "faction": "void",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "MAGE",
+        "SPECIALIST",
+        "TANK"
+      ],
+      "releaseDate": "2009-06-26"
+    },
+    {
+      "name": "Corki",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "faker-champ",
+        "yordle"
+      ],
+      "faction": "bandle-city",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2009-09-19"
+    },
+    {
+      "name": "Darius",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "execute",
+        "hook"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2012-05-23"
+    },
+    {
+      "name": "Diana",
+      "aliases": [],
+      "fame": 2,
+      "tags": [],
+      "faction": "mount-targon",
+      "positions": [
+        "JUNGLE",
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "FIGHTER"
+      ],
+      "releaseDate": "2012-08-07"
+    },
+    {
+      "name": "Dr. Mundo",
+      "aliases": [
+        "mundo"
+      ],
+      "fame": 3,
+      "tags": [
+        "healing"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "HEALTH",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2009-09-02"
+    },
+    {
+      "name": "Draven",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "global-ult"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN"
+      ],
+      "releaseDate": "2012-06-06"
+    },
+    {
+      "name": "Ekko",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "dash",
+        "clone"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "JUNGLE",
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "MAGE"
+      ],
+      "releaseDate": "2015-05-29"
+    },
+    {
+      "name": "Elise",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "pet-summon",
+        "transform"
+      ],
+      "faction": "shadow-isles",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "MAGE"
+      ],
+      "releaseDate": "2012-10-26"
+    },
+    {
+      "name": "Evelynn",
+      "aliases": [
+        "eve"
+      ],
+      "fame": 1,
+      "tags": [
+        "execute",
+        "stealth"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "MAGE"
+      ],
+      "releaseDate": "2009-05-01"
+    },
+    {
+      "name": "Ezreal",
+      "aliases": [
+        "ez"
+      ],
+      "fame": 1,
+      "tags": [
+        "dash",
+        "global-ult"
+      ],
+      "faction": "piltover",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2010-03-16"
+    },
+    {
+      "name": "Fiddlesticks",
+      "aliases": [
+        "fiddle"
+      ],
+      "fame": 6,
+      "tags": [
+        "clone"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "SPECIALIST",
+        "SUPPORT"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Fiora",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "dash"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2012-02-29"
+    },
+    {
+      "name": "Fizz",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "yordle"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER"
+      ],
+      "releaseDate": "2011-11-15"
+    },
+    {
+      "name": "Galio",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "faker-champ",
+        "global-ult"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "MAGE",
+        "TANK",
+        "WARDEN"
+      ],
+      "releaseDate": "2010-08-10"
+    },
+    {
+      "name": "Gangplank",
+      "aliases": [
+        "gp"
+      ],
+      "fame": 1,
+      "tags": [
+        "global-ult"
+      ],
+      "faction": "bilgewater",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "SPECIALIST"
+      ],
+      "releaseDate": "2009-08-19"
+    },
+    {
+      "name": "Garen",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "execute"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "NONE",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2010-04-27"
+    },
+    {
+      "name": "Gnar",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "transform",
+        "yordle"
+      ],
+      "faction": "freljord",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "RAGE",
+      "attackType": "RANGED",
+      "roles": [
+        "FIGHTER",
+        "SPECIALIST",
+        "TANK"
+      ],
+      "releaseDate": "2014-08-14"
+    },
+    {
+      "name": "Gragas",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "freljord",
+      "positions": [
+        "JUNGLE",
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "MAGE",
+        "VANGUARD"
+      ],
+      "releaseDate": "2010-02-02"
+    },
+    {
+      "name": "Graves",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "bilgewater",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN",
+        "SPECIALIST"
+      ],
+      "releaseDate": "2011-10-19"
+    },
+    {
+      "name": "Gwen",
+      "aliases": [],
+      "fame": 4,
+      "tags": [],
+      "faction": "shadow-isles",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2021-04-15"
+    },
+    {
+      "name": "Hecarim",
+      "aliases": [
+        "hec"
+      ],
+      "fame": 3,
+      "tags": [],
+      "faction": "shadow-isles",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "DIVER",
+        "FIGHTER",
+        "TANK"
+      ],
+      "releaseDate": "2012-04-18"
+    },
+    {
+      "name": "Heimerdinger",
+      "aliases": [
+        "donger",
+        "heimer"
+      ],
+      "fame": 3,
+      "tags": [
+        "pet-summon",
+        "yordle"
+      ],
+      "faction": "piltover",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "SPECIALIST",
+        "SUPPORT"
+      ],
+      "releaseDate": "2009-10-10"
+    },
+    {
+      "name": "Hwei",
+      "aliases": [],
+      "fame": 1,
+      "tags": [],
+      "faction": "ionia",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ARTILLERY",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2023-12-05"
+    },
+    {
+      "name": "Illaoi",
+      "aliases": [],
+      "fame": 6,
+      "tags": [],
+      "faction": "bilgewater",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2015-11-24"
+    },
+    {
+      "name": "Irelia",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "dash"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "FIGHTER"
+      ],
+      "releaseDate": "2010-11-16"
+    },
+    {
+      "name": "Ivern",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "pet-summon",
+        "shield-allies"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "CATCHER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2016-10-05"
+    },
+    {
+      "name": "Janna",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "shield-allies"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2009-09-02"
+    },
+    {
+      "name": "Jarvan IV",
+      "aliases": [
+        "j4",
+        "jarvan"
+      ],
+      "fame": 3,
+      "tags": [
+        "cc-ult",
+        "wall"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "DIVER",
+        "FIGHTER",
+        "TANK"
+      ],
+      "releaseDate": "2011-03-01"
+    },
+    {
+      "name": "Jax",
+      "aliases": [],
+      "fame": 2,
+      "tags": [],
+      "faction": "unaffiliated",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Jayce",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "transform"
+      ],
+      "faction": "piltover",
+      "positions": [
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ARTILLERY",
+        "FIGHTER",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2012-07-07"
+    },
+    {
+      "name": "Jhin",
+      "aliases": [],
+      "fame": 1,
+      "tags": [],
+      "faction": "ionia",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "CATCHER",
+        "MAGE",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2016-02-01"
+    },
+    {
+      "name": "Jinx",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "execute",
+        "global-ult"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN"
+      ],
+      "releaseDate": "2013-10-10"
+    },
+    {
+      "name": "K'Sante",
+      "aliases": [
+        "ksante"
+      ],
+      "fame": 6,
+      "tags": [
+        "dash"
+      ],
+      "faction": "shurima",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "SKIRMISHER",
+        "TANK",
+        "WARDEN"
+      ],
+      "releaseDate": "2022-11-02"
+    },
+    {
+      "name": "Kai'Sa",
+      "aliases": [
+        "kaisa"
+      ],
+      "fame": 1,
+      "tags": [
+        "stealth"
+      ],
+      "faction": "void",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2018-03-07"
+    },
+    {
+      "name": "Kalista",
+      "aliases": [],
+      "fame": 5,
+      "tags": [],
+      "faction": "shadow-isles",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN"
+      ],
+      "releaseDate": "2014-11-20"
+    },
+    {
+      "name": "Karma",
+      "aliases": [],
+      "fame": 3,
+      "tags": [
+        "shield-allies"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2011-02-01"
+    },
+    {
+      "name": "Karthus",
+      "aliases": [
+        "karth"
+      ],
+      "fame": 1,
+      "tags": [
+        "global-ult",
+        "revive"
+      ],
+      "faction": "shadow-isles",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BATTLEMAGE",
+        "MAGE"
+      ],
+      "releaseDate": "2009-06-12"
+    },
+    {
+      "name": "Kassadin",
+      "aliases": [
+        "kass"
+      ],
+      "fame": 4,
+      "tags": [
+        "dash"
+      ],
+      "faction": "void",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "MAGE"
+      ],
+      "releaseDate": "2009-08-07"
+    },
+    {
+      "name": "Katarina",
+      "aliases": [
+        "kat"
+      ],
+      "fame": 1,
+      "tags": [
+        "dash"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "NONE",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "MAGE"
+      ],
+      "releaseDate": "2009-09-19"
+    },
+    {
+      "name": "Kayle",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "demacia",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "MAGE",
+        "MARKSMAN",
+        "SPECIALIST"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Kayn",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "transform"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2017-07-12"
+    },
+    {
+      "name": "Kennen",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "yordle"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "ENERGY",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "MARKSMAN",
+        "SPECIALIST"
+      ],
+      "releaseDate": "2010-04-08"
+    },
+    {
+      "name": "Kha'Zix",
+      "aliases": [
+        "kha",
+        "khazix"
+      ],
+      "fame": 2,
+      "tags": [
+        "stealth"
+      ],
+      "faction": "void",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN"
+      ],
+      "releaseDate": "2012-09-27"
+    },
+    {
+      "name": "Kindred",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "revive"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN"
+      ],
+      "releaseDate": "2015-10-14"
+    },
+    {
+      "name": "Kled",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "yordle",
+        "global-ult",
+        "hook"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "COURAGE",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "SKIRMISHER",
+        "TANK"
+      ],
+      "releaseDate": "2016-08-10"
+    },
+    {
+      "name": "Kog'Maw",
+      "aliases": [
+        "kog",
+        "kogmaw"
+      ],
+      "fame": 3,
+      "tags": [],
+      "faction": "void",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2010-06-24"
+    },
+    {
+      "name": "LeBlanc",
+      "aliases": [
+        "lb"
+      ],
+      "fame": 3,
+      "tags": [
+        "clone",
+        "dash",
+        "faker-champ",
+        "stealth"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "BURST",
+        "MAGE"
+      ],
+      "releaseDate": "2010-11-02"
+    },
+    {
+      "name": "Lee Sin",
+      "aliases": [
+        "lee"
+      ],
+      "fame": 1,
+      "tags": [
+        "dash"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "ENERGY",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "FIGHTER"
+      ],
+      "releaseDate": "2011-04-01"
+    },
+    {
+      "name": "Leona",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "cc-ult"
+      ],
+      "faction": "mount-targon",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "SUPPORT",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2011-07-13"
+    },
+    {
+      "name": "Lillia",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "cc-ult"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "MAGE",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2020-07-22"
+    },
+    {
+      "name": "Lissandra",
+      "aliases": [
+        "liss"
+      ],
+      "fame": 5,
+      "tags": [],
+      "faction": "freljord",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "MAGE"
+      ],
+      "releaseDate": "2013-04-30"
+    },
+    {
+      "name": "Lucian",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "dash"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2013-08-22"
+    },
+    {
+      "name": "Lulu",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "shield-allies",
+        "yordle"
+      ],
+      "faction": "bandle-city",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2012-03-20"
+    },
+    {
+      "name": "Lux",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "shield-allies"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ARTILLERY",
+        "BURST",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2010-10-19"
+    },
+    {
+      "name": "Malphite",
+      "aliases": [
+        "malph"
+      ],
+      "fame": 1,
+      "tags": [
+        "cc-ult"
+      ],
+      "faction": "ixtal",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "MAGE",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2009-09-02"
+    },
+    {
+      "name": "Malzahar",
+      "aliases": [
+        "malz"
+      ],
+      "fame": 4,
+      "tags": [
+        "pet-summon"
+      ],
+      "faction": "void",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "BATTLEMAGE",
+        "MAGE"
+      ],
+      "releaseDate": "2010-06-01"
+    },
+    {
+      "name": "Maokai",
+      "aliases": [],
+      "fame": 5,
+      "tags": [],
+      "faction": "shadow-isles",
+      "positions": [
+        "JUNGLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "SUPPORT",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2011-02-16"
+    },
+    {
+      "name": "Master Yi",
+      "aliases": [
+        "yi"
+      ],
+      "fame": 1,
+      "tags": [],
+      "faction": "ionia",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Mel",
+      "aliases": [],
+      "fame": 4,
+      "tags": [],
+      "faction": "noxus",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ARTILLERY",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2025-01-23"
+    },
+    {
+      "name": "Milio",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "healing",
+        "shield-allies"
+      ],
+      "faction": "ixtal",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2023-03-23"
+    },
+    {
+      "name": "Miss Fortune",
+      "aliases": [
+        "mf"
+      ],
+      "fame": 1,
+      "tags": [],
+      "faction": "bilgewater",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2010-09-08"
+    },
+    {
+      "name": "Mordekaiser",
+      "aliases": [
+        "morde"
+      ],
+      "fame": 2,
+      "tags": [
+        "hook"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "SHIELD",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "MAGE"
+      ],
+      "releaseDate": "2010-02-24"
+    },
+    {
+      "name": "Morgana",
+      "aliases": [
+        "morg"
+      ],
+      "fame": 2,
+      "tags": [
+        "shield-allies"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "CATCHER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Naafiri",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "pet-summon"
+      ],
+      "faction": "shurima",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER"
+      ],
+      "releaseDate": "2023-07-19"
+    },
+    {
+      "name": "Nami",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "healing"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2012-12-07"
+    },
+    {
+      "name": "Nasus",
+      "aliases": [],
+      "fame": 1,
+      "tags": [],
+      "faction": "shurima",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2009-10-01"
+    },
+    {
+      "name": "Nautilus",
+      "aliases": [
+        "naut"
+      ],
+      "fame": 2,
+      "tags": [
+        "hook"
+      ],
+      "faction": "bilgewater",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "SUPPORT",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2012-02-14"
+    },
+    {
+      "name": "Neeko",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "cc-ult",
+        "clone",
+        "stealth"
+      ],
+      "faction": "ixtal",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "CATCHER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2018-12-05"
+    },
+    {
+      "name": "Nidalee",
+      "aliases": [
+        "nid"
+      ],
+      "fame": 4,
+      "tags": [
+        "healing",
+        "transform"
+      ],
+      "faction": "ixtal",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "MAGE",
+        "SPECIALIST"
+      ],
+      "releaseDate": "2009-12-17"
+    },
+    {
+      "name": "Nilah",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "dash"
+      ],
+      "faction": "bilgewater",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2022-07-13"
+    },
+    {
+      "name": "Nocturne",
+      "aliases": [
+        "noc"
+      ],
+      "fame": 4,
+      "tags": [
+        "global-ult"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER"
+      ],
+      "releaseDate": "2011-03-15"
+    },
+    {
+      "name": "Nunu & Willump",
+      "aliases": [
+        "nunu",
+        "willump"
+      ],
+      "fame": 2,
+      "tags": [],
+      "faction": "freljord",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "MAGE",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Olaf",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "freljord",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "DIVER",
+        "FIGHTER",
+        "TANK"
+      ],
+      "releaseDate": "2010-06-09"
+    },
+    {
+      "name": "Orianna",
+      "aliases": [
+        "ori"
+      ],
+      "fame": 2,
+      "tags": [
+        "cc-ult",
+        "faker-champ",
+        "shield-allies"
+      ],
+      "faction": "piltover",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2011-06-01"
+    },
+    {
+      "name": "Ornn",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "wall"
+      ],
+      "faction": "freljord",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2017-08-23"
+    },
+    {
+      "name": "Pantheon",
+      "aliases": [
+        "panth"
+      ],
+      "fame": 3,
+      "tags": [
+        "global-ult"
+      ],
+      "faction": "mount-targon",
+      "positions": [
+        "JUNGLE",
+        "MIDDLE",
+        "SUPPORT",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "FIGHTER"
+      ],
+      "releaseDate": "2010-02-02"
+    },
+    {
+      "name": "Poppy",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "yordle"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "TANK",
+        "WARDEN"
+      ],
+      "releaseDate": "2010-01-13"
+    },
+    {
+      "name": "Pyke",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "execute",
+        "hook",
+        "stealth"
+      ],
+      "faction": "bilgewater",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "CATCHER",
+        "SUPPORT"
+      ],
+      "releaseDate": "2018-05-31"
+    },
+    {
+      "name": "Qiyana",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "dash",
+        "stealth",
+        "wall"
+      ],
+      "faction": "ixtal",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER"
+      ],
+      "releaseDate": "2019-06-28"
+    },
+    {
+      "name": "Quinn",
+      "aliases": [],
+      "fame": 6,
+      "tags": [],
+      "faction": "demacia",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "MARKSMAN",
+        "SPECIALIST"
+      ],
+      "releaseDate": "2013-03-01"
+    },
+    {
+      "name": "Rakan",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "cc-ult",
+        "shield-allies"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "CATCHER",
+        "SUPPORT"
+      ],
+      "releaseDate": "2017-04-19"
+    },
+    {
+      "name": "Rammus",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "shurima",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2009-07-10"
+    },
+    {
+      "name": "Rek'Sai",
+      "aliases": [
+        "reksai"
+      ],
+      "fame": 5,
+      "tags": [
+        "execute",
+        "global-ult",
+        "transform"
+      ],
+      "faction": "void",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "RAGE",
+      "attackType": "MELEE",
+      "roles": [
+        "DIVER",
+        "FIGHTER",
+        "TANK"
+      ],
+      "releaseDate": "2014-12-11"
+    },
+    {
+      "name": "Rell",
+      "aliases": [],
+      "fame": 6,
+      "tags": [],
+      "faction": "noxus",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "SUPPORT",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2020-12-10"
+    },
+    {
+      "name": "Renata Glasc",
+      "aliases": [
+        "renata"
+      ],
+      "fame": 6,
+      "tags": [
+        "hook",
+        "revive",
+        "shield-allies"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2022-02-17"
+    },
+    {
+      "name": "Renekton",
+      "aliases": [
+        "renek"
+      ],
+      "fame": 2,
+      "tags": [
+        "dash"
+      ],
+      "faction": "shurima",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "FURY",
+      "attackType": "MELEE",
+      "roles": [
+        "DIVER",
+        "FIGHTER",
+        "TANK"
+      ],
+      "releaseDate": "2011-01-18"
+    },
+    {
+      "name": "Rengar",
+      "aliases": [],
+      "fame": 3,
+      "tags": [
+        "stealth"
+      ],
+      "faction": "ixtal",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "FEROCITY",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "FIGHTER"
+      ],
+      "releaseDate": "2012-08-21"
+    },
+    {
+      "name": "Riven",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "dash"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "NONE",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2011-09-14"
+    },
+    {
+      "name": "Rumble",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "yordle"
+      ],
+      "faction": "bandle-city",
+      "positions": [
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "HEAT",
+      "attackType": "MELEE",
+      "roles": [
+        "BATTLEMAGE",
+        "FIGHTER",
+        "MAGE"
+      ],
+      "releaseDate": "2011-04-26"
+    },
+    {
+      "name": "Ryze",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "faker-champ"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BATTLEMAGE",
+        "FIGHTER",
+        "MAGE"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Samira",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "dash"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2020-09-21"
+    },
+    {
+      "name": "Sejuani",
+      "aliases": [
+        "sej"
+      ],
+      "fame": 4,
+      "tags": [
+        "cc-ult"
+      ],
+      "faction": "freljord",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2012-01-17"
+    },
+    {
+      "name": "Senna",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "stealth"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "BOTTOM",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ENCHANTER",
+        "MARKSMAN",
+        "SUPPORT"
+      ],
+      "releaseDate": "2019-11-10"
+    },
+    {
+      "name": "Seraphine",
+      "aliases": [
+        "sera"
+      ],
+      "fame": 5,
+      "tags": [
+        "healing",
+        "shield-allies"
+      ],
+      "faction": "piltover",
+      "positions": [
+        "BOTTOM",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2020-10-29"
+    },
+    {
+      "name": "Sett",
+      "aliases": [],
+      "fame": 2,
+      "tags": [],
+      "faction": "ionia",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "GRIT",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2020-01-14"
+    },
+    {
+      "name": "Shaco",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "clone",
+        "pet-summon",
+        "stealth"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "JUNGLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN"
+      ],
+      "releaseDate": "2009-10-10"
+    },
+    {
+      "name": "Shen",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "global-ult",
+        "shield-allies"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "SUPPORT",
+        "TOP"
+      ],
+      "resource": "ENERGY",
+      "attackType": "MELEE",
+      "roles": [
+        "TANK",
+        "WARDEN"
+      ],
+      "releaseDate": "2010-03-24"
+    },
+    {
+      "name": "Shyvana",
+      "aliases": [
+        "shyv"
+      ],
+      "fame": 2,
+      "tags": [
+        "transform"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "FURY",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "MAGE"
+      ],
+      "releaseDate": "2011-11-01"
+    },
+    {
+      "name": "Singed",
+      "aliases": [],
+      "fame": 4,
+      "tags": [],
+      "faction": "zaun",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "MAGE",
+        "SPECIALIST",
+        "TANK"
+      ],
+      "releaseDate": "2009-04-18"
+    },
+    {
+      "name": "Sion",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "revive"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Sivir",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "shurima",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Skarner",
+      "aliases": [],
+      "fame": 6,
+      "tags": [],
+      "faction": "ixtal",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2011-08-09"
+    },
+    {
+      "name": "Smolder",
+      "aliases": [],
+      "fame": 2,
+      "tags": [],
+      "faction": "unaffiliated",
+      "positions": [
+        "BOTTOM",
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2024-01-31"
+    },
+    {
+      "name": "Sona",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "cc-ult",
+        "healing",
+        "shield-allies"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2010-09-21"
+    },
+    {
+      "name": "Soraka",
+      "aliases": [
+        "raka"
+      ],
+      "fame": 1,
+      "tags": [
+        "global-ult",
+        "healing"
+      ],
+      "faction": "mount-targon",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Swain",
+      "aliases": [],
+      "fame": 3,
+      "tags": [
+        "transform",
+        "hook"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BATTLEMAGE",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2010-10-05"
+    },
+    {
+      "name": "Sylas",
+      "aliases": [],
+      "fame": 2,
+      "tags": [],
+      "faction": "demacia",
+      "positions": [
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "BURST",
+        "MAGE",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2019-01-25"
+    },
+    {
+      "name": "Syndra",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "faker-champ"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "MAGE"
+      ],
+      "releaseDate": "2012-09-13"
+    },
+    {
+      "name": "Tahm Kench",
+      "aliases": [
+        "tahm",
+        "tk"
+      ],
+      "fame": 5,
+      "tags": [],
+      "faction": "unaffiliated",
+      "positions": [
+        "SUPPORT",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "SUPPORT",
+        "TANK",
+        "WARDEN"
+      ],
+      "releaseDate": "2015-07-09"
+    },
+    {
+      "name": "Taliyah",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "wall"
+      ],
+      "faction": "shurima",
+      "positions": [
+        "JUNGLE",
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BATTLEMAGE",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2016-05-18"
+    },
+    {
+      "name": "Talon",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "stealth"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN"
+      ],
+      "releaseDate": "2011-08-24"
+    },
+    {
+      "name": "Taric",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "healing"
+      ],
+      "faction": "mount-targon",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ENCHANTER",
+        "SUPPORT",
+        "TANK",
+        "WARDEN"
+      ],
+      "releaseDate": "2009-08-19"
+    },
+    {
+      "name": "Teemo",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "stealth",
+        "yordle"
+      ],
+      "faction": "bandle-city",
+      "positions": [
+        "JUNGLE",
+        "SUPPORT",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "MARKSMAN",
+        "SPECIALIST"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Thresh",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "hook",
+        "shield-allies"
+      ],
+      "faction": "shadow-isles",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "CATCHER",
+        "SUPPORT",
+        "TANK"
+      ],
+      "releaseDate": "2013-01-23"
+    },
+    {
+      "name": "Tristana",
+      "aliases": [
+        "trist"
+      ],
+      "fame": 2,
+      "tags": [
+        "dash",
+        "yordle"
+      ],
+      "faction": "bandle-city",
+      "positions": [
+        "BOTTOM",
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Trundle",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "wall"
+      ],
+      "faction": "freljord",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2010-12-01"
+    },
+    {
+      "name": "Tryndamere",
+      "aliases": [
+        "trynd"
+      ],
+      "fame": 2,
+      "tags": [
+        "revive"
+      ],
+      "faction": "freljord",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "FURY",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2009-05-01"
+    },
+    {
+      "name": "Twisted Fate",
+      "aliases": [
+        "tf"
+      ],
+      "fame": 2,
+      "tags": [
+        "global-ult"
+      ],
+      "faction": "bilgewater",
+      "positions": [
+        "BOTTOM",
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "MAGE",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Twitch",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "stealth"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "BOTTOM",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2009-05-01"
+    },
+    {
+      "name": "Udyr",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "transform"
+      ],
+      "faction": "freljord",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2009-12-02"
+    },
+    {
+      "name": "Urgot",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "execute"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2010-08-24"
+    },
+    {
+      "name": "Varus",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "ionia",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ARTILLERY",
+        "MAGE",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2012-05-08"
+    },
+    {
+      "name": "Vayne",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "stealth"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ASSASSIN",
+        "MARKSMAN"
+      ],
+      "releaseDate": "2011-05-10"
+    },
+    {
+      "name": "Veigar",
+      "aliases": [],
+      "fame": 3,
+      "tags": [
+        "execute",
+        "yordle"
+      ],
+      "faction": "bandle-city",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "MAGE"
+      ],
+      "releaseDate": "2009-07-24"
+    },
+    {
+      "name": "Vel'Koz",
+      "aliases": [
+        "vel",
+        "velkoz"
+      ],
+      "fame": 3,
+      "tags": [],
+      "faction": "void",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ARTILLERY",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2014-02-27"
+    },
+    {
+      "name": "Vex",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "yordle"
+      ],
+      "faction": "shadow-isles",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "MAGE"
+      ],
+      "releaseDate": "2021-09-23"
+    },
+    {
+      "name": "Vi",
+      "aliases": [],
+      "fame": 1,
+      "tags": [],
+      "faction": "piltover",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "DIVER",
+        "FIGHTER"
+      ],
+      "releaseDate": "2012-12-19"
+    },
+    {
+      "name": "Viego",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "stealth",
+        "transform",
+        "clone"
+      ],
+      "faction": "shadow-isles",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "NONE",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2021-01-21"
+    },
+    {
+      "name": "Viktor",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "zaun",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BATTLEMAGE",
+        "MAGE"
+      ],
+      "releaseDate": "2011-12-29"
+    },
+    {
+      "name": "Vladimir",
+      "aliases": [
+        "vlad"
+      ],
+      "fame": 2,
+      "tags": [
+        "healing"
+      ],
+      "faction": "noxus",
+      "positions": [
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "CRIMSON_RUSH",
+      "attackType": "RANGED",
+      "roles": [
+        "BATTLEMAGE",
+        "FIGHTER",
+        "MAGE"
+      ],
+      "releaseDate": "2010-07-27"
+    },
+    {
+      "name": "Volibear",
+      "aliases": [
+        "voli"
+      ],
+      "fame": 5,
+      "tags": [],
+      "faction": "freljord",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2011-11-29"
+    },
+    {
+      "name": "Warwick",
+      "aliases": [
+        "ww"
+      ],
+      "fame": 2,
+      "tags": [],
+      "faction": "zaun",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "DIVER",
+        "FIGHTER",
+        "TANK"
+      ],
+      "releaseDate": "2009-02-21"
+    },
+    {
+      "name": "Wukong",
+      "aliases": [
+        "monkey king"
+      ],
+      "fame": 5,
+      "tags": [
+        "clone",
+        "stealth"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "JUNGLE",
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "DIVER",
+        "FIGHTER",
+        "TANK"
+      ],
+      "releaseDate": "2011-07-26"
+    },
+    {
+      "name": "Xayah",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "ionia",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN"
+      ],
+      "releaseDate": "2017-04-19"
+    },
+    {
+      "name": "Xerath",
+      "aliases": [],
+      "fame": 5,
+      "tags": [],
+      "faction": "shurima",
+      "positions": [
+        "MIDDLE",
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ARTILLERY",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2011-10-05"
+    },
+    {
+      "name": "Xin Zhao",
+      "aliases": [
+        "xin"
+      ],
+      "fame": 4,
+      "tags": [],
+      "faction": "demacia",
+      "positions": [
+        "JUNGLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "DIVER",
+        "FIGHTER",
+        "TANK"
+      ],
+      "releaseDate": "2010-07-13"
+    },
+    {
+      "name": "Yasuo",
+      "aliases": [
+        "yas"
+      ],
+      "fame": 1,
+      "tags": [
+        "dash"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "BOTTOM",
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "FLOW",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2013-12-13"
+    },
+    {
+      "name": "Yone",
+      "aliases": [],
+      "fame": 2,
+      "tags": [
+        "dash"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "MIDDLE",
+        "TOP"
+      ],
+      "resource": "FLOW",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "FIGHTER",
+        "SKIRMISHER"
+      ],
+      "releaseDate": "2020-08-06"
+    },
+    {
+      "name": "Yorick",
+      "aliases": [],
+      "fame": 6,
+      "tags": [
+        "pet-summon",
+        "wall"
+      ],
+      "faction": "shadow-isles",
+      "positions": [
+        "TOP"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "JUGGERNAUT",
+        "TANK"
+      ],
+      "releaseDate": "2011-06-22"
+    },
+    {
+      "name": "Yuumi",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "healing"
+      ],
+      "faction": "bandle-city",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ENCHANTER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2019-05-14"
+    },
+    {
+      "name": "Zac",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "revive"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "JUNGLE",
+        "SUPPORT",
+        "TOP"
+      ],
+      "resource": "HEALTH",
+      "attackType": "MELEE",
+      "roles": [
+        "FIGHTER",
+        "TANK",
+        "VANGUARD"
+      ],
+      "releaseDate": "2013-03-29"
+    },
+    {
+      "name": "Zed",
+      "aliases": [],
+      "fame": 1,
+      "tags": [
+        "dash",
+        "faker-champ",
+        "clone"
+      ],
+      "faction": "ionia",
+      "positions": [
+        "JUNGLE",
+        "MIDDLE"
+      ],
+      "resource": "ENERGY",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN"
+      ],
+      "releaseDate": "2012-11-13"
+    },
+    {
+      "name": "Zeri",
+      "aliases": [],
+      "fame": 6,
+      "tags": [],
+      "faction": "zaun",
+      "positions": [
+        "BOTTOM"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MARKSMAN"
+      ],
+      "releaseDate": "2022-01-20"
+    },
+    {
+      "name": "Ziggs",
+      "aliases": [],
+      "fame": 4,
+      "tags": [
+        "global-ult",
+        "yordle"
+      ],
+      "faction": "zaun",
+      "positions": [
+        "BOTTOM",
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "ARTILLERY",
+        "MAGE"
+      ],
+      "releaseDate": "2012-02-01"
+    },
+    {
+      "name": "Zilean",
+      "aliases": [
+        "zil"
+      ],
+      "fame": 3,
+      "tags": [
+        "revive"
+      ],
+      "faction": "unaffiliated",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "MAGE",
+        "SPECIALIST",
+        "SUPPORT"
+      ],
+      "releaseDate": "2009-04-18"
+    },
+    {
+      "name": "Zoe",
+      "aliases": [],
+      "fame": 3,
+      "tags": [],
+      "faction": "mount-targon",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "BURST",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2017-11-21"
+    },
+    {
+      "name": "Zyra",
+      "aliases": [],
+      "fame": 5,
+      "tags": [
+        "cc-ult",
+        "pet-summon"
+      ],
+      "faction": "ixtal",
+      "positions": [
+        "SUPPORT"
+      ],
+      "resource": "MANA",
+      "attackType": "RANGED",
+      "roles": [
+        "CATCHER",
+        "MAGE",
+        "SUPPORT"
+      ],
+      "releaseDate": "2012-07-24"
+    }
+  ]
+}

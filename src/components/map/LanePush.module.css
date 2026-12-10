@@ -1,0 +1,90 @@
+.root { position: relative; width: 100%; user-select: none; cursor: default; }
+.svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+/* Lane */
+.laneBase { fill: #1f2a44; }
+.laneFill { transition: width 420ms cubic-bezier(.3,.8,.3,1); filter: drop-shadow(0 0 4px rgba(240,207,127,.6)); }
+
+/* Structures */
+.ally { fill: #f0cf7f; stroke: #fff2c8; stroke-width: 1; }
+.stone { fill: #26304b; stroke: #46557c; stroke-width: 1.2; }
+.ringStone { fill: none; stroke: #46557c; stroke-width: 5; }
+.crystal { fill: #e2475e; stroke: #ff9aa8; stroke-width: 1; filter: drop-shadow(0 0 5px rgba(255,80,100,.7)); }
+.nexusRing { fill: none; stroke: #ff7d8e; stroke-width: 1.5; opacity: .7; }
+.rubble path, .rubble rect { fill: #2a3148; stroke: #3b4664; stroke-width: 1; }
+.hpBg { fill: #0b1120; stroke: #2c3858; stroke-width: .8; }
+.hpFill { fill: #e2475e; transition: width 320ms ease-in; }
+
+.structure { transform-box: fill-box; transform-origin: 50% 100%; }
+.hitShake { animation: hit 120ms linear 3; }
+@keyframes hit { 25% { transform: translateX(-3px) } 75% { transform: translateX(3px) } }
+.crumble { animation: crumble 420ms cubic-bezier(.5,0,.8,.4) forwards; }
+@keyframes crumble {
+  0% { transform: none; opacity: 1; }
+  30% { transform: rotate(-4deg) scaleY(.96); }
+  100% { transform: translateY(10px) scaleY(.15) scaleX(1.15); opacity: 0; }
+}
+
+/* Champion */
+.token { transition-property: transform; transition-timing-function: cubic-bezier(.3,.8,.3,1); }
+.tokenInner { animation: bob 2.2s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-4px) } }
+.tokenBody { fill: #182340; stroke: #f0cf7f; stroke-width: 2.5; }
+.tokenGem { fill: #f0cf7f; }
+.lunge { animation: lunge 300ms ease-out; }
+@keyframes lunge { 30% { transform: translateX(12px) } }
+
+/* Attacks */
+.bolt { animation: bolt 200ms ease-in both; filter: drop-shadow(0 0 6px currentColor); }
+@keyframes bolt { from { transform: translateX(0); opacity: 1 } to { transform: translateX(var(--dist)); opacity: .9 } }
+.minion { fill: #8fa0c4; animation: minion 300ms linear both; }
+@keyframes minion { to { transform: translateX(var(--dist)) } }
+
+/* Impact */
+.flash { transform-box: fill-box; transform-origin: center; opacity: 0; animation: flash 380ms ease-out; mix-blend-mode: screen; }
+@keyframes flash { 0% { opacity: .55; transform: scale(.3) } 100% { opacity: 0; transform: scale(1.4) } }
+.beam { animation: beam 500ms ease-out both; transform-box: fill-box; transform-origin: center; }
+@keyframes beam { 0% { opacity: 0; transform: scaleX(.2) } 20% { opacity: 1; transform: scaleX(1) } 100% { opacity: 0 } }
+
+.dmg { animation: float 800ms cubic-bezier(.2,.8,.3,1) both; }
+@keyframes float { 0% { opacity: 0; transform: translateY(10px) } 15% { opacity: 1 } 75% { opacity: 1 } 100% { opacity: 0; transform: translateY(-18px) } }
+.rankLabel { text-anchor: middle; font: 700 10px/1 system-ui, sans-serif; letter-spacing: .18em; fill: var(--c); }
+.dmgNum { text-anchor: middle; font-weight: 800; font-family: system-ui, sans-serif; fill: var(--c); paint-order: stroke; stroke: #0b1120; stroke-width: 3px; }
+
+.debris { transform-box: fill-box; transform-origin: center; animation: debris 700ms cubic-bezier(.2,.7,.4,1) forwards; }
+@keyframes debris {
+  0% { transform: translate(0,0) rotate(0); opacity: 1 }
+  40% { transform: translate(var(--dx), var(--dy)) rotate(calc(var(--rot) * .5)); opacity: 1 }
+  100% { transform: translate(var(--dx2), var(--dy2)) rotate(var(--rot)); opacity: 0 }
+}
+
+.shake { animation: shake 280ms linear; }
+@keyframes shake {
+  20% { transform: translate(var(--amp), calc(var(--amp) * -1)) }
+  40% { transform: translate(calc(var(--amp) * -1), var(--amp)) }
+  60% { transform: translate(calc(var(--amp) * .6), 0) }
+  80% { transform: translate(calc(var(--amp) * -.4), calc(var(--amp) * .4)) }
+}
+
+/* Victory */
+.ring { fill: none; stroke: #ffe39a; stroke-width: 3; transform-box: fill-box; transform-origin: center; animation: ring 900ms ease-out both; }
+@keyframes ring { from { transform: scale(.2); opacity: 1 } to { transform: scale(9); opacity: 0; stroke-width: .5 } }
+
+.caption { text-align: center; font: 500 13px/1.4 system-ui, sans-serif; color: #8d97b3; min-height: 20px; margin-top: 4px; }
+.caption b { color: #e9dfc6; font-weight: 600; }
+.skipHint { opacity: .6; }
+
+.victory { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; }
+.flashScreen { position: absolute; inset: -20px; background: radial-gradient(ellipse at 90% 50%, rgba(255,240,200,.55), transparent 60%); animation: fadeOut 900ms ease-out forwards; }
+@keyframes fadeOut { to { opacity: 0 } }
+.victoryText { font: 700 clamp(18px, 3vw, 30px)/1 Georgia, serif; letter-spacing: .22em; color: #f0cf7f; text-shadow: 0 0 18px rgba(240,207,127,.5); animation: rise 600ms 350ms cubic-bezier(.2,.8,.3,1) both; }
+.victoryLp { margin-top: 8px; font: 800 clamp(22px, 4vw, 40px)/1 system-ui, sans-serif; color: #fff4dc; animation: rise 600ms 500ms cubic-bezier(.2,.8,.3,1) both; }
+.victoryLp span { font-size: .45em; color: #8d97b3; font-weight: 600; }
+.dots { display: flex; gap: 6px; margin-top: 10px; animation: rise 600ms 650ms both; }
+.dots span { width: 10px; height: 10px; border-radius: 50%; }
+@keyframes rise { from { opacity: 0; transform: translateY(10px) } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tokenInner, .shake, .debris, .flash, .beam, .ring { animation: none !important; }
+}
+.dimmed { opacity: .22; transition: opacity 700ms 300ms ease; }

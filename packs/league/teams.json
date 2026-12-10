@@ -1,0 +1,538 @@
+{
+  "generatedAt": "2026-12-09T00:00:00.000Z",
+  "teams": [
+    {
+      "name": "T1",
+      "aliases": [
+        "skt",
+        "sk telecom t1",
+        "skt t1",
+        "t1"
+      ],
+      "fame": 1,
+      "region": "lck",
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "msi-winner",
+        "lck-champion"
+      ]
+    },
+    {
+      "name": "Gen.G",
+      "aliases": [
+        "geng",
+        "gen g",
+        "samsung galaxy",
+        "ssg",
+        "ksv"
+      ],
+      "fame": 2,
+      "region": "lck",
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lck-champion"
+      ]
+    },
+    {
+      "name": "DRX",
+      "aliases": [
+        "dragonx",
+        "kingzone dragonx",
+        "longzhu gaming"
+      ],
+      "fame": 4,
+      "region": "lck",
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "DAMWON Gaming",
+      "aliases": [
+        "damwon",
+        "dwg",
+        "dk",
+        "dplus",
+        "dplus kia"
+      ],
+      "fame": 2,
+      "region": "lck",
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "msi-winner",
+        "lck-champion"
+      ]
+    },
+    {
+      "name": "KT Rolster",
+      "aliases": [
+        "kt",
+        "ktb",
+        "kta"
+      ],
+      "fame": 3,
+      "region": "lck",
+      "tags": [
+        "lck-champion"
+      ]
+    },
+    {
+      "name": "Hanwha Life Esports",
+      "aliases": [
+        "hle",
+        "hanwha"
+      ],
+      "fame": 4,
+      "region": "lck",
+      "tags": [
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Nongshim RedForce",
+      "aliases": [
+        "ns",
+        "nongshim"
+      ],
+      "fame": 5,
+      "region": "lck",
+      "tags": []
+    },
+    {
+      "name": "Kwangdong Freecs",
+      "aliases": [
+        "kdf",
+        "freecs",
+        "afreeca freecs"
+      ],
+      "fame": 6,
+      "region": "lck",
+      "tags": []
+    },
+    {
+      "name": "BNK FearX",
+      "aliases": [
+        "fearx",
+        "liiv sandbox",
+        "sandbox gaming"
+      ],
+      "fame": 6,
+      "region": "lck",
+      "tags": []
+    },
+    {
+      "name": "OKSavingsBank BRION",
+      "aliases": [
+        "brion",
+        "bro",
+        "fredit brion"
+      ],
+      "fame": 6,
+      "region": "lck",
+      "tags": []
+    },
+    {
+      "name": "EDward Gaming",
+      "aliases": [
+        "edg"
+      ],
+      "fame": 1,
+      "region": "lpl",
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "msi-winner",
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "Royal Never Give Up",
+      "aliases": [
+        "rng",
+        "royal club"
+      ],
+      "fame": 2,
+      "region": "lpl",
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "Invictus Gaming",
+      "aliases": [
+        "ig"
+      ],
+      "fame": 2,
+      "region": "lpl",
+      "tags": [
+        "worlds-winner",
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "FunPlus Phoenix",
+      "aliases": [
+        "fpx"
+      ],
+      "fame": 5,
+      "region": "lpl",
+      "tags": [
+        "worlds-winner",
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "JD Gaming",
+      "aliases": [
+        "jdg"
+      ],
+      "fame": 4,
+      "region": "lpl",
+      "tags": [
+        "msi-winner",
+        "worlds-finalist",
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "Bilibili Gaming",
+      "aliases": [
+        "blg"
+      ],
+      "fame": 3,
+      "region": "lpl",
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "Weibo Gaming",
+      "aliases": [
+        "wbg"
+      ],
+      "fame": 6,
+      "region": "lpl",
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "Top Esports",
+      "aliases": [
+        "tes"
+      ],
+      "fame": 4,
+      "region": "lpl",
+      "tags": [
+        "worlds-finalist",
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "LNG Esports",
+      "aliases": [
+        "lng"
+      ],
+      "fame": 6,
+      "region": "lpl",
+      "tags": [
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "Oh My God",
+      "aliases": [
+        "omg"
+      ],
+      "fame": 6,
+      "region": "lpl",
+      "tags": [
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Suning",
+      "aliases": [
+        "sn",
+        "weibo gaming predecessor"
+      ],
+      "fame": 5,
+      "region": "lpl",
+      "tags": [
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Team WE",
+      "aliases": [
+        "we",
+        "world elite"
+      ],
+      "fame": 5,
+      "region": "lpl",
+      "tags": [
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "Fnatic",
+      "aliases": [
+        "fnc"
+      ],
+      "fame": 2,
+      "region": "lec",
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lec-champion"
+      ]
+    },
+    {
+      "name": "G2 Esports",
+      "aliases": [
+        "g2"
+      ],
+      "fame": 2,
+      "region": "lec",
+      "tags": [
+        "worlds-finalist",
+        "msi-winner",
+        "lec-champion"
+      ]
+    },
+    {
+      "name": "MAD Lions",
+      "aliases": [
+        "mad"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": [
+        "msi-winner",
+        "lec-champion"
+      ]
+    },
+    {
+      "name": "Rogue",
+      "aliases": [
+        "rge"
+      ],
+      "fame": 4,
+      "region": "lec",
+      "tags": [
+        "lec-champion"
+      ]
+    },
+    {
+      "name": "Team Vitality",
+      "aliases": [
+        "vit",
+        "vitality"
+      ],
+      "fame": 4,
+      "region": "lec",
+      "tags": [
+        "lec-champion"
+      ]
+    },
+    {
+      "name": "Misfits Gaming",
+      "aliases": [
+        "msf",
+        "misfits"
+      ],
+      "fame": 6,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "SK Gaming",
+      "aliases": [
+        "sk"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": [
+        "lec-champion"
+      ]
+    },
+    {
+      "name": "Team BDS",
+      "aliases": [
+        "bds"
+      ],
+      "fame": 6,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Cloud9",
+      "aliases": [
+        "c9"
+      ],
+      "fame": 2,
+      "region": "lcs",
+      "tags": [
+        "worlds-finalist",
+        "lcs-champion"
+      ]
+    },
+    {
+      "name": "Team Liquid",
+      "aliases": [
+        "tl"
+      ],
+      "fame": 2,
+      "region": "lcs",
+      "tags": [
+        "lcs-champion"
+      ]
+    },
+    {
+      "name": "TSM",
+      "aliases": [
+        "team solomid"
+      ],
+      "fame": 2,
+      "region": "lcs",
+      "tags": [
+        "lcs-champion"
+      ]
+    },
+    {
+      "name": "100 Thieves",
+      "aliases": [
+        "100t"
+      ],
+      "fame": 3,
+      "region": "lcs",
+      "tags": [
+        "lcs-champion"
+      ]
+    },
+    {
+      "name": "FlyQuest",
+      "aliases": [
+        "fly"
+      ],
+      "fame": 5,
+      "region": "lcs",
+      "tags": [
+        "worlds-finalist",
+        "lcs-champion"
+      ]
+    },
+    {
+      "name": "Evil Geniuses",
+      "aliases": [
+        "eg"
+      ],
+      "fame": 4,
+      "region": "lcs",
+      "tags": [
+        "lcs-champion"
+      ]
+    },
+    {
+      "name": "Counter Logic Gaming",
+      "aliases": [
+        "clg"
+      ],
+      "fame": 3,
+      "region": "lcs",
+      "tags": [
+        "msi-winner",
+        "lcs-champion"
+      ]
+    },
+    {
+      "name": "Team Dignitas",
+      "aliases": [
+        "dig",
+        "dignitas"
+      ],
+      "fame": 5,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "Taipei Assassins",
+      "aliases": [
+        "tpa"
+      ],
+      "fame": 6,
+      "region": "pcs",
+      "tags": [
+        "worlds-winner"
+      ]
+    },
+    {
+      "name": "Flash Wolves",
+      "aliases": [
+        "fw",
+        "yoe flash wolves"
+      ],
+      "fame": 4,
+      "region": "pcs",
+      "tags": [
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "PSG Talon",
+      "aliases": [
+        "psg"
+      ],
+      "fame": 6,
+      "region": "pcs",
+      "tags": [
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "GAM Esports",
+      "aliases": [
+        "gam",
+        "gigabyte marines"
+      ],
+      "fame": 4,
+      "region": "vcs",
+      "tags": []
+    },
+    {
+      "name": "LOUD",
+      "aliases": [],
+      "fame": 4,
+      "region": "cblol",
+      "tags": []
+    },
+    {
+      "name": "paiN Gaming",
+      "aliases": [
+        "pain"
+      ],
+      "fame": 6,
+      "region": "cblol",
+      "tags": []
+    },
+    {
+      "name": "DetonatioN FocusMe",
+      "aliases": [
+        "dfm"
+      ],
+      "fame": 6,
+      "region": "ljl",
+      "tags": []
+    }
+  ]
+}

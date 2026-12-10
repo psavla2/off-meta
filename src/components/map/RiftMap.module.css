@@ -1,0 +1,94 @@
+.root { position: relative; width: 100%; max-width: 760px; aspect-ratio: 1 / 0.86; }
+.stage { position: absolute; inset: 0; perspective: 1400px; display: grid; place-items: center; }
+.plane {
+  width: 86%; aspect-ratio: 1;
+  transform: rotateX(38deg) rotateZ(-8deg) translateY(-4%);
+  transform-style: preserve-3d;
+}
+.svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.trail { fill: none; stroke: #f0cf7f; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 1 1; stroke-dashoffset: 1; }
+
+.pad { fill: #1b2540; stroke: #3d4b70; stroke-width: 1.2; }
+.ring { fill: none; stroke-width: 1.2; opacity: .55; }
+.ringThick { fill: none; stroke-width: 2.4; }
+.ally .crystal { fill: #f0cf7f; }
+.ally .ring, .ally .ringThick { stroke: #f0cf7f; }
+.enemy .crystal { fill: #e2475e; }
+.enemy .ring, .enemy .ringThick { stroke: #ff7d8e; }
+.ally { opacity: .8; }
+.idle { opacity: .55; }
+
+.struct > g { scale: 1.45; }
+.struct.big > g { scale: 1.2; }
+.struct > g { transition: transform 400ms cubic-bezier(.5,0,.8,.4), opacity 400ms, filter 400ms; transform-box: fill-box; transform-origin: center; }
+.down > g { transform: scale(.55); opacity: .45; filter: grayscale(1) brightness(.6); }
+.enemy .crystal { animation: pulse 2.6s ease-in-out infinite; }
+.down .crystal { animation: none; }
+@keyframes pulse { 50% { opacity: .65 } }
+
+.burst { fill: #ffe39a; transform-box: fill-box; transform-origin: center; animation: burst 520ms ease-out forwards; mix-blend-mode: screen; }
+.burstBig { animation-duration: 1100ms; }
+@keyframes burst { from { transform: scale(.2); opacity: .95 } to { transform: scale(3.2); opacity: 0 } }
+.chip { fill: #c9b07a; animation: chip 600ms cubic-bezier(.2,.7,.4,1) forwards; }
+@keyframes chip { to { transform: translate(var(--dx), var(--dy)) rotate(200deg); opacity: 0 } }
+.nexusFlare { animation: flare 1.2s ease-out; transform-box: fill-box; transform-origin: center; }
+@keyframes flare { 30% { transform: scale(1.6); opacity: 1 } }
+
+.fog ellipse { fill: #9fb3d9; opacity: .07; }
+.fogA { animation: driftA 14s ease-in-out infinite alternate; }
+.fogB { animation: driftB 17s ease-in-out infinite alternate; }
+@keyframes driftA { to { transform: translate(30px, 14px) } }
+@keyframes driftB { to { transform: translate(-26px, -10px) } }
+
+.token { transition: opacity 200ms; }
+.tokenGlow { fill: #ffe39a; opacity: .25; }
+.tokenPulse { fill: none; stroke: #fff2c8; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: tpulse 1.4s ease-out infinite; }
+@keyframes tpulse { from { transform: scale(1); opacity: .9 } to { transform: scale(2.2); opacity: 0 } }
+.tokenBody { fill: #f0cf7f; stroke: #fff6dc; stroke-width: 2.5; }
+.tokenGem { fill: #3a2a0c; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fogA, .fogB, .enemy .crystal, .burst, .chip, .nexusFlare { animation: none !important; }
+}
+
+/* ---- Island terrain ---- */
+.cliff { fill: #1c1a1f; }
+.cliffMid { fill: #3a3530; stroke: #4a443b; stroke-width: 1; }
+.grass { fill: #2a4126; }
+.grassTex { fill: #000; opacity: .55; }
+.plazaAlly { fill: #5d6875; opacity: .2; }
+.plazaEnemy { fill: #6d5a5f; opacity: .2; }
+.dirt { fill: none; stroke: #7a6b4b; stroke-width: 22; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+.dirtEdge { fill: none; stroke: #b39e6e; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; opacity: .35; }
+.riverBank { fill: none; stroke: #2f3d2b; stroke-width: 46; stroke-linecap: round; opacity: .9; }
+.water { fill: none; stroke: #2d6f86; stroke-width: 34; stroke-linecap: round; }
+.shimmer { fill: none; stroke: #8fd6e8; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 10 26; opacity: .5; animation: flow 6s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -360 } }
+.pitRim { fill: #4a4a44; stroke: #6a675c; stroke-width: 2; }
+.pit { fill: #26323a; }
+.jungle path { fill: #1f3a1e; stroke: #2a4a26; stroke-width: 2; }
+.trees circle { fill: #2b5228; }
+.trees .treeShade { fill: #142813; }
+.trees .treeLight { fill: #4b7a3a; opacity: .7; }
+.camp { fill: #8a7552; opacity: .8; }
+.laneActive { fill: none; stroke: #f0cf7f; stroke-width: 2; stroke-dasharray: 2 7; stroke-linecap: round; stroke-linejoin: round; opacity: .55; }
+.clouds ellipse { fill: #dfe8f5; opacity: .16; }
+.fog ellipse { fill: #e6eef8; opacity: .1; }
+@media (prefers-reduced-motion: reduce) { .tokenPulse, .shimmer { animation: none !important; } }
+
+/* ---- Game mode ---- */
+.shake { animation: shake 320ms linear; }
+@keyframes shake { 20% { transform: translate(5px,-4px) } 40% { transform: translate(-5px,4px) } 60% { transform: translate(3px,0) } 80% { transform: translate(-2px,2px) } }
+.shock { fill: none; stroke: #fff6d8; stroke-width: 3; transform-box: fill-box; transform-origin: center; animation: shock 700ms ease-out forwards; }
+@keyframes shock { from { transform: scale(.3); opacity: 1 } to { transform: scale(9); opacity: 0 } }
+.banner { position: absolute; left: 50%; top: 2%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 2px;
+  pointer-events: none; animation: banner 1100ms cubic-bezier(.2,.8,.3,1) forwards; text-shadow: 0 2px 12px rgba(0,0,0,.7); }
+.banner span { font: 700 12px/1 system-ui, sans-serif; letter-spacing: .2em; color: var(--c); }
+.banner b { font-family: system-ui, sans-serif; font-weight: 800; color: var(--c); }
+@keyframes banner { 0% { opacity: 0; transform: translate(-50%, 10px) scale(.9) } 15% { opacity: 1; transform: translate(-50%, 0) scale(1) } 75% { opacity: 1 } 100% { opacity: 0; transform: translate(-50%, -12px) } }
+.victory { position: absolute; left: 50%; top: 40%; transform: translateX(-50%); font: 700 clamp(20px, 3vw, 32px)/1 Georgia, serif; letter-spacing: .2em;
+  color: #f0cf7f; text-shadow: 0 0 24px rgba(240,207,127,.6), 0 2px 10px rgba(0,0,0,.8); white-space: nowrap; pointer-events: none; animation: rise 700ms 300ms cubic-bezier(.2,.8,.3,1) both; }
+@keyframes rise { from { opacity: 0; transform: translate(-50%, 12px) } }
+@media (prefers-reduced-motion: reduce) { .shake, .shock, .banner { animation: none !important; } }
