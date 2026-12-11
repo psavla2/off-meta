@@ -128,6 +128,15 @@ export default function FaqPage() {
         <Link href="/settings" className="hover:text-muted transition-colors">Settings</Link>
         <span>·</span>
         <Link href="/privacy" className="hover:text-muted transition-colors">Privacy</Link>
+        <span>·</span>
+        <a
+          href="https://ko-fi.com/psavla2"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-accent/80 hover:text-accent transition-colors"
+        >
+          Support ☕
+        </a>
       </footer>
     </main>
   );

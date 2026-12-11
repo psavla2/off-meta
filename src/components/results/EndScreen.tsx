@@ -311,6 +311,30 @@ export function EndScreen({ result, mode, onPlayAgain }: EndScreenProps) {
 
             {/* Got an idea for a question? */}
             <QuestionIdeaForm />
+
+            {/* Subtle voluntary tip jar */}
+            <div className="mt-4 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+              <span className="text-xs text-muted">
+                Free, no ads — enjoyed today&apos;s Daily?
+              </span>
+              <a
+                href="https://ko-fi.com/psavla2"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-accent/40 bg-accent/10 px-3 py-1.5 text-xs font-semibold text-accent hover:bg-accent/20 hover:border-accent transition-colors"
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M17 8h1a4 4 0 010 8h-1M3 8h14v9a4 4 0 01-4 4H7a4 4 0 01-4-4V8zM6 2v2M10 2v2M14 2v2"
+                    stroke="currentColor"
+                    strokeWidth="1.75"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+                Buy me a coffee
+              </a>
+            </div>
           </div>
         </div>
       </div>

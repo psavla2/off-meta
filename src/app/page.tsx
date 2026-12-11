@@ -394,6 +394,14 @@ export default function HomePage() {
               <Link href="/faq" className="hover:text-muted transition-colors">FAQ</Link>
               <Link href="/privacy" className="hover:text-muted transition-colors">Privacy</Link>
               <Link href="/settings" className="hover:text-muted transition-colors">Settings</Link>
+              <a
+                href="https://ko-fi.com/psavla2"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-accent/80 hover:text-accent transition-colors"
+              >
+                Support ☕
+              </a>
             </div>
           </footer>
         </div>
