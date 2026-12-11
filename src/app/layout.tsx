@@ -43,6 +43,9 @@ export const metadata: Metadata = {
     description:
       "Seven League prompts a day. Popular answers score Iron. Pick what nobody else would.",
   },
+  verification: {
+    google: "ZNDZDLDWj6oQVx26UVqpyGYWqcRljJaHmp6iId4Ma64",
+  },
   robots: {
     index: true,
     follow: true,
