@@ -4,6 +4,11 @@ import { useEffect, useRef, useState } from "react";
 import { loadSettings, shouldReduceMotion } from "@/lib/settings";
 
 const PROMPT_DURATION_MS = 25_000;
+const SIZE = 56;
+const CENTER = SIZE / 2;
+const RADIUS = 23;
+const INNER_RADIUS = 17;
+const CIRCUMFERENCE = 2 * Math.PI * RADIUS;
 
 interface MovingTimerBarProps {
   active: boolean;
@@ -12,41 +17,17 @@ interface MovingTimerBarProps {
 }
 
 /**
- * Zero-reflow moving timer bar + gliding seconds label.
- * Uses only GPU compositor transforms (`scaleX` + `translate3d`) with a cached
- * container width so there are ZERO layout/reflow passes while typing on mobile.
- * In Low Power / No Animation mode, throttles visual bar paints to ~10fps (~6x less CPU).
+ * Hextech gold circular countdown dial with draining outer arc, inner ring,
+ * subtle sweep hand, and centered seconds readout.
+ * Updates SVG strokeDashoffset & hand rotation directly via refs (zero layout reflows),
+ * and throttles paint cadence to ~10fps in Low Power / No Animation mode.
  */
 export function MovingTimerBar({ active, resetKey, onExpire }: MovingTimerBarProps) {
   const [seconds, setSeconds] = useState(25);
-  const containerRef = useRef<HTMLDivElement>(null);
-  const barRef = useRef<HTMLDivElement>(null);
-  const dotRef = useRef<HTMLDivElement>(null);
-  const labelRef = useRef<HTMLSpanElement>(null);
-  const widthRef = useRef<number>(0);
-  const labelWidthRef = useRef<number>(28);
+  const arcRef = useRef<SVGCircleElement>(null);
+  const handRef = useRef<SVGLineElement>(null);
   const onExpireRef = useRef(onExpire);
   onExpireRef.current = onExpire;
-
-  // Measure container width once and on resize (never inside rAF)
-  useEffect(() => {
-    const el = containerRef.current;
-    if (!el) return;
-    const measure = () => {
-      widthRef.current = el.clientWidth;
-      if (labelRef.current) {
-        labelWidthRef.current = Math.max(24, labelRef.current.offsetWidth);
-      }
-    };
-    measure();
-    if (typeof ResizeObserver !== "undefined") {
-      const ro = new ResizeObserver(measure);
-      ro.observe(el);
-      return () => ro.disconnect();
-    }
-    window.addEventListener("resize", measure, { passive: true });
-    return () => window.removeEventListener("resize", measure);
-  }, []);
 
   useEffect(() => {
     if (!active) return;
@@ -60,18 +41,12 @@ export function MovingTimerBar({ active, resetKey, onExpire }: MovingTimerBarPro
     let raf = 0;
 
     const applyVisual = (fraction: number) => {
-      const w = widthRef.current || containerRef.current?.clientWidth || 0;
-      const x = w * fraction;
-      if (barRef.current) {
-        barRef.current.style.transform = `scaleX(${fraction})`;
+      if (arcRef.current) {
+        arcRef.current.style.strokeDashoffset = String(CIRCUMFERENCE * (1 - fraction));
       }
-      if (dotRef.current) {
-        dotRef.current.style.transform = `translate3d(${x}px, -50%, 0)`;
-        dotRef.current.style.opacity = fraction > 0.005 ? "1" : "0";
-      }
-      if (labelRef.current) {
-        const labelX = Math.max(0, x - labelWidthRef.current);
-        labelRef.current.style.transform = `translate3d(${labelX}px, 0, 0)`;
+      if (handRef.current) {
+        const angle = (1 - fraction) * 360;
+        handRef.current.setAttribute("transform", `rotate(${angle.toFixed(1)} ${CENTER} ${CENTER})`);
       }
     };
 
@@ -112,54 +87,95 @@ export function MovingTimerBar({ active, resetKey, onExpire }: MovingTimerBarPro
 
   const urgent = seconds <= 5;
   const critical = seconds <= 3;
-  const timerColor = critical
+  const strokeColor = critical
     ? "var(--error)"
     : urgent
       ? "var(--tier-gold)"
       : "var(--accent)";
 
-  return (
-    <div ref={containerRef} className="mt-4 w-full">
-      {/* Gliding seconds label positioned via GPU translate3d */}
-      <div className="relative h-5 w-full mb-1.5">
-        <span
-          ref={labelRef}
-          className={`inline-block text-sm font-semibold tabular-nums leading-5 ${
-            critical
-              ? "text-error animate-timer-pulse"
-              : urgent
-                ? "text-tier-gold"
-                : "text-muted"
-          }`}
-          style={{
-            willChange: "transform",
-          }}
-        >
-          {seconds}s
-        </span>
-      </div>
+  const textColor = critical
+    ? "text-error animate-timer-pulse"
+    : urgent
+      ? "text-tier-gold"
+      : "text-accent";
 
-      {/* Draining timer bar with GPU-accelerated scaleX and leading dot */}
-      <div className="relative h-[4px] w-full rounded-full bg-card-border/40">
-        <div
-          ref={barRef}
-          className="h-full w-full origin-left rounded-full"
-          style={{
-            transform: "scaleX(1)",
-            backgroundColor: timerColor,
-            willChange: "transform",
-          }}
+  return (
+    <div
+      className="relative shrink-0 w-[52px] h-[52px] sm:w-[56px] sm:h-[56px] select-none"
+      role="timer"
+      aria-label={`${seconds} seconds remaining`}
+    >
+      <svg
+        viewBox={`0 0 ${SIZE} ${SIZE}`}
+        className="w-full h-full block"
+        aria-hidden="true"
+      >
+        {/* Dark Hextech dial face + subtle outer rim */}
+        <circle
+          cx={CENTER}
+          cy={CENTER}
+          r={RADIUS + 3}
+          fill="#091322"
+          stroke="rgba(200, 170, 110, 0.18)"
+          strokeWidth="1.25"
         />
-        <div
-          ref={dotRef}
-          className="pointer-events-none absolute left-0 top-1/2 -ml-1 h-2 w-2 rounded-full"
-          style={{
-            backgroundColor: timerColor,
-            boxShadow: `0 0 6px ${timerColor}`,
-            willChange: "transform",
-          }}
+
+        {/* Faint background track for outer progress ring */}
+        <circle
+          cx={CENTER}
+          cy={CENTER}
+          r={RADIUS}
+          fill="none"
+          stroke="rgba(200, 170, 110, 0.16)"
+          strokeWidth="3"
         />
-      </div>
+
+        {/* Inner decorative hairline ring */}
+        <circle
+          cx={CENTER}
+          cy={CENTER}
+          r={INNER_RADIUS}
+          fill="none"
+          stroke={strokeColor}
+          strokeOpacity="0.28"
+          strokeWidth="1"
+        />
+
+        {/* Subtle sweeping clock hand behind the number */}
+        <line
+          ref={handRef}
+          x1={CENTER}
+          y1={CENTER}
+          x2={CENTER}
+          y2={CENTER - INNER_RADIUS + 1}
+          stroke={strokeColor}
+          strokeOpacity="0.32"
+          strokeWidth="1.75"
+          strokeLinecap="round"
+        />
+
+        {/* Active draining arc (starts at 12 o'clock) */}
+        <circle
+          ref={arcRef}
+          cx={CENTER}
+          cy={CENTER}
+          r={RADIUS}
+          fill="none"
+          stroke={strokeColor}
+          strokeWidth="3"
+          strokeLinecap="round"
+          strokeDasharray={CIRCUMFERENCE}
+          strokeDashoffset={0}
+          transform={`rotate(-90 ${CENTER} ${CENTER})`}
+        />
+      </svg>
+
+      {/* Centered seconds readout */}
+      <span
+        className={`pointer-events-none absolute inset-0 flex items-center justify-center font-title text-base sm:text-lg font-bold tabular-nums leading-none ${textColor}`}
+      >
+        {seconds}
+      </span>
     </div>
   );
 }

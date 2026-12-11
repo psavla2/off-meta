@@ -259,9 +259,9 @@ export function GameCard({
       <div className="mt-8">
         {isActive && (
           <div>
-            {/* Underline input + submit arrow */}
-            <div className="flex items-end gap-3">
-              <div className="flex-1">
+            {/* Underline input + submit arrow + circular Hextech timer */}
+            <div className="flex items-start gap-2.5 sm:gap-3">
+              <div className="flex-1 min-w-0">
                 <GuessInput
                   packId={packId}
                   disabled={false}
@@ -277,28 +277,28 @@ export function GameCard({
                   flashError={flashError}
                 />
               </div>
-              <button
-                type="button"
-                onMouseDown={(e) => e.preventDefault()}
-                onClick={() => submitRef.current?.()}
-                disabled={submitting}
-                className={`shrink-0 w-11 h-11 rounded-full border-2 border-accent/40 flex items-center justify-center text-accent/60 hover:border-accent hover:text-accent transition-colors mb-[2px] cursor-pointer ${
-                  submitting ? "opacity-50" : ""
-                }`}
-                aria-label="Submit"
-              >
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                </svg>
-              </button>
+              <div className="flex items-center gap-2 sm:gap-2.5 shrink-0 pt-0.5">
+                <button
+                  type="button"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => submitRef.current?.()}
+                  disabled={submitting}
+                  className={`shrink-0 w-11 h-11 rounded-full border-2 border-accent/40 flex items-center justify-center text-accent/60 hover:border-accent hover:text-accent transition-colors cursor-pointer ${
+                    submitting ? "opacity-50" : ""
+                  }`}
+                  aria-label="Submit"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                  </svg>
+                </button>
+                <MovingTimerBar
+                  active={isActive}
+                  resetKey={`${prompt.id}-${promptIndex}`}
+                  onExpire={handleTimerExpire}
+                />
+              </div>
             </div>
-
-            {/* Moving timer — GPU-accelerated bar + gliding seconds label */}
-            <MovingTimerBar
-              active={isActive}
-              resetKey={`${prompt.id}-${promptIndex}`}
-              onExpire={handleTimerExpire}
-            />
           </div>
         )}
 
