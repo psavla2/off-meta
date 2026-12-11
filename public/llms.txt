@@ -14,7 +14,7 @@ Off-Meta is a web-based League of Legends daily trivia game built for players wh
   - Gold: +25 LP
   - Diamond: +50 LP
   - Master: +75 LP
-  - Challenger: +100 LP (rarest answer; at most one curated Challenger answer per prompt, shifting to live player pick percentages once 15+ players answer)
+  - Challenger: +100 LP (rarest answer; fixed obscurity tiers per prompt with at most one Challenger answer so every player on the same Daily is scored identically)
 - **Typo tolerance:** Lenient nearest-word typo detection asks "Did you mean <answer>?" before locking in, with no spoiler dropdown while typing.
 - **Wordle-style sharing:** Copy a spoiler-free 7-square emoji grid (`Off-Meta #1`) plus a downloadable Share Card and score distribution chart ("Better than X% of players").
 - **Modes:** Daily mode (same 7 prompts globally, resets at 00:00 UTC, tracks daily streaks) and Unlimited mode (random 7-prompt runs anytime).

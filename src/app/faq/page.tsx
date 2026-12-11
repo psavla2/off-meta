@@ -18,7 +18,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How are rank tiers and LP calculated?",
     answer:
-      "Every valid answer earns Iron (+5 LP), Silver (+15 LP), Gold (+25 LP), Diamond (+50 LP), Master (+75 LP), or Challenger (+100 LP). Once at least 15 players have answered a prompt, tiers reflect live player pick percentages. Before that, each prompt uses curated obscurity tiers with every rank Iron through Challenger represented and at most one Challenger answer per prompt.",
+      "Every valid answer earns Iron (+5 LP), Silver (+15 LP), Gold (+25 LP), Diamond (+50 LP), Master (+75 LP), or Challenger (+100 LP). Each prompt uses fixed obscurity tiers — with every rank Iron through Challenger represented and at most one Challenger answer per prompt — so tiers never shift mid-day and every player on the same Daily is scored fairly on the exact same table.",
   },
   {
     question: "What happens if I misspell an answer?",

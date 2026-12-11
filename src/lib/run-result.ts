@@ -1,9 +1,8 @@
 import { storage, kv, type RunRecord } from "./storage";
 import { getPrompt } from "./packs/loader";
 import { rankFromLP, answerPercentage } from "./scoring/tiers";
-import { computePromptTiers } from "./scoring/rarity";
 import { generateShareText, getDayNumber } from "./scoring/share";
-import type { AnswerTier } from "./packs/types";
+import { FAME_TO_TIER, type AnswerTier } from "./packs/types";
 
 export async function buildRunResultPayload(params: {
   run: RunRecord;
@@ -42,27 +41,14 @@ export async function buildRunResultPayload(params: {
           )
         );
 
-        const combinedCounts = new Map<string, number>();
         for (let idx = 0; idx < prompt.answers.length; idx++) {
           const answer = prompt.answers[idx];
+          const resolvedTier = FAME_TO_TIER[answer.fame] ?? "iron";
+          answerPool.push({ canonical: answer.canonical, tier: resolvedTier });
+
           const count =
             (persistedCounts.get(answer.canonical) ?? 0) +
             Number(bufferedCounts[idx] ?? 0);
-          combinedCounts.set(answer.canonical, count);
-        }
-
-        const tierMap = computePromptTiers(
-          prompt.answers,
-          combinedCounts,
-          promptTotalAnswers
-        );
-
-        for (let idx = 0; idx < prompt.answers.length; idx++) {
-          const answer = prompt.answers[idx];
-          const resolvedTier = tierMap.get(answer.canonical) ?? "iron";
-          answerPool.push({ canonical: answer.canonical, tier: resolvedTier });
-
-          const count = combinedCounts.get(answer.canonical) ?? 0;
           const pct = answerPercentage(count, total);
 
           if (count > 0) {

@@ -48,7 +48,7 @@ export function RarityLadder() {
         <div className="overflow-hidden">
           <div className="glass-card rounded-xl p-4 space-y-2">
             <p className="text-xs text-muted mb-3 leading-relaxed">
-              Rarer answers score more LP. Tiers shift based on what % of players gave each answer.
+              Rarer answers score more LP. Tiers stay locked all day so every player on the Daily is scored fairly.
             </p>
             {TIERS.map((tier) => (
               <div
