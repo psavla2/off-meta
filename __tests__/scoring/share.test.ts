@@ -21,7 +21,7 @@ describe("generateShareText", () => {
     ];
     const text = generateShareText("daily", 42, results, 355, "Diamond");
     expect(text).toBe(
-      "Off-Meta Daily #42\n🟫⬜🟨🟨💎💎👑\nLP: 355/700 — Diamond\noffmeta.gg"
+      "Off-Meta Daily #42\n🟫⬜🟨🟨💎💎👑\nLP: 355/700 — Diamond\noffmeta-lol.vercel.app"
     );
   });
 
@@ -96,7 +96,7 @@ describe("buildShareText (Wordle-style)", () => {
       lp: 270,
       finalRank: "Gold",
     });
-    expect(text).toBe("Off-Meta #1\n🟪⬜🟨🟦🟫🟧⬛\n270/700 LP · Gold");
+    expect(text).toBe("Off-Meta #1\n🟪⬜🟨🟦🟫🟧⬛\n270/700 LP · Gold\nhttps://offmeta-lol.vercel.app");
   });
 
   it("formats unlimited results without a daily number", () => {
@@ -107,6 +107,6 @@ describe("buildShareText (Wordle-style)", () => {
       lp: 5,
       finalRank: "Iron",
     });
-    expect(text).toBe("Off-Meta Unlimited\n🟫⬛⬛⬛⬛⬛⬛\n5/700 LP · Iron");
+    expect(text).toBe("Off-Meta Unlimited\n🟫⬛⬛⬛⬛⬛⬛\n5/700 LP · Iron\nhttps://offmeta-lol.vercel.app");
   });
 });

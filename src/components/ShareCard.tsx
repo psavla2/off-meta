@@ -121,7 +121,7 @@ export default function ShareCard({ daily, results, lp, maxLp = 700, finalRank, 
         {/* footer */}
         <div style={{ display: 'flex', flexGrow: 1 }} />
         <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-          <div style={{ fontSize: 24, fontWeight: 600, color: '#e2b85c' }}>offmeta.gg</div>
+          <div style={{ fontSize: 22, fontWeight: 600, color: '#e2b85c' }}>offmeta-lol.vercel.app</div>
           <div style={{ fontSize: 22, color: '#6f7893' }}>Can you go off-meta?</div>
         </div>
       </div>

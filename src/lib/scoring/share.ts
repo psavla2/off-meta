@@ -24,7 +24,7 @@ interface PromptResult {
  *   Off-Meta Daily #42
  *   🟫⬜🟨💎💎🟪👑
  *   LP: 385/700 — Diamond
- *   offmeta.gg
+ *   offmeta-lol.vercel.app
  */
 export function generateShareText(
   mode: "daily" | "unlimited",
@@ -32,7 +32,7 @@ export function generateShareText(
   results: PromptResult[],
   totalLp: number,
   finalRank: string,
-  siteUrl: string = "offmeta.gg"
+  siteUrl: string = "offmeta-lol.vercel.app"
 ): string {
   const header =
     mode === "daily"

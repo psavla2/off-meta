@@ -27,6 +27,7 @@ export type ShareInput = {
  *   Off-Meta #1
  *   🟪⬜🟨🟦🟫🟧⬛
  *   385/700 LP · Diamond
+ *   https://offmeta-lol.vercel.app
  */
 export function buildShareText(input: ShareInput): string {
   const header =
@@ -38,7 +39,7 @@ export function buildShareText(input: ShareInput): string {
     .join('');
   const rank = input.finalRank ?? 'Unranked';
   const summary = `${input.lp}/700 LP \u00B7 ${rank}`;
-  return `${header}\n${tiles}\n${summary}`;
+  return `${header}\n${tiles}\n${summary}\nhttps://offmeta-lol.vercel.app`;
 }
 
 async function copyToClipboard(text: string): Promise<boolean> {
