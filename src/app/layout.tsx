@@ -83,14 +83,17 @@ const APP_JSON_LD = {
   },
 };
 
+const SETTINGS_INIT_SCRIPT = `(function(){try{var r=document.documentElement;var m=window.matchMedia('(max-width: 767px)').matches||(window.matchMedia('(pointer: coarse)').matches&&window.matchMedia('(max-width: 1024px)').matches)||/Android|iPhone|iPod|Mobile/i.test(navigator.userAgent);if(m)r.setAttribute('data-mobile','true');var raw=localStorage.getItem('offmeta_settings');var s=raw?JSON.parse(raw):(m?{noAnimations:true,lowPower:true,colorBlind:false}:{});if(s.noAnimations)r.setAttribute('data-no-animations','true');if(s.lowPower)r.setAttribute('data-low-power','true');if(s.colorBlind)r.setAttribute('data-colorblind','true');}catch(e){}})();`;
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: SETTINGS_INIT_SCRIPT }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(APP_JSON_LD) }}

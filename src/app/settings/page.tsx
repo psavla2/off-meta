@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   DEFAULT_SETTINGS,
+  isMobileDevice,
   loadSettings,
   resetSettings,
   updateSetting,
@@ -24,8 +25,10 @@ export default function SettingsPage() {
   const [settings, setSettings] = useState<UserSettings>(DEFAULT_SETTINGS);
   const [soundEnabled, setSoundEnabled] = useState(true);
   const [savedNote, setSavedNote] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
+    setIsMobile(isMobileDevice());
     setSettings(loadSettings());
     setSoundEnabled(!isSoundMuted());
   }, []);
@@ -93,6 +96,12 @@ export default function SettingsPage() {
       </div>
 
       {/* Settings list */}
+      {isMobile && (
+        <div className="mb-4 rounded-xl border border-accent/30 bg-accent/10 px-4 py-3 text-xs text-muted leading-relaxed">
+          <strong className="text-foreground">Mobile optimization active by default:</strong>{" "}
+          No Animation Mode and Low Power Mode start enabled on phones for smoother gameplay. You can toggle either off below anytime.
+        </div>
+      )}
       <div className="space-y-3">
         <SettingRow
           title="No Animation Mode"

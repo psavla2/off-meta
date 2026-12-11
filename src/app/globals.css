@@ -118,23 +118,31 @@
   --font-condensed: "Spiegel", var(--font-barlow-condensed), system-ui, sans-serif;
 }
 
-html, body {
+html {
+  background-color: var(--bg);
+}
+
+body {
   background: linear-gradient(
     180deg,
     #0d1a2e 0%,
     var(--bg) 40%,
     #060e1a 100%
   );
-  background-attachment: fixed;
-}
-
-body {
   color: var(--text);
   font-family: var(--font-body);
   min-height: 100dvh;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+a,
+input,
+[role="switch"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 /* ================================================================
@@ -708,7 +716,9 @@ html[data-low-power="true"] *::after {
 html[data-low-power="true"] .grain,
 html[data-low-power="true"] .logo-embers,
 html[data-low-power="true"] .map-embers-wrap,
-html[data-low-power="true"] .shooting-star {
+html[data-low-power="true"] .shooting-star,
+html[data-low-power="true"] .logo-wrap::after,
+html[data-low-power="true"] .btn-sheen::before {
   display: none !important;
 }
 html[data-low-power="true"] .glass-card {

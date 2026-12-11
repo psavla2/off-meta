@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef, useCallback, useMemo } from "react";
+import { useState, useEffect, useCallback, useMemo } from "react";
 import type { RunResult } from "@/hooks/useGameState";
 import { buildShareImageUrl, downloadCard, shareResult } from "@/lib/share";
 import type { ShareInput } from "@/lib/share";
@@ -91,13 +91,13 @@ function DailyCountdown() {
 
 /* ---- LP count-up ---- */
 function useLpCountUp(target: number, duration = 700) {
-  const [value, setValue] = useState(0);
-  const reduced = useRef(false);
+  const [value, setValue] = useState(target);
   useEffect(() => {
-    reduced.current = shouldReduceMotion();
-  }, []);
-  useEffect(() => {
-    if (reduced.current) { setValue(target); return; }
+    if (shouldReduceMotion()) {
+      setValue(target);
+      return;
+    }
+    setValue(0);
     const start = performance.now();
     let raf = 0;
     const tick = (now: number) => {

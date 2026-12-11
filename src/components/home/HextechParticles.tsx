@@ -10,7 +10,8 @@ import { shouldReduceMotion, subscribeSettings } from "@/lib/settings";
  */
 export function HextechParticles() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [disabled, setDisabled] = useState(false);
+  // Start disabled until mount confirms motion is enabled so no GPU canvas is allocated on mobile/low-power
+  const [disabled, setDisabled] = useState(true);
 
   useEffect(() => {
     const sync = () => setDisabled(shouldReduceMotion());
@@ -127,6 +128,8 @@ export function HextechParticles() {
       window.removeEventListener("resize", onResize);
     };
   }, [disabled]);
+
+  if (disabled) return null;
 
   return (
     <canvas

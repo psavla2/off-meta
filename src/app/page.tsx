@@ -57,7 +57,9 @@ function DigitSlot({ ch }: { ch: string }) {
 
 function DailyCountdown() {
   const [time, setTime] = useState("00:00:00");
+  const [simple, setSimple] = useState(true);
   useEffect(() => {
+    setSimple(shouldReduceMotion());
     const tick = () => {
       const diff = getMsUntilNextDailyUtc();
       const h = String(Math.floor(diff / 3600000)).padStart(2, "0");
@@ -69,6 +71,12 @@ function DailyCountdown() {
     const id = setInterval(tick, 1000);
     return () => clearInterval(id);
   }, []);
+
+  if (simple) {
+    return (
+      <span className="font-semibold tabular-nums text-foreground">{time}</span>
+    );
+  }
 
   const chars = time.split("");
   return (

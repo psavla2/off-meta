@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useState, type ReactNode, type CSSProperties } from 'react';
 import s from './HomeScene.module.css';
-import { shouldReduceMotion } from '@/lib/settings';
+import { loadSettings, shouldReduceMotion, subscribeSettings } from '@/lib/settings';
 
 const v = (o: Record<string, string | number>) => o as CSSProperties;
 
@@ -10,17 +10,45 @@ const v = (o: Record<string, string | number>) => o as CSSProperties;
  * - `backdrop`: e.g. <IslandStage wards={false}><RiftMap className={mapFill} /></IslandStage>
  *   makes the map itself the background, zoomed to fill the screen.
  * - `particles`: your animated constellation-dots layer; drawn above the map, below the content.
+ *
+ * In Low Power Mode (auto-enabled on mobile) or on narrow mobile viewports,
+ * the heavy 3D RiftMap backdrop and particle canvas are never mounted so phones
+ * avoid rasterizing ~450 SVG nodes + a 3D perspective layer.
  */
 export default function HomeScene({ children, backdrop, particles, dim }: { children: ReactNode; backdrop?: ReactNode; particles?: ReactNode; dim?: boolean }) {
+  // Start conservatively as true so mobile never briefly downloads/mounts the 3D map before hydration
+  const [skipBackdrop, setSkipBackdrop] = useState(true);
+  const [skipParticles, setSkipParticles] = useState(true);
+
+  useEffect(() => {
+    const sync = () => {
+      const settings = loadSettings();
+      const narrow = window.matchMedia('(max-width: 767px)').matches;
+      setSkipBackdrop(settings.lowPower || narrow);
+      setSkipParticles(shouldReduceMotion() || narrow);
+    };
+    sync();
+    const mq = window.matchMedia('(max-width: 767px)');
+    mq.addEventListener('change', sync);
+    const unsub = subscribeSettings(sync);
+    return () => {
+      mq.removeEventListener('change', sync);
+      unsub();
+    };
+  }, []);
+
+  const showBackdrop = Boolean(backdrop) && !skipBackdrop;
+  const showParticles = Boolean(particles) && !skipParticles;
+
   return (
-    <div className={`${s.scene} ${backdrop ? s.hasBackdrop : ''} ${dim ? s.dim : ''}`}>
+    <div className={`${s.scene} ${showBackdrop ? s.hasBackdrop : ''} ${dim ? s.dim : ''}`}>
       <div className={s.bg} aria-hidden>
         <div className={s.base} />
-        {backdrop && <div className={s.backdrop}>{backdrop}</div>}
+        {showBackdrop && <div className={s.backdrop}>{backdrop}</div>}
         <div className={s.legible} />
         <div className={s.vignette} />
         <div className={s.bottomFade} />
-        {particles && <div className={s.particles}>{particles}</div>}
+        {showParticles && <div className={s.particles}>{particles}</div>}
       </div>
       <div className={s.content}>{children}</div>
     </div>

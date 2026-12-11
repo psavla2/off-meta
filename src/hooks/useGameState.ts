@@ -4,6 +4,7 @@ import { useState, useCallback, useRef } from "react";
 import type { AnswerTier } from "@/lib/packs/types";
 import { getTodayUtcDate } from "@/lib/scoring/share";
 import { loadSavedDailyResult, saveDailyResult } from "@/lib/daily-cache";
+import { shouldReduceMotion } from "@/lib/settings";
 
 export type GamePhase =
   | "idle"
@@ -285,8 +286,12 @@ export function useGameState(): UseGameStateReturn {
   const advanceToNextPrompt = useCallback(() => {
     const nextIndex = currentPromptIndex + 1;
     if (nextIndex >= 7) {
+      if (shouldReduceMotion()) {
+        setPhase("run_complete");
+        return;
+      }
       setPhase("traveling");
-      // Brief travel animation to enemy nexus, then complete
+      // Brief travel animation to enemy nexus on desktop, then complete
       setTimeout(() => setPhase("run_complete"), 1600);
       return;
     }

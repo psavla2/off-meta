@@ -36,7 +36,6 @@
 .nexusFlare { animation: flare 1.2s ease-out; transform-box: fill-box; transform-origin: center; }
 @keyframes flare { 30% { transform: scale(1.6); opacity: 1 } }
 
-.fog ellipse { fill: #9fb3d9; opacity: .07; }
 .fogA { animation: driftA 14s ease-in-out infinite alternate; }
 .fogB { animation: driftB 17s ease-in-out infinite alternate; }
 @keyframes driftA { to { transform: translate(30px, 14px) } }
@@ -74,8 +73,6 @@
 .trees .treeLight { fill: #4b7a3a; opacity: .7; }
 .camp { fill: #8a7552; opacity: .8; }
 .laneActive { fill: none; stroke: #f0cf7f; stroke-width: 2; stroke-dasharray: 2 7; stroke-linecap: round; stroke-linejoin: round; opacity: .55; }
-.clouds ellipse { fill: #dfe8f5; opacity: .16; }
-.fog ellipse { fill: #e6eef8; opacity: .1; }
 @media (prefers-reduced-motion: reduce) { .tokenPulse, .shimmer { animation: none !important; } }
 
 /* ---- Game mode ---- */

@@ -192,8 +192,13 @@ export default function RiftMap({ className, results, onAnimationEnd, onVictory,
     if (controlled) return;
     if (reduced) { place(pointAt(lane, 0.05)); trail(0); setDown(0); return; }
 
-    let raf = 0, start = performance.now(), lastDown = -1, lastLoop = -1, lastFade = false, laneT = 0.05;
+    const start = performance.now();
+    let raf = 0, lastDraw = 0, lastDown = -1, lastLoop = -1, lastFade = false, laneT = 0.05;
     const tick = (now: number) => {
+      raf = requestAnimationFrame(tick);
+      if (document.hidden) return;
+      if (now - lastDraw < 32) return; // ~30fps cap halves GPU/CPU cost for ambient preview
+      lastDraw = now;
       const elapsed = now - start;
       const n = Math.floor(elapsed / total);
       let e = elapsed % total, d = 0, fade = false;
@@ -214,7 +219,6 @@ export default function RiftMap({ className, results, onAnimationEnd, onVictory,
       trail(laneT);
       if (d !== lastDown) { lastDown = d; setDown(d); }
       if (fade !== lastFade) { lastFade = fade; setFading(fade); }
-      raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
@@ -315,12 +319,11 @@ export default function RiftMap({ className, results, onAnimationEnd, onVictory,
               <radialGradient id="rm-ground" cx="50%" cy="50%" r="60%">
                 <stop offset="0" stopColor="#1d2a45" /><stop offset="1" stopColor="#0f1729" />
               </radialGradient>
-              <filter id="rm-grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" /><feColorMatrix values="0 0 0 0 .7  0 0 0 0 .75  0 0 0 0 .9  0 0 0 .07 0" /></filter>
               <clipPath id="rm-island"><path d={ISLAND} /></clipPath>
               <radialGradient id="rm-vig" cx="50%" cy="50%" r="55%"><stop offset=".6" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity=".45" /></radialGradient>
-              <filter id="rm-grass"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="3" seed="7" /><feColorMatrix values="0 0 0 0 .18  0 0 0 0 .32  0 0 0 0 .14  0 0 0 .9 -.25" /><feComposite in2="SourceGraphic" operator="in" /></filter>
-              <filter id="rm-blur"><feGaussianBlur stdDeviation="10" /></filter>
-              <filter id="rm-soft"><feGaussianBlur stdDeviation="3" /></filter>
+              <radialGradient id="rm-grass-shade" cx="45%" cy="45%" r="65%"><stop offset="0" stopColor="#35582e" stopOpacity=".35" /><stop offset="1" stopColor="#172816" stopOpacity=".5" /></radialGradient>
+              <radialGradient id="rm-mist"><stop offset="0" stopColor="#e6eef8" stopOpacity=".14" /><stop offset="1" stopColor="#e6eef8" stopOpacity="0" /></radialGradient>
+              <radialGradient id="rm-cloud"><stop offset="0" stopColor="#dfe8f5" stopOpacity=".18" /><stop offset="1" stopColor="#dfe8f5" stopOpacity="0" /></radialGradient>
               <radialGradient id="rm-ally"><stop offset="0" stopColor="#f0cf7f" stopOpacity=".5" /><stop offset="1" stopColor="#f0cf7f" stopOpacity="0" /></radialGradient>
               <radialGradient id="rm-enemy"><stop offset="0" stopColor="#ff5f72" stopOpacity=".45" /><stop offset="1" stopColor="#ff5f72" stopOpacity="0" /></radialGradient>
             </defs>
@@ -330,7 +333,7 @@ export default function RiftMap({ className, results, onAnimationEnd, onVictory,
             <path d={ISLAND} transform="translate(0 13)" className={s.cliffMid} />
             <path d={ISLAND} className={s.grass} />
             <g clipPath="url(#rm-island)">
-            <path d={ISLAND} filter="url(#rm-grass)" className={s.grassTex} />
+            <path d={ISLAND} fill="url(#rm-grass-shade)" />
 
             {/* Base plazas */}
             <circle cx={ALLY.x - 10} cy={ALLY.y + 10} r="120" className={s.plazaAlly} />
@@ -402,16 +405,16 @@ export default function RiftMap({ className, results, onAnimationEnd, onVictory,
               );
             })()}
 
-            {/* Mist drifting over the jungle */}
-            <g className={s.fog} filter="url(#rm-blur)">
-              <ellipse cx="190" cy="210" rx="70" ry="30" className={s.fogA} />
-              <ellipse cx="410" cy="400" rx="80" ry="32" className={s.fogB} />
+            {/* Mist drifting over the jungle (radial gradients instead of SVG feGaussianBlur) */}
+            <g className={s.fog}>
+              <ellipse cx="190" cy="210" rx="85" ry="40" fill="url(#rm-mist)" className={s.fogA} />
+              <ellipse cx="410" cy="400" rx="95" ry="42" fill="url(#rm-mist)" className={s.fogB} />
             </g>
-            <g className={s.clouds} filter="url(#rm-blur)">
-              <ellipse cx="40" cy="300" rx="60" ry="120" className={s.fogA} />
-              <ellipse cx="300" cy="590" rx="160" ry="40" className={s.fogB} />
-              <ellipse cx="575" cy="330" rx="55" ry="110" className={s.fogB} />
-              <ellipse cx="260" cy="12" rx="150" ry="34" className={s.fogA} />
+            <g className={s.clouds}>
+              <ellipse cx="40" cy="300" rx="75" ry="135" fill="url(#rm-cloud)" className={s.fogA} />
+              <ellipse cx="300" cy="590" rx="175" ry="52" fill="url(#rm-cloud)" className={s.fogB} />
+              <ellipse cx="575" cy="330" rx="70" ry="125" fill="url(#rm-cloud)" className={s.fogB} />
+              <ellipse cx="260" cy="12" rx="165" ry="46" fill="url(#rm-cloud)" className={s.fogA} />
             </g>
 
             {/* Champion token */}

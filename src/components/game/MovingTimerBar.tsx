@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { loadSettings, shouldReduceMotion } from "@/lib/settings";
 
 const PROMPT_DURATION_MS = 25_000;
 
@@ -11,51 +12,76 @@ interface MovingTimerBarProps {
 }
 
 /**
- * Self-contained 60fps moving timer bar + gliding seconds label.
- * Updates DOM transforms/widths directly via refs inside requestAnimationFrame
- * and only triggers a React re-render once per second when the displayed integer changes,
- * keeping GameCard and GuessInput completely free of 60fps re-renders.
+ * Zero-reflow moving timer bar + gliding seconds label.
+ * Uses only GPU compositor transforms (`scaleX` + `translate3d`) with a cached
+ * container width so there are ZERO layout/reflow passes while typing on mobile.
+ * In Low Power / No Animation mode, throttles visual bar paints to ~10fps (~6x less CPU).
  */
 export function MovingTimerBar({ active, resetKey, onExpire }: MovingTimerBarProps) {
   const [seconds, setSeconds] = useState(25);
+  const containerRef = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLDivElement>(null);
   const dotRef = useRef<HTMLDivElement>(null);
-  const trackRef = useRef<HTMLDivElement>(null);
+  const labelRef = useRef<HTMLSpanElement>(null);
+  const widthRef = useRef<number>(0);
+  const labelWidthRef = useRef<number>(28);
   const onExpireRef = useRef(onExpire);
   onExpireRef.current = onExpire;
+
+  // Measure container width once and on resize (never inside rAF)
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+    const measure = () => {
+      widthRef.current = el.clientWidth;
+      if (labelRef.current) {
+        labelWidthRef.current = Math.max(24, labelRef.current.offsetWidth);
+      }
+    };
+    measure();
+    if (typeof ResizeObserver !== "undefined") {
+      const ro = new ResizeObserver(measure);
+      ro.observe(el);
+      return () => ro.disconnect();
+    }
+    window.addEventListener("resize", measure, { passive: true });
+    return () => window.removeEventListener("resize", measure);
+  }, []);
 
   useEffect(() => {
     if (!active) return;
 
     const startTime = performance.now();
+    const lowPower = loadSettings().lowPower || shouldReduceMotion();
+    const frameInterval = lowPower ? 100 : 16; // ~10fps on mobile/low-power, ~60fps on desktop
     let expired = false;
     let lastSec = 25;
+    let lastPaint = -Infinity;
     let raf = 0;
 
+    const applyVisual = (fraction: number) => {
+      const w = widthRef.current || containerRef.current?.clientWidth || 0;
+      const x = w * fraction;
+      if (barRef.current) {
+        barRef.current.style.transform = `scaleX(${fraction})`;
+      }
+      if (dotRef.current) {
+        dotRef.current.style.transform = `translate3d(${x}px, -50%, 0)`;
+        dotRef.current.style.opacity = fraction > 0.005 ? "1" : "0";
+      }
+      if (labelRef.current) {
+        const labelX = Math.max(0, x - labelWidthRef.current);
+        labelRef.current.style.transform = `translate3d(${labelX}px, 0, 0)`;
+      }
+    };
+
     setSeconds(25);
-    if (barRef.current) barRef.current.style.transform = "scaleX(1)";
-    if (dotRef.current) {
-      dotRef.current.style.left = "100%";
-      dotRef.current.style.opacity = "1";
-    }
-    if (trackRef.current) trackRef.current.style.width = "100%";
+    applyVisual(1);
 
     const tick = (now: number) => {
       const elapsed = now - startTime;
       const remaining = Math.max(0, PROMPT_DURATION_MS - elapsed);
       const fraction = remaining / PROMPT_DURATION_MS;
-      const pct = fraction * 100;
-
-      if (barRef.current) {
-        barRef.current.style.transform = `scaleX(${fraction})`;
-      }
-      if (dotRef.current) {
-        dotRef.current.style.left = `${pct}%`;
-        dotRef.current.style.opacity = pct > 0.5 ? "1" : "0";
-      }
-      if (trackRef.current) {
-        trackRef.current.style.width = `${pct}%`;
-      }
 
       const sec = Math.ceil(remaining / 1000);
       if (sec !== lastSec) {
@@ -64,9 +90,15 @@ export function MovingTimerBar({ active, resetKey, onExpire }: MovingTimerBarPro
       }
 
       if (remaining <= 0 && !expired) {
+        applyVisual(0);
         expired = true;
         onExpireRef.current();
         return;
+      }
+
+      if (now - lastPaint >= frameInterval) {
+        lastPaint = now;
+        applyVisual(fraction);
       }
 
       if (remaining > 0) {
@@ -87,34 +119,31 @@ export function MovingTimerBar({ active, resetKey, onExpire }: MovingTimerBarPro
       : "var(--accent)";
 
   return (
-    <div className="mt-4 w-full">
-      <div
-        ref={trackRef}
-        className="flex justify-end mb-1.5"
-        style={{
-          width: "100%",
-          minWidth: "2.25rem",
-        }}
-      >
+    <div ref={containerRef} className="mt-4 w-full">
+      {/* Gliding seconds label positioned via GPU translate3d */}
+      <div className="relative h-5 w-full mb-1.5">
         <span
-          key={seconds}
-          className={`inline-block text-sm font-semibold tabular-nums ${
+          ref={labelRef}
+          className={`inline-block text-sm font-semibold tabular-nums leading-5 ${
             critical
               ? "text-error animate-timer-pulse"
               : urgent
-                ? "text-tier-gold animate-timer-tick"
-                : "text-muted animate-timer-tick"
+                ? "text-tier-gold"
+                : "text-muted"
           }`}
+          style={{
+            willChange: "transform",
+          }}
         >
           {seconds}s
         </span>
       </div>
 
-      {/* Draining timer bar with GPU-accelerated scaleX and glowing leading edge */}
+      {/* Draining timer bar with GPU-accelerated scaleX and leading dot */}
       <div className="relative h-[4px] w-full rounded-full bg-card-border/40">
         <div
           ref={barRef}
-          className="h-full w-full origin-left rounded-full transition-colors duration-300"
+          className="h-full w-full origin-left rounded-full"
           style={{
             transform: "scaleX(1)",
             backgroundColor: timerColor,
@@ -123,11 +152,11 @@ export function MovingTimerBar({ active, resetKey, onExpire }: MovingTimerBarPro
         />
         <div
           ref={dotRef}
-          className="pointer-events-none absolute top-1/2 -translate-y-1/2 -translate-x-1/2 h-2 w-2 rounded-full transition-colors duration-300"
+          className="pointer-events-none absolute left-0 top-1/2 -ml-1 h-2 w-2 rounded-full"
           style={{
-            left: "100%",
             backgroundColor: timerColor,
             boxShadow: `0 0 6px ${timerColor}`,
+            willChange: "transform",
           }}
         />
       </div>

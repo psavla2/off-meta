@@ -75,6 +75,8 @@ export function GameCard({
   const [feedbackType, setFeedbackType] = useState<"error" | "info" | null>(null);
   const [didYouMean, setDidYouMean] = useState<string | null>(null);
   const [flashError, setFlashError] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const submittingRef = useRef(false);
   const cardRef = useRef<HTMLDivElement>(null);
   const submitRef = useRef<(() => void) | null>(null);
   const feedbackSeqRef = useRef(0);
@@ -154,7 +156,16 @@ export function GameCard({
 
   const handleGuess = useCallback(
     async (guess: string) => {
-      const result = await onSubmitGuess(guess);
+      if (submittingRef.current) return;
+      submittingRef.current = true;
+      setSubmitting(true);
+      let result: GuessResult;
+      try {
+        result = await onSubmitGuess(guess);
+      } finally {
+        submittingRef.current = false;
+        setSubmitting(false);
+      }
 
       if (result.correct) {
         const tier = (result.tier as AnswerTier) || "gold";
@@ -254,6 +265,7 @@ export function GameCard({
                 <GuessInput
                   packId={packId}
                   disabled={false}
+                  submitting={submitting}
                   onSubmit={handleGuess}
                   submitRef={submitRef}
                   feedbackMessage={feedback}
@@ -267,8 +279,12 @@ export function GameCard({
               </div>
               <button
                 type="button"
+                onMouseDown={(e) => e.preventDefault()}
                 onClick={() => submitRef.current?.()}
-                className="shrink-0 w-11 h-11 rounded-full border-2 border-accent/40 flex items-center justify-center text-accent/60 hover:border-accent hover:text-accent transition-colors mb-[2px] cursor-pointer"
+                disabled={submitting}
+                className={`shrink-0 w-11 h-11 rounded-full border-2 border-accent/40 flex items-center justify-center text-accent/60 hover:border-accent hover:text-accent transition-colors mb-[2px] cursor-pointer ${
+                  submitting ? "opacity-50" : ""
+                }`}
                 aria-label="Submit"
               >
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none">

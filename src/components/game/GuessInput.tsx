@@ -5,6 +5,7 @@ import { useState, useRef, useEffect, useCallback } from "react";
 interface GuessInputProps {
   packId?: string;
   disabled: boolean;
+  submitting?: boolean;
   onSubmit: (guess: string) => void;
   submitRef?: React.MutableRefObject<(() => void) | null>;
   feedbackMessage?: string | null;
@@ -18,6 +19,7 @@ interface GuessInputProps {
 
 export function GuessInput({
   disabled,
+  submitting,
   onSubmit,
   submitRef,
   feedbackMessage,
@@ -32,7 +34,7 @@ export function GuessInput({
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    if (!disabled) inputRef.current?.focus();
+    if (!disabled) inputRef.current?.focus({ preventScroll: true });
   }, [disabled]);
 
   useEffect(() => {
@@ -44,12 +46,12 @@ export function GuessInput({
   const submit = useCallback(
     (text: string) => {
       const trimmed = text.trim();
-      if (!trimmed || disabled) return;
+      if (!trimmed || disabled || submitting) return;
       onSubmit(trimmed);
       setValue("");
-      inputRef.current?.focus();
+      inputRef.current?.focus({ preventScroll: true });
     },
-    [disabled, onSubmit]
+    [disabled, submitting, onSubmit]
   );
 
   const handleSubmitAction = useCallback(() => {
@@ -109,6 +111,9 @@ export function GuessInput({
         placeholder={disabled ? "" : "Type your answer..."}
         autoComplete="off"
         autoCorrect="off"
+        autoCapitalize="off"
+        enterKeyHint="send"
+        inputMode="text"
         spellCheck={false}
         className={inputClass}
       />
