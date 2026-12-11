@@ -87,4 +87,9 @@
 @media (prefers-reduced-motion: reduce) {
   .tokenInner, .shake, .debris, .flash, .beam, .ring { animation: none !important; }
 }
+:global(html[data-low-power="true"]) .laneFill,
+:global(html[data-low-power="true"]) .crystal,
+:global(html[data-low-power="true"]) .bolt {
+  filter: none !important;
+}
 .dimmed { opacity: .22; transition: opacity 700ms 300ms ease; }

@@ -242,8 +242,8 @@ function PlayContent() {
             </div>
           </div>
 
-          {/* Mobile: LanePush strip below the question (under 860px) */}
-          <div className="lg:hidden w-full px-5 pb-4">
+          {/* Mobile only (<768px, where the 3D RiftMap backdrop is hidden): LanePush strip below the question */}
+          <div className="md:hidden w-full px-5 pb-4">
             <LanePush results={laneResults} />
           </div>
 
