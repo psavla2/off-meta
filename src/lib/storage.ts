@@ -694,6 +694,76 @@ export const storage = {
     });
     return map;
   },
+
+  async getAdminPlayStats(days = 14): Promise<{
+    totalUniquePlayers: number;
+    totalRuns: number;
+    totalCompletedRuns: number;
+    daily: {
+      date: string;
+      uniquePlayers: number;
+      dailyStarted: number;
+      dailyCompleted: number;
+      unlimitedStarted: number;
+      unlimitedCompleted: number;
+      avgDailyLp: number | null;
+    }[];
+  }> {
+    const safeDays = Math.max(1, Math.min(90, Math.floor(days)));
+
+    if (hasExternalServices()) {
+      const { db } = await import("./db/client");
+      const { players, runs } = await import("./db/schema");
+      const { sql } = await import("drizzle-orm");
+
+      const [playerTotals, runTotals, perDayRows] = await Promise.all([
+        db.select({ count: sql<number>`count(*)` }).from(players),
+        db
+          .select({
+            totalRuns: sql<number>`count(*)`,
+            completedRuns: sql<number>`count(*) filter (where ${runs.finishedAt} is not null)`,
+          })
+          .from(runs),
+        db.execute(sql`
+          SELECT
+            COALESCE(daily_date::text, to_char(started_at AT TIME ZONE 'UTC', 'YYYY-MM-DD')) AS day,
+            COUNT(DISTINCT player_id)::int AS unique_players,
+            COUNT(*) FILTER (WHERE mode = 'daily')::int AS daily_started,
+            COUNT(*) FILTER (WHERE mode = 'daily' AND finished_at IS NOT NULL)::int AS daily_completed,
+            COUNT(*) FILTER (WHERE mode = 'unlimited')::int AS unlimited_started,
+            COUNT(*) FILTER (WHERE mode = 'unlimited' AND finished_at IS NOT NULL)::int AS unlimited_completed,
+            ROUND(AVG(total_lp) FILTER (WHERE mode = 'daily' AND finished_at IS NOT NULL))::int AS avg_daily_lp
+          FROM runs
+          GROUP BY 1
+          ORDER BY 1 DESC
+          LIMIT ${safeDays}
+        `),
+      ]);
+
+      const rawRows = (
+        Array.isArray(perDayRows)
+          ? perDayRows
+          : (perDayRows as { rows?: Record<string, unknown>[] }).rows ?? []
+      ) as Record<string, unknown>[];
+
+      return {
+        totalUniquePlayers: Number(playerTotals[0]?.count ?? 0),
+        totalRuns: Number(runTotals[0]?.totalRuns ?? 0),
+        totalCompletedRuns: Number(runTotals[0]?.completedRuns ?? 0),
+        daily: rawRows.map((r) => ({
+          date: String(r.day ?? ""),
+          uniquePlayers: Number(r.unique_players ?? 0),
+          dailyStarted: Number(r.daily_started ?? 0),
+          dailyCompleted: Number(r.daily_completed ?? 0),
+          unlimitedStarted: Number(r.unlimited_started ?? 0),
+          unlimitedCompleted: Number(r.unlimited_completed ?? 0),
+          avgDailyLp: r.avg_daily_lp === null || r.avg_daily_lp === undefined ? null : Number(r.avg_daily_lp),
+        })),
+      };
+    }
+
+    return mockDB.getAdminPlayStats(safeDays);
+  },
 };
 
 // ---- Redis operations ----

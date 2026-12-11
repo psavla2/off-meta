@@ -398,6 +398,77 @@ class MockDB {
     }
     return map;
   }
+
+  getAdminPlayStats(days = 14) {
+    const byDay = new Map<
+      string,
+      {
+        players: Set<string>;
+        dailyStarted: number;
+        dailyCompleted: number;
+        unlimitedStarted: number;
+        unlimitedCompleted: number;
+        lpSum: number;
+        lpCount: number;
+      }
+    >();
+
+    let totalRuns = 0;
+    let totalCompletedRuns = 0;
+
+    for (const run of this.runs.values()) {
+      totalRuns += 1;
+      if (run.finishedAt) totalCompletedRuns += 1;
+      const day = run.dailyDate || run.startedAt.toISOString().slice(0, 10);
+      let entry = byDay.get(day);
+      if (!entry) {
+        entry = {
+          players: new Set(),
+          dailyStarted: 0,
+          dailyCompleted: 0,
+          unlimitedStarted: 0,
+          unlimitedCompleted: 0,
+          lpSum: 0,
+          lpCount: 0,
+        };
+        byDay.set(day, entry);
+      }
+      entry.players.add(run.playerId);
+      if (run.mode === "daily") {
+        entry.dailyStarted += 1;
+        if (run.finishedAt) {
+          entry.dailyCompleted += 1;
+          if (typeof run.totalLp === "number") {
+            entry.lpSum += run.totalLp;
+            entry.lpCount += 1;
+          }
+        }
+      } else {
+        entry.unlimitedStarted += 1;
+        if (run.finishedAt) entry.unlimitedCompleted += 1;
+      }
+    }
+
+    const daily = Array.from(byDay.entries())
+      .sort((a, b) => b[0].localeCompare(a[0]))
+      .slice(0, days)
+      .map(([date, e]) => ({
+        date,
+        uniquePlayers: e.players.size,
+        dailyStarted: e.dailyStarted,
+        dailyCompleted: e.dailyCompleted,
+        unlimitedStarted: e.unlimitedStarted,
+        unlimitedCompleted: e.unlimitedCompleted,
+        avgDailyLp: e.lpCount > 0 ? Math.round(e.lpSum / e.lpCount) : null,
+      }));
+
+    return {
+      totalUniquePlayers: this.players.size,
+      totalRuns,
+      totalCompletedRuns,
+      daily,
+    };
+  }
 }
 
 const globalForMockDB = globalThis as unknown as {
@@ -413,6 +484,7 @@ function getMockDB(): MockDB {
     typeof existing.getQuestionSuggestions === "function" &&
     typeof existing.finishRunAtomic === "function" &&
     typeof existing.getRejectedGuesses === "function" &&
+    typeof existing.getAdminPlayStats === "function" &&
     Array.isArray(existing.aliasAdditions)
   ) {
     return existing;

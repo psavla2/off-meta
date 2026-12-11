@@ -28,6 +28,24 @@ interface QuestionSuggestion {
   createdAt: string;
 }
 
+interface DailyPlayRow {
+  date: string;
+  uniquePlayers: number;
+  dailyStarted: number;
+  dailyCompleted: number;
+  unlimitedStarted: number;
+  unlimitedCompleted: number;
+  avgDailyLp: number | null;
+}
+
+interface AdminPlayStats {
+  todayUtc: string;
+  totalUniquePlayers: number;
+  totalRuns: number;
+  totalCompletedRuns: number;
+  daily: DailyPlayRow[];
+}
+
 export default function AdminPage() {
   const [password, setPassword] = useState("");
   const [authed, setAuthed] = useState(false);
@@ -38,6 +56,7 @@ export default function AdminPage() {
   const [rejectedGuesses, setRejectedGuesses] = useState<RejectedGuess[]>([]);
   const [answerReports, setAnswerReports] = useState<AnswerReport[]>([]);
   const [suggestions, setSuggestions] = useState<QuestionSuggestion[]>([]);
+  const [playStats, setPlayStats] = useState<AdminPlayStats | null>(null);
   const [reportsLoaded, setReportsLoaded] = useState(false);
   const [suggestionsLoaded, setSuggestionsLoaded] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -152,12 +171,29 @@ export default function AdminPage() {
     }
   }, [authHeader]);
 
-  // Auto-load player reports and question ideas once logged in
+  const fetchStats = useCallback(async () => {
+    try {
+      const res = await fetch("/api/admin/stats?days=14", {
+        headers: { Authorization: authHeader },
+      });
+      if (res.status === 401 || res.status === 403) {
+        setAuthed(false);
+        return;
+      }
+      const data = await res.json();
+      setPlayStats(data);
+    } catch (err) {
+      console.error(err);
+    }
+  }, [authHeader]);
+
+  // Auto-load player stats, reports, and question ideas once logged in
   useEffect(() => {
     if (!authed) return;
+    fetchStats();
     fetchReports();
     fetchSuggestions();
-  }, [authed, fetchReports, fetchSuggestions]);
+  }, [authed, fetchStats, fetchReports, fetchSuggestions]);
 
   if (!authed) {
     return (
@@ -191,6 +227,114 @@ export default function AdminPage() {
           {message}
         </div>
       )}
+
+      {/* Daily Players & Run Stats */}
+      <section className="mb-8">
+        <div className="flex items-center gap-3 mb-3">
+          <h2 className="font-title text-lg font-bold text-foreground">
+            Player Activity
+          </h2>
+          <button
+            onClick={fetchStats}
+            className="rounded-lg bg-accent/15 px-3 py-1.5 text-xs font-semibold text-accent hover:bg-accent/25"
+          >
+            Refresh
+          </button>
+          {playStats && (
+            <span className="text-xs text-dim ml-auto">
+              UTC Today: {playStats.todayUtc}
+            </span>
+          )}
+        </div>
+
+        {playStats ? (
+          <>
+            {(() => {
+              const todayRow = playStats.daily.find((d) => d.date === playStats.todayUtc);
+              return (
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4">
+                  <div className="rounded-lg border border-card-border bg-card/60 p-3.5">
+                    <div className="text-[11px] uppercase tracking-wider text-muted">Today Players</div>
+                    <div className="mt-1 font-title text-2xl font-bold text-accent tabular-nums">
+                      {todayRow?.uniquePlayers ?? 0}
+                    </div>
+                  </div>
+                  <div className="rounded-lg border border-card-border bg-card/60 p-3.5">
+                    <div className="text-[11px] uppercase tracking-wider text-muted">Today Daily</div>
+                    <div className="mt-1 font-title text-2xl font-bold text-foreground tabular-nums">
+                      {todayRow?.dailyCompleted ?? 0}
+                      <span className="text-xs font-normal text-dim ml-1">
+                        / {todayRow?.dailyStarted ?? 0} started
+                      </span>
+                    </div>
+                  </div>
+                  <div className="rounded-lg border border-card-border bg-card/60 p-3.5">
+                    <div className="text-[11px] uppercase tracking-wider text-muted">Today Unlimited</div>
+                    <div className="mt-1 font-title text-2xl font-bold text-foreground tabular-nums">
+                      {todayRow?.unlimitedStarted ?? 0}
+                    </div>
+                  </div>
+                  <div className="rounded-lg border border-card-border bg-card/60 p-3.5">
+                    <div className="text-[11px] uppercase tracking-wider text-muted">All-Time Players</div>
+                    <div className="mt-1 font-title text-2xl font-bold text-accent-secondary tabular-nums">
+                      {playStats.totalUniquePlayers}
+                    </div>
+                    <div className="text-[11px] text-dim tabular-nums">
+                      {playStats.totalCompletedRuns} completed runs
+                    </div>
+                  </div>
+                </div>
+              );
+            })()}
+
+            {playStats.daily.length > 0 ? (
+              <div className="rounded-lg border border-card-border overflow-x-auto">
+                <table className="w-full text-sm">
+                  <thead>
+                    <tr className="border-b border-card-border bg-card/50">
+                      <th className="px-4 py-2 text-left text-xs text-muted font-medium">Date (UTC)</th>
+                      <th className="px-4 py-2 text-right text-xs text-muted font-medium">Unique Players</th>
+                      <th className="px-4 py-2 text-right text-xs text-muted font-medium">Daily (Done / Start)</th>
+                      <th className="px-4 py-2 text-right text-xs text-muted font-medium">Unlimited Runs</th>
+                      <th className="px-4 py-2 text-right text-xs text-muted font-medium">Avg Daily LP</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {playStats.daily.map((d) => (
+                      <tr key={d.date} className="border-b border-card-border/50 last:border-0">
+                        <td className="px-4 py-2 text-foreground tabular-nums">
+                          {d.date}
+                          {d.date === playStats.todayUtc && (
+                            <span className="ml-2 rounded bg-accent/15 px-1.5 py-0.5 text-[10px] font-semibold text-accent">
+                              TODAY
+                            </span>
+                          )}
+                        </td>
+                        <td className="px-4 py-2 text-right font-semibold text-accent tabular-nums">
+                          {d.uniquePlayers}
+                        </td>
+                        <td className="px-4 py-2 text-right text-foreground tabular-nums">
+                          {d.dailyCompleted} / {d.dailyStarted}
+                        </td>
+                        <td className="px-4 py-2 text-right text-muted tabular-nums">
+                          {d.unlimitedStarted}
+                        </td>
+                        <td className="px-4 py-2 text-right text-muted tabular-nums">
+                          {d.avgDailyLp !== null ? `${d.avgDailyLp} LP` : "—"}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : (
+              <p className="text-xs text-dim">No runs recorded yet.</p>
+            )}
+          </>
+        ) : (
+          <p className="text-xs text-dim">Loading player stats...</p>
+        )}
+      </section>
 
       {/* Prompt selector */}
       <div className="mb-6">
