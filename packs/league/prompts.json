@@ -377,8 +377,15 @@
     "text": "Name an item that gives mana",
     "source": "items",
     "filter": {
-      "itemTag": "Mana",
-      "isCompleted": true
+      "itemTag": "Mana"
+    },
+    "fameOverrides": {
+      "Tear of the Goddess": 1,
+      "Lost Chapter": 2,
+      "Sapphire Crystal": 2,
+      "Catalyst of Aeons": 4,
+      "Glacial Buckler": 5,
+      "Whispering Circlet": 5
     }
   },
   {

@@ -132,7 +132,12 @@
     {
       "name": "Archangel's Staff",
       "id": "323003",
-      "aliases": [],
+      "aliases": [
+        "archangels",
+        "seraphs",
+        "seraph's embrace",
+        "seraphs embrace"
+      ],
       "fame": 4,
       "goldTotal": 2900,
       "tags": [
@@ -743,7 +748,10 @@
     {
       "name": "Catalyst of Aeons",
       "id": "3803",
-      "aliases": [],
+      "aliases": [
+        "catalyst",
+        "catalyst the protector"
+      ],
       "fame": 3,
       "goldTotal": 1300,
       "tags": [
@@ -1985,7 +1993,9 @@
     {
       "name": "Glacial Buckler",
       "id": "3024",
-      "aliases": [],
+      "aliases": [
+        "glacial shroud"
+      ],
       "fame": 3,
       "goldTotal": 900,
       "tags": [
@@ -3082,7 +3092,13 @@
     {
       "name": "Luden's Echo",
       "id": "6655",
-      "aliases": [],
+      "aliases": [
+        "ludens",
+        "luden's companion",
+        "ludens companion",
+        "luden's tempest",
+        "ludens tempest"
+      ],
       "fame": 1,
       "goldTotal": 2750,
       "tags": [
@@ -3131,7 +3147,9 @@
     {
       "name": "Manamune",
       "id": "323004",
-      "aliases": [],
+      "aliases": [
+        "muramana"
+      ],
       "fame": 3,
       "goldTotal": 2900,
       "tags": [
@@ -4922,7 +4940,9 @@
     {
       "name": "Tear of the Goddess",
       "id": "323070",
-      "aliases": [],
+      "aliases": [
+        "tear"
+      ],
       "fame": 3,
       "goldTotal": 400,
       "tags": [
@@ -5451,7 +5471,10 @@
     {
       "name": "Winter's Approach",
       "id": "323119",
-      "aliases": [],
+      "aliases": [
+        "fimbulwinter",
+        "winters approach"
+      ],
       "fame": 6,
       "goldTotal": 2400,
       "tags": [
