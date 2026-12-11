@@ -2,7 +2,7 @@ import type { AnswerTier, Tier } from "../packs/types";
 import { TIER_LP } from "../packs/types";
 
 /** Minimum distinct players before live rarity kicks in */
-export const MIN_PLAYERS_FOR_LIVE = 15;
+export const MIN_PLAYERS_FOR_LIVE = 50;
 
 /** Thresholds: percentage of players → tier (checked in order, first match wins) */
 const LIVE_THRESHOLDS: { maxPct: number; tier: Tier }[] = [

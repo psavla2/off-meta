@@ -49,15 +49,27 @@ class MockRedis {
     this.store.delete(key);
     return val;
   }
+
+  async mget<T = number>(keys: string[]): Promise<(T | null)[]> {
+    return Promise.all(keys.map((k) => this.get<T>(k)));
+  }
 }
 
 const globalForMockRedis = globalThis as unknown as {
   __offMetaMockRedis?: MockRedis;
 };
 
-export const mockRedis =
-  globalForMockRedis.__offMetaMockRedis ??
-  (globalForMockRedis.__offMetaMockRedis = new MockRedis());
+function getMockRedis(): MockRedis {
+  const existing = globalForMockRedis.__offMetaMockRedis;
+  if (existing && typeof existing.mget === "function") {
+    return existing;
+  }
+  const fresh = new MockRedis();
+  globalForMockRedis.__offMetaMockRedis = fresh;
+  return fresh;
+}
+
+export const mockRedis = getMockRedis();
 
 /** Mock rate limiter that always allows */
 export const mockGuessRateLimit = {

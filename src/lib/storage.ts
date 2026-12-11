@@ -777,6 +777,16 @@ export const kv = {
     return mockRedis.get<T>(key);
   },
 
+  async mget<T = number>(keys: string[]): Promise<(T | null)[]> {
+    if (keys.length === 0) return [];
+    if (hasExternalServices()) {
+      const { redis } = await import("./redis/client");
+      const res = await redis.mget<T[]>(...keys);
+      return Array.isArray(res) ? res : keys.map(() => null);
+    }
+    return mockRedis.mget<T>(keys);
+  },
+
   async set(
     key: string,
     value: string | number | object,

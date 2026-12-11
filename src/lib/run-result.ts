@@ -1,8 +1,9 @@
 import { storage, kv, type RunRecord } from "./storage";
 import { getPrompt } from "./packs/loader";
 import { rankFromLP, answerPercentage } from "./scoring/tiers";
+import { computePromptTiers } from "./scoring/rarity";
 import { generateShareText, getDayNumber } from "./scoring/share";
-import { FAME_TO_TIER, type AnswerTier } from "./packs/types";
+import type { AnswerTier } from "./packs/types";
 
 export async function buildRunResultPayload(params: {
   run: RunRecord;
@@ -35,33 +36,53 @@ export async function buildRunResultPayload(params: {
         const total = Math.max(1, persistedTotal + (bufferedTotal || 0));
         promptTotalAnswers = persistedTotal + (bufferedTotal || 0);
 
-        const bufferedCounts = await Promise.all(
-          prompt.answers.map(async (answer) => {
-            const b =
-              (await kv.get<number>(
-                `pick_buffer:${run.packId}:${promptId}:${answer.canonical}`
-              )) || 0;
-            return b;
-          })
+        const bufferedCounts = await kv.mget<number>(
+          prompt.answers.map(
+            (answer) => `pick_buffer:${run.packId}:${promptId}:${answer.canonical}`
+          )
+        );
+
+        const combinedCounts = new Map<string, number>();
+        for (let idx = 0; idx < prompt.answers.length; idx++) {
+          const answer = prompt.answers[idx];
+          const count =
+            (persistedCounts.get(answer.canonical) ?? 0) +
+            Number(bufferedCounts[idx] ?? 0);
+          combinedCounts.set(answer.canonical, count);
+        }
+
+        const tierMap = computePromptTiers(
+          prompt.answers,
+          combinedCounts,
+          promptTotalAnswers
         );
 
         for (let idx = 0; idx < prompt.answers.length; idx++) {
           const answer = prompt.answers[idx];
-          const fameTier = FAME_TO_TIER[answer.fame] ?? "iron";
-          answerPool.push({ canonical: answer.canonical, tier: fameTier });
+          const resolvedTier = tierMap.get(answer.canonical) ?? "iron";
+          answerPool.push({ canonical: answer.canonical, tier: resolvedTier });
 
-          const count =
-            (persistedCounts.get(answer.canonical) ?? 0) + bufferedCounts[idx];
+          const count = combinedCounts.get(answer.canonical) ?? 0;
           const pct = answerPercentage(count, total);
 
           if (count > 0) {
             topAnswers.push({ canonical: answer.canonical, pct });
           }
 
-          if (answer.fame >= 4 && rp?.answerGiven !== answer.canonical) {
+          if (
+            (resolvedTier === "diamond" ||
+              resolvedTier === "master" ||
+              resolvedTier === "challenger") &&
+            rp?.answerGiven !== answer.canonical
+          ) {
             deepCuts.push({
               canonical: answer.canonical,
-              tier: answer.fame >= 5 ? "Master" : "Diamond",
+              tier:
+                resolvedTier === "challenger"
+                  ? "Challenger"
+                  : resolvedTier === "master"
+                    ? "Master"
+                    : "Diamond",
             });
           }
         }

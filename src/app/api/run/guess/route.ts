@@ -7,9 +7,14 @@ import {
 } from "@/lib/anti-cheat/timing";
 import { getDeviceId } from "@/lib/auth/device-id";
 import { matchGuess } from "@/lib/matching/matcher";
-import { getAnswerTier } from "@/lib/scoring/rarity";
-import { lpForTier, answerPercentage } from "@/lib/scoring/tiers";
+import { computePromptTiers } from "@/lib/scoring/rarity";
+import {
+  lpForTier,
+  answerPercentage,
+  MIN_PLAYERS_FOR_LIVE,
+} from "@/lib/scoring/tiers";
 import { getPrompt, loadEntities } from "@/lib/packs/loader";
+import { FAME_TO_TIER } from "@/lib/packs/types";
 import { normalize } from "@/lib/matching/normalize";
 import { storage, kv } from "@/lib/storage";
 
@@ -129,10 +134,31 @@ export async function POST(request: NextRequest) {
         const answerCount = persisted.answerCount + (bufferedAnswerCount || 1);
         const totalCount = persisted.totalPlayers + (bufferedTotalCount || 1);
 
-        const tier = getAnswerTier(result.answer, {
-          answerPlayerCount: answerCount,
-          totalPlayers: totalCount,
-        });
+        let tier = FAME_TO_TIER[result.answer.fame] ?? "iron";
+        if (totalCount >= MIN_PLAYERS_FOR_LIVE) {
+          const [persistedAll, bufferedList] = await Promise.all([
+            storage.getAllPersistedPickCounts(tokenData.packId, promptId),
+            kv.mget<number>(
+              prompt.answers.map(
+                (a) => `pick_buffer:${tokenData.packId}:${promptId}:${a.canonical}`
+              )
+            ),
+          ]);
+          const combinedCounts = new Map<string, number>();
+          for (let i = 0; i < prompt.answers.length; i++) {
+            const canonical = prompt.answers[i].canonical;
+            const c =
+              (persistedAll.counts.get(canonical) ?? 0) +
+              Number(bufferedList[i] ?? 0);
+            combinedCounts.set(canonical, c);
+          }
+          const tierMap = computePromptTiers(
+            prompt.answers,
+            combinedCounts,
+            totalCount
+          );
+          tier = tierMap.get(result.answer.canonical) ?? tier;
+        }
         const lp = lpForTier(tier);
         const pct = answerPercentage(answerCount, totalCount);
 
