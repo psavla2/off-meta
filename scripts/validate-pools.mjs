@@ -25,8 +25,9 @@ const prompts = JSON.parse(readFileSync(join(root, "packs/league/prompts.json"),
 
 function matchChamp(c, f) {
   if (f.faction) {
+    const cFacs = Array.isArray(c.faction) ? c.faction : [c.faction];
     const facs = Array.isArray(f.faction) ? f.faction : [f.faction];
-    if (!facs.includes(c.faction)) return false;
+    if (!cFacs.some((cf) => facs.includes(cf))) return false;
   }
   if (f.position && !c.positions.includes(f.position)) return false;
   if (f.champRole && !c.roles.includes(f.champRole)) return false;

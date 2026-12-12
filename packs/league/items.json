@@ -5448,6 +5448,31 @@
       ]
     },
     {
+      "name": "Diadem of Songs",
+      "id": "322530",
+      "aliases": [
+        "diadem"
+      ],
+      "fame": 5,
+      "goldTotal": 2250,
+      "tags": [
+        "Health",
+        "Mana",
+        "ManaRegen"
+      ],
+      "stats": [
+        "health",
+        "mana"
+      ],
+      "isCompleted": true,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [
+        "Whispering Circlet"
+      ],
+      "buildsInto": []
+    },
+    {
       "name": "Winged Moonplate",
       "id": "3066",
       "aliases": [],

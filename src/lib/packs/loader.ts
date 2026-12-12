@@ -63,11 +63,11 @@ export function loadChampions(packId: string): ChampionEntry[] {
 /** Check if a champion matches a filter spec */
 function matchesFilter(ch: ChampionEntry, filter: FilterSpec): boolean {
   if (filter.faction !== undefined) {
-    if (Array.isArray(filter.faction)) {
-      if (!filter.faction.includes(ch.faction)) return false;
-    } else {
-      if (ch.faction !== filter.faction) return false;
-    }
+    const chFactions = Array.isArray(ch.faction) ? ch.faction : [ch.faction];
+    const targetFactions = Array.isArray(filter.faction)
+      ? filter.faction
+      : [filter.faction];
+    if (!chFactions.some((f) => targetFactions.includes(f))) return false;
   }
   if (filter.position !== undefined) {
     if (!ch.positions.includes(filter.position)) return false;

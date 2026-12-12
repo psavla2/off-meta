@@ -70,7 +70,7 @@ export interface ChampionEntry {
   name: string;
   aliases: string[];
   fame: 1 | 2 | 3 | 4 | 5 | 6;
-  faction: string;
+  faction: string | string[];
   positions: string[];
   resource: string;
   attackType: string;
