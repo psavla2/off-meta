@@ -39,7 +39,8 @@
       "tags": [
         "SpellDamage",
         "Mana",
-        "AbilityHaste"
+        "AbilityHaste",
+        "Active"
       ],
       "stats": [
         "ap",
@@ -47,7 +48,7 @@
       ],
       "isCompleted": true,
       "isBoots": false,
-      "hasActive": false,
+      "hasActive": true,
       "buildsFrom": [
         "Lost Chapter",
         "Blasting Wand"
