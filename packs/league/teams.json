@@ -376,6 +376,130 @@
       "tags": []
     },
     {
+      "name": "Shifters",
+      "aliases": [
+        "shifters gaming"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Ninjas in Pyjamas",
+      "aliases": [
+        "nip",
+        "ninjas in pajamas"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Unicorns of Love",
+      "aliases": [
+        "uol"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Karmine Corp",
+      "aliases": [
+        "kc",
+        "kcorp"
+      ],
+      "fame": 2,
+      "region": "lec",
+      "tags": [
+        "lec-champion"
+      ]
+    },
+    {
+      "name": "Movistar KOI",
+      "aliases": [
+        "koi",
+        "mdk",
+        "mad lions koi"
+      ],
+      "fame": 3,
+      "region": "lec",
+      "tags": [
+        "lec-champion"
+      ]
+    },
+    {
+      "name": "Team Heretics",
+      "aliases": [
+        "th",
+        "heretics"
+      ],
+      "fame": 4,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "GIANTX",
+      "aliases": [
+        "gx",
+        "excel",
+        "excel esports",
+        "giants",
+        "giants gaming"
+      ],
+      "fame": 4,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Origen",
+      "aliases": [
+        "og"
+      ],
+      "fame": 4,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Splyce",
+      "aliases": [
+        "spy"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "FC Schalke 04",
+      "aliases": [
+        "schalke",
+        "schalke 04",
+        "s04"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "H2k-Gaming",
+      "aliases": [
+        "h2k",
+        "h2k gaming"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Astralis",
+      "aliases": [
+        "ast"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
       "name": "Cloud9",
       "aliases": [
         "c9"

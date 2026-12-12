@@ -315,14 +315,15 @@
   {
     "id": "item-mr",
     "text": "Name an item that gives magic resistance",
-    "hint": "Completed items only",
     "source": "items",
     "filter": {
-      "itemTag": "SpellBlock",
-      "isCompleted": true
+      "itemTag": "SpellBlock"
     },
     "fameOverrides": {
-      "Bandlepipes": 5
+      "Bandlepipes": 5,
+      "Null-Magic Mantle": 2,
+      "Negatron Cloak": 4,
+      "Verdant Barrier": 5
     }
   },
   {
@@ -923,6 +924,7 @@
   {
     "id": "team-lec",
     "text": "Name an LEC (European) team",
+    "hint": "Current or former LEC / EU LCS teams",
     "source": "teams",
     "filter": {
       "region": "lec"

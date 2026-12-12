@@ -3495,7 +3495,9 @@
     {
       "name": "Negatron Cloak",
       "id": "1057",
-      "aliases": [],
+      "aliases": [
+        "negatron"
+      ],
       "fame": 3,
       "goldTotal": 850,
       "tags": [
@@ -3549,7 +3551,10 @@
     {
       "name": "Null-Magic Mantle",
       "id": "1033",
-      "aliases": [],
+      "aliases": [
+        "null magic",
+        "null magic mantle"
+      ],
       "fame": 3,
       "goldTotal": 400,
       "tags": [
@@ -3808,7 +3813,9 @@
     {
       "name": "Quicksilver Sash",
       "id": "3140",
-      "aliases": [],
+      "aliases": [
+        "qss"
+      ],
       "fame": 3,
       "goldTotal": 1300,
       "tags": [
