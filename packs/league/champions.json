@@ -10,7 +10,10 @@
         "dash",
         "healing"
       ],
-      "faction": "unaffiliated",
+      "faction": [
+        "unaffiliated",
+        "shurima"
+      ],
       "positions": [
         "TOP"
       ],
@@ -90,7 +93,9 @@
         "ali"
       ],
       "fame": 3,
-      "tags": [],
+      "tags": [
+        "healing"
+      ],
       "faction": "unaffiliated",
       "positions": [
         "SUPPORT"
@@ -291,7 +296,8 @@
       "aliases": [],
       "fame": 4,
       "tags": [
-        "cc-ult"
+        "cc-ult",
+        "healing"
       ],
       "faction": "unaffiliated",
       "positions": [
@@ -391,7 +397,9 @@
       "name": "Briar",
       "aliases": [],
       "fame": 3,
-      "tags": [],
+      "tags": [
+        "healing"
+      ],
       "faction": "noxus",
       "positions": [
         "JUNGLE"
@@ -514,7 +522,8 @@
       "fame": 1,
       "tags": [
         "execute",
-        "hook"
+        "hook",
+        "healing"
       ],
       "faction": "noxus",
       "positions": [
@@ -681,7 +690,8 @@
       ],
       "fame": 6,
       "tags": [
-        "clone"
+        "clone",
+        "healing"
       ],
       "faction": "unaffiliated",
       "positions": [
@@ -701,7 +711,8 @@
       "aliases": [],
       "fame": 2,
       "tags": [
-        "dash"
+        "dash",
+        "healing"
       ],
       "faction": "demacia",
       "positions": [
@@ -764,7 +775,8 @@
       ],
       "fame": 1,
       "tags": [
-        "global-ult"
+        "global-ult",
+        "healing"
       ],
       "faction": "bilgewater",
       "positions": [
@@ -944,7 +956,9 @@
       "name": "Illaoi",
       "aliases": [],
       "fame": 6,
-      "tags": [],
+      "tags": [
+        "healing"
+      ],
       "faction": "bilgewater",
       "positions": [
         "TOP"
@@ -1153,7 +1167,10 @@
       "tags": [
         "stealth"
       ],
-      "faction": "void",
+      "faction": [
+        "void",
+        "shurima"
+      ],
       "positions": [
         "BOTTOM"
       ],
@@ -1235,7 +1252,10 @@
       "tags": [
         "dash"
       ],
-      "faction": "void",
+      "faction": [
+        "void",
+        "shurima"
+      ],
       "positions": [
         "MIDDLE"
       ],
@@ -1291,7 +1311,8 @@
       "aliases": [],
       "fame": 1,
       "tags": [
-        "transform"
+        "transform",
+        "healing"
       ],
       "faction": "ionia",
       "positions": [
@@ -1352,7 +1373,8 @@
       "aliases": [],
       "fame": 5,
       "tags": [
-        "revive"
+        "revive",
+        "healing"
       ],
       "faction": "unaffiliated",
       "positions": [
@@ -1631,7 +1653,10 @@
       "tags": [
         "pet-summon"
       ],
-      "faction": "void",
+      "faction": [
+        "void",
+        "shurima"
+      ],
       "positions": [
         "MIDDLE"
       ],
@@ -1648,7 +1673,9 @@
       "name": "Maokai",
       "aliases": [],
       "fame": 5,
-      "tags": [],
+      "tags": [
+        "healing"
+      ],
       "faction": "shadow-isles",
       "positions": [
         "JUNGLE",
@@ -1960,7 +1987,9 @@
         "willump"
       ],
       "fame": 2,
-      "tags": [],
+      "tags": [
+        "healing"
+      ],
       "faction": "freljord",
       "positions": [
         "JUNGLE"
@@ -2254,7 +2283,8 @@
       ],
       "fame": 2,
       "tags": [
-        "dash"
+        "dash",
+        "healing"
       ],
       "faction": "shurima",
       "positions": [
@@ -2400,7 +2430,8 @@
       "aliases": [],
       "fame": 2,
       "tags": [
-        "stealth"
+        "stealth",
+        "healing"
       ],
       "faction": "unaffiliated",
       "positions": [
@@ -2666,7 +2697,8 @@
       "fame": 3,
       "tags": [
         "transform",
-        "hook"
+        "hook",
+        "healing"
       ],
       "faction": "noxus",
       "positions": [
@@ -2686,7 +2718,9 @@
       "name": "Sylas",
       "aliases": [],
       "fame": 2,
-      "tags": [],
+      "tags": [
+        "healing"
+      ],
       "faction": "demacia",
       "positions": [
         "MIDDLE",
@@ -2876,7 +2910,8 @@
       "aliases": [],
       "fame": 4,
       "tags": [
-        "wall"
+        "wall",
+        "healing"
       ],
       "faction": "freljord",
       "positions": [
@@ -2899,7 +2934,8 @@
       ],
       "fame": 2,
       "tags": [
-        "revive"
+        "revive",
+        "healing"
       ],
       "faction": "freljord",
       "positions": [
@@ -3004,7 +3040,10 @@
       "aliases": [],
       "fame": 3,
       "tags": [],
-      "faction": "ionia",
+      "faction": [
+        "ionia",
+        "shurima"
+      ],
       "positions": [
         "BOTTOM"
       ],
@@ -3185,7 +3224,9 @@
         "voli"
       ],
       "fame": 5,
-      "tags": [],
+      "tags": [
+        "healing"
+      ],
       "faction": "freljord",
       "positions": [
         "JUNGLE",
@@ -3206,7 +3247,9 @@
         "ww"
       ],
       "fame": 2,
-      "tags": [],
+      "tags": [
+        "healing"
+      ],
       "faction": "zaun",
       "positions": [
         "JUNGLE",
@@ -3415,7 +3458,10 @@
         "dash",
         "healing"
       ],
-      "faction": "unaffiliated",
+      "faction": [
+        "unaffiliated",
+        "shurima"
+      ],
       "positions": [
         "TOP"
       ],
@@ -3432,7 +3478,8 @@
       "aliases": [],
       "fame": 4,
       "tags": [
-        "revive"
+        "revive",
+        "healing"
       ],
       "faction": "zaun",
       "positions": [
@@ -3514,7 +3561,8 @@
       ],
       "fame": 3,
       "tags": [
-        "revive"
+        "revive",
+        "healing"
       ],
       "faction": "unaffiliated",
       "positions": [

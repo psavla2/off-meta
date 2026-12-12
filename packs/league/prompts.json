@@ -70,7 +70,9 @@
     },
     "fameOverrides": {
       "K'Sante": 5,
-      "Samira": 5
+      "Samira": 5,
+      "Aatrox": 4,
+      "Varus": 5
     }
   },
   {
@@ -209,6 +211,12 @@
     "text": "Name a champion known for healing",
     "filter": {
       "tag": "healing"
+    },
+    "fameOverrides": {
+      "Fiddlesticks": 5,
+      "Illaoi": 5,
+      "Fiora": 4,
+      "Zilean": 5
     }
   },
   {
