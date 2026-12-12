@@ -302,6 +302,14 @@ class MockDB {
     });
   }
 
+  deleteAnswerReport(promptId: string, guess: string): number {
+    const before = this.answerReports.length;
+    this.answerReports = this.answerReports.filter(
+      (r) => !(r.promptId === promptId && r.guess === guess)
+    );
+    return before - this.answerReports.length;
+  }
+
   getGroupedReports(limit = 100): {
     promptId: string;
     guess: string;

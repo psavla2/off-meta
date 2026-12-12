@@ -55,6 +55,7 @@ export default function AdminPage() {
   const [totalPlayers, setTotalPlayers] = useState(0);
   const [rejectedGuesses, setRejectedGuesses] = useState<RejectedGuess[]>([]);
   const [answerReports, setAnswerReports] = useState<AnswerReport[]>([]);
+  const [resolvedReportCount, setResolvedReportCount] = useState(0);
   const [suggestions, setSuggestions] = useState<QuestionSuggestion[]>([]);
   const [playStats, setPlayStats] = useState<AdminPlayStats | null>(null);
   const [reportsLoaded, setReportsLoaded] = useState(false);
@@ -108,6 +109,27 @@ export default function AdminPage() {
     }
   }, [promptId, packId, authHeader]);
 
+  const fetchReports = useCallback(async () => {
+    setLoading(true);
+    try {
+      const res = await fetch(`/api/admin/reports?packId=${packId}`, {
+        headers: { Authorization: authHeader },
+      });
+      if (res.status === 401 || res.status === 403) {
+        setAuthed(false);
+        return;
+      }
+      const data = await res.json();
+      setAnswerReports(data.reports || []);
+      setResolvedReportCount(data.resolvedCount || 0);
+      setReportsLoaded(true);
+    } catch (err) {
+      console.error(err);
+    } finally {
+      setLoading(false);
+    }
+  }, [authHeader, packId]);
+
   const addAlias = useCallback(
     async (canonical: string, alias: string, overridePromptId?: string) => {
       const pid = overridePromptId ?? promptId;
@@ -123,33 +145,61 @@ export default function AdminPage() {
         if (res.ok) {
           setMessage(`Added alias "${alias}" for "${canonical}" on ${pid}`);
           fetchRejected();
+          fetchReports();
         }
       } catch (err) {
         console.error(err);
       }
     },
-    [packId, promptId, authHeader, fetchRejected]
+    [packId, promptId, authHeader, fetchRejected, fetchReports]
   );
 
-  const fetchReports = useCallback(async () => {
-    setLoading(true);
+  const dismissReport = useCallback(
+    async (reportPromptId: string, guess: string) => {
+      try {
+        const res = await fetch("/api/admin/reports", {
+          method: "DELETE",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: authHeader,
+          },
+          body: JSON.stringify({ promptId: reportPromptId, guess }),
+        });
+        if (res.ok) {
+          setAnswerReports((prev) =>
+            prev.filter(
+              (r) => !(r.promptId === reportPromptId && r.guess === guess)
+            )
+          );
+          setMessage(`Dismissed "${guess}" on ${reportPromptId}`);
+        }
+      } catch (err) {
+        console.error(err);
+      }
+    },
+    [authHeader]
+  );
+
+  const purgeResolvedReports = useCallback(async () => {
     try {
       const res = await fetch("/api/admin/reports", {
-        headers: { Authorization: authHeader },
+        method: "DELETE",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: authHeader,
+        },
+        body: JSON.stringify({ purgeResolved: true, packId }),
       });
-      if (res.status === 401 || res.status === 403) {
-        setAuthed(false);
-        return;
+      if (res.ok) {
+        const data = await res.json();
+        setResolvedReportCount(0);
+        setMessage(`Cleared ${data.purgedGroups ?? 0} already-accepted report(s) from DB`);
+        fetchReports();
       }
-      const data = await res.json();
-      setAnswerReports(data.reports || []);
-      setReportsLoaded(true);
     } catch (err) {
       console.error(err);
-    } finally {
-      setLoading(false);
     }
-  }, [authHeader]);
+  }, [authHeader, packId, fetchReports]);
 
   const fetchSuggestions = useCallback(async () => {
     setLoading(true);
@@ -426,7 +476,7 @@ export default function AdminPage() {
 
       {/* Player reports ("This should count") */}
       <section className="mt-8">
-        <div className="flex items-center gap-3 mb-3">
+        <div className="flex flex-wrap items-center gap-3 mb-3">
           <h2 className="font-title text-lg font-bold text-foreground">
             Player Reports (&ldquo;This should count&rdquo;)
           </h2>
@@ -437,6 +487,17 @@ export default function AdminPage() {
           >
             {loading ? "Loading..." : "Refresh"}
           </button>
+          {resolvedReportCount > 0 && (
+            <div className="ml-auto flex items-center gap-2 text-xs text-dim">
+              <span>{resolvedReportCount} already accepted (hidden)</span>
+              <button
+                onClick={purgeResolvedReports}
+                className="rounded border border-card-border px-2 py-1 text-[11px] text-muted hover:text-foreground hover:border-foreground/30 transition-colors"
+              >
+                Purge from DB
+              </button>
+            </div>
+          )}
         </div>
         {answerReports.length > 0 ? (
           <div className="rounded-lg border border-card-border overflow-hidden">
@@ -452,14 +513,14 @@ export default function AdminPage() {
               </thead>
               <tbody>
                 {answerReports.map((r, i) => (
-                  <tr key={i} className="border-b border-card-border/50 last:border-0">
+                  <tr key={`${r.promptId}:${r.guess}:${i}`} className="border-b border-card-border/50 last:border-0">
                     <td className="px-4 py-2 text-muted text-xs">{r.promptId}</td>
                     <td className="px-4 py-2 text-foreground">{r.guess}</td>
                     <td className="px-4 py-2 text-right tabular-nums font-semibold text-accent">{r.count}</td>
                     <td className="px-4 py-2 text-right text-xs text-dim tabular-nums">
                       {r.lastReported ? new Date(r.lastReported).toLocaleDateString() : "—"}
                     </td>
-                    <td className="px-4 py-2 text-right">
+                    <td className="px-4 py-2 text-right space-x-3 whitespace-nowrap">
                       <button
                         onClick={() => {
                           const canonical = window.prompt(`Add "${r.guess}" as alias for which answer?`);
@@ -469,6 +530,12 @@ export default function AdminPage() {
                       >
                         Add alias
                       </button>
+                      <button
+                        onClick={() => dismissReport(r.promptId, r.guess)}
+                        className="text-xs text-muted hover:text-danger hover:underline"
+                      >
+                        Dismiss
+                      </button>
                     </td>
                   </tr>
                 ))}
@@ -476,7 +543,7 @@ export default function AdminPage() {
             </table>
           </div>
         ) : reportsLoaded ? (
-          <p className="text-xs text-dim">No reports yet.</p>
+          <p className="text-xs text-dim">No unresolved reports.</p>
         ) : null}
       </section>
 

@@ -469,6 +469,27 @@ export const storage = {
     return mockDB.getGroupedReports(limit);
   },
 
+  async deleteAnswerReport(promptId: string, guess: string): Promise<number> {
+    if (hasExternalServices()) {
+      const { db } = await import("./db/client");
+      const { answerReports } = await import("./db/schema");
+      const { and, eq } = await import("drizzle-orm");
+
+      const deleted = await db
+        .delete(answerReports)
+        .where(
+          and(
+            eq(answerReports.promptId, promptId),
+            eq(answerReports.guess, guess)
+          )
+        )
+        .returning({ id: answerReports.id });
+      return deleted.length;
+    }
+
+    return mockDB.deleteAnswerReport(promptId, guess);
+  },
+
   // Question suggestions ("Got an idea for a question?")
   async saveQuestionSuggestion(entry: {
     promptText: string;
