@@ -312,7 +312,9 @@
         "belveth"
       ],
       "fame": 6,
-      "tags": [],
+      "tags": [
+        "pet-summon"
+      ],
       "faction": "void",
       "positions": [
         "JUNGLE"
@@ -1510,6 +1512,29 @@
         "MAGE"
       ],
       "releaseDate": "2013-04-30"
+    },
+    {
+      "name": "Locke",
+      "aliases": [
+        "corvin locke"
+      ],
+      "fame": 5,
+      "tags": [
+        "dash",
+        "execute",
+        "healing"
+      ],
+      "faction": "demacia",
+      "positions": [
+        "MIDDLE"
+      ],
+      "resource": "MANA",
+      "attackType": "MELEE",
+      "roles": [
+        "ASSASSIN",
+        "MAGE"
+      ],
+      "releaseDate": "2026-06-24"
     },
     {
       "name": "Lucian",
