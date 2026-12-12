@@ -55,6 +55,32 @@
       "buildsInto": []
     },
     {
+      "name": "Aegis of the Legion",
+      "id": "3105",
+      "aliases": [
+        "aegis"
+      ],
+      "fame": 4,
+      "goldTotal": 1100,
+      "tags": [
+        "Armor",
+        "SpellBlock",
+        "AbilityHaste"
+      ],
+      "stats": [
+        "armor",
+        "mr"
+      ],
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [
+        "Cloth Armor",
+        "Null-Magic Mantle"
+      ],
+      "buildsInto": []
+    },
+    {
       "name": "Aether Wisp",
       "id": "3113",
       "aliases": [],
@@ -133,10 +159,7 @@
       "name": "Archangel's Staff",
       "id": "323003",
       "aliases": [
-        "archangels",
-        "seraphs",
-        "seraph's embrace",
-        "seraphs embrace"
+        "archangels"
       ],
       "fame": 4,
       "goldTotal": 2900,
@@ -422,7 +445,9 @@
       "aliases": [
         "zerks",
         "berserkers",
-        "berserker's"
+        "berserker's",
+        "zerkers",
+        "greaves"
       ],
       "fame": 1,
       "goldTotal": 1100,
@@ -508,7 +533,11 @@
     {
       "name": "Blade of The Ruined King",
       "id": "3153",
-      "aliases": [],
+      "aliases": [
+        "bork",
+        "botrk",
+        "ruined king"
+      ],
       "fame": 3,
       "goldTotal": 3200,
       "tags": [
@@ -569,7 +598,9 @@
     {
       "name": "Blighting Jewel",
       "id": "4630",
-      "aliases": [],
+      "aliases": [
+        "blighting"
+      ],
       "fame": 3,
       "goldTotal": 1100,
       "tags": [
@@ -904,6 +935,28 @@
       "buildsInto": []
     },
     {
+      "name": "Chalice of Blessing",
+      "id": "3028",
+      "aliases": [
+        "chalice"
+      ],
+      "fame": 5,
+      "goldTotal": 950,
+      "tags": [
+        "Health",
+        "ManaRegen"
+      ],
+      "stats": [
+        "health",
+        "manaRegen"
+      ],
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [],
+      "buildsInto": []
+    },
+    {
       "name": "Chempunk Chainsword",
       "id": "6609",
       "aliases": [
@@ -1014,6 +1067,25 @@
         "Aegis of the Legion",
         "Locket of the Iron Solari"
       ]
+    },
+    {
+      "name": "Control Ward",
+      "id": "2055",
+      "aliases": [
+        "pink ward",
+        "pink"
+      ],
+      "fame": 2,
+      "goldTotal": 75,
+      "tags": [
+        "Active"
+      ],
+      "stats": [],
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": true,
+      "buildsFrom": [],
+      "buildsInto": []
     },
     {
       "name": "Cosmic Drive",
@@ -1178,6 +1250,28 @@
       "buildsInto": []
     },
     {
+      "name": "Dagger",
+      "id": "1042",
+      "aliases": [],
+      "fame": 2,
+      "goldTotal": 250,
+      "tags": [
+        "AttackSpeed"
+      ],
+      "stats": [
+        "attackSpeed"
+      ],
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [],
+      "buildsInto": [
+        "Recurve Bow",
+        "Zeal",
+        "Berserker's Greaves"
+      ]
+    },
+    {
       "name": "Dark Seal",
       "id": "1082",
       "aliases": [],
@@ -1305,9 +1399,37 @@
       "buildsInto": []
     },
     {
+      "name": "Diadem of Songs",
+      "id": "322530",
+      "aliases": [
+        "diadem"
+      ],
+      "fame": 5,
+      "goldTotal": 2250,
+      "tags": [
+        "Health",
+        "Mana",
+        "ManaRegen"
+      ],
+      "stats": [
+        "health",
+        "mana"
+      ],
+      "isCompleted": true,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [
+        "Whispering Circlet"
+      ],
+      "buildsInto": []
+    },
+    {
       "name": "Doran's Blade",
       "id": "1055",
-      "aliases": [],
+      "aliases": [
+        "dblade",
+        "dorans blade"
+      ],
       "fame": 3,
       "goldTotal": 450,
       "tags": [
@@ -1375,7 +1497,10 @@
     {
       "name": "Doran's Ring",
       "id": "1056",
-      "aliases": [],
+      "aliases": [
+        "dring",
+        "dorans ring"
+      ],
       "fame": 3,
       "goldTotal": 400,
       "tags": [
@@ -1397,7 +1522,10 @@
     {
       "name": "Doran's Shield",
       "id": "1054",
-      "aliases": [],
+      "aliases": [
+        "dshield",
+        "dorans shield"
+      ],
       "fame": 3,
       "goldTotal": 450,
       "tags": [
@@ -1592,12 +1720,13 @@
         "Consumable",
         "Damage",
         "LifeSteal",
-        "SpellVamp"
+        "SpellVamp",
+        "Active"
       ],
       "stats": [],
       "isCompleted": true,
       "isBoots": false,
-      "hasActive": false,
+      "hasActive": true,
       "buildsFrom": [],
       "buildsInto": []
     },
@@ -1797,6 +1926,29 @@
         "Cosmic Drive",
         "Riftmaker"
       ]
+    },
+    {
+      "name": "Fimbulwinter",
+      "id": "3121",
+      "aliases": [],
+      "fame": 5,
+      "goldTotal": 2400,
+      "tags": [
+        "Health",
+        "Mana",
+        "AbilityHaste"
+      ],
+      "stats": [
+        "health",
+        "mana"
+      ],
+      "isCompleted": true,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [
+        "Winter's Approach"
+      ],
+      "buildsInto": []
     },
     {
       "name": "Flesheater",
@@ -2257,6 +2409,27 @@
       ]
     },
     {
+      "name": "Health Potion",
+      "id": "2003",
+      "aliases": [
+        "hp pot",
+        "health pot",
+        "red pot"
+      ],
+      "fame": 1,
+      "goldTotal": 50,
+      "tags": [
+        "HealthRegen",
+        "Active"
+      ],
+      "stats": [],
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": true,
+      "buildsFrom": [],
+      "buildsInto": []
+    },
+    {
       "name": "Hearthbound Axe",
       "id": "3051",
       "aliases": [],
@@ -2678,7 +2851,8 @@
       "aliases": [
         "lucidity boots",
         "cdr boots",
-        "ionians"
+        "ionians",
+        "lucidity"
       ],
       "fame": 2,
       "goldTotal": 900,
@@ -2816,7 +2990,9 @@
     {
       "name": "Knight's Vow",
       "id": "323109",
-      "aliases": [],
+      "aliases": [
+        "knights vow"
+      ],
       "fame": 4,
       "goldTotal": 2900,
       "tags": [
@@ -2874,7 +3050,9 @@
     {
       "name": "Last Whisper",
       "id": "3035",
-      "aliases": [],
+      "aliases": [
+        "lw"
+      ],
       "fame": 3,
       "goldTotal": 1450,
       "tags": [
@@ -2902,7 +3080,8 @@
       "id": "6653",
       "aliases": [
         "liandrys",
-        "liandry's"
+        "liandry's",
+        "liandry's anguish"
       ],
       "fame": 2,
       "goldTotal": 3000,
@@ -2926,7 +3105,9 @@
     {
       "name": "Lich Bane",
       "id": "3100",
-      "aliases": [],
+      "aliases": [
+        "lich"
+      ],
       "fame": 4,
       "goldTotal": 2900,
       "tags": [
@@ -2953,7 +3134,8 @@
       "name": "Locket of the Iron Solari",
       "id": "323190",
       "aliases": [
-        "locket"
+        "locket",
+        "solari"
       ],
       "fame": 3,
       "goldTotal": 2600,
@@ -3147,9 +3329,7 @@
     {
       "name": "Manamune",
       "id": "323004",
-      "aliases": [
-        "muramana"
-      ],
+      "aliases": [],
       "fame": 3,
       "goldTotal": 2900,
       "tags": [
@@ -3231,7 +3411,10 @@
     {
       "name": "Mercurial Scimitar",
       "id": "3139",
-      "aliases": [],
+      "aliases": [
+        "merc scim",
+        "scimitar"
+      ],
       "fame": 4,
       "goldTotal": 3200,
       "tags": [
@@ -3261,7 +3444,9 @@
       "name": "Mercury's Treads",
       "id": "3111",
       "aliases": [
-        "mercs"
+        "mercs",
+        "merc treads",
+        "mercurys treads"
       ],
       "fame": 1,
       "goldTotal": 1250,
@@ -3290,7 +3475,9 @@
       "id": "323222",
       "aliases": [
         "mikaels",
-        "mikael's"
+        "mikael's",
+        "mikael's crucible",
+        "crucible"
       ],
       "fame": 4,
       "goldTotal": 2800,
@@ -3374,7 +3561,9 @@
     {
       "name": "Mortal Reminder",
       "id": "3033",
-      "aliases": [],
+      "aliases": [
+        "mortal"
+      ],
       "fame": 3,
       "goldTotal": 3000,
       "tags": [
@@ -3410,6 +3599,30 @@
       "isBoots": false,
       "hasActive": false,
       "buildsFrom": [],
+      "buildsInto": []
+    },
+    {
+      "name": "Muramana",
+      "id": "3042",
+      "aliases": [],
+      "fame": 3,
+      "goldTotal": 2900,
+      "tags": [
+        "Damage",
+        "Mana",
+        "AbilityHaste",
+        "OnHit"
+      ],
+      "stats": [
+        "ad",
+        "mana"
+      ],
+      "isCompleted": true,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [
+        "Manamune"
+      ],
       "buildsInto": []
     },
     {
@@ -3609,6 +3822,30 @@
       ]
     },
     {
+      "name": "Opportunity",
+      "id": "6701",
+      "aliases": [],
+      "fame": 4,
+      "goldTotal": 2700,
+      "tags": [
+        "Damage",
+        "ArmorPenetration",
+        "NonbootsMovement"
+      ],
+      "stats": [
+        "ad",
+        "lethality"
+      ],
+      "isCompleted": true,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [
+        "Serrated Dirk",
+        "Rectrix"
+      ],
+      "buildsInto": []
+    },
+    {
       "name": "Overlord's Bloodmail",
       "id": "2501",
       "aliases": [],
@@ -3736,7 +3973,9 @@
       "aliases": [
         "steelcaps",
         "tabis",
-        "ninja tabi"
+        "ninja tabi",
+        "ninja tabis",
+        "tabi"
       ],
       "fame": 2,
       "goldTotal": 1200,
@@ -3929,7 +4168,8 @@
         "LifeSteal",
         "CooldownReduction",
         "OnHit",
-        "AbilityHaste"
+        "AbilityHaste",
+        "Active"
       ],
       "stats": [
         "ad",
@@ -3937,7 +4177,7 @@
       ],
       "isCompleted": true,
       "isBoots": false,
-      "hasActive": false,
+      "hasActive": true,
       "buildsFrom": [
         "Tiamat",
         "Vampiric Scepter",
@@ -4010,7 +4250,8 @@
         "SpellDamage",
         "ManaRegen",
         "CooldownReduction",
-        "AbilityHaste"
+        "AbilityHaste",
+        "Active"
       ],
       "stats": [
         "ap",
@@ -4018,12 +4259,32 @@
       ],
       "isCompleted": true,
       "isBoots": false,
-      "hasActive": false,
+      "hasActive": true,
       "buildsFrom": [
         "Kindlegem",
         "Ruby Crystal",
         "Forbidden Idol"
       ],
+      "buildsInto": []
+    },
+    {
+      "name": "Refillable Potion",
+      "id": "2031",
+      "aliases": [
+        "refillable",
+        "refill pot"
+      ],
+      "fame": 2,
+      "goldTotal": 150,
+      "tags": [
+        "HealthRegen",
+        "Active"
+      ],
+      "stats": [],
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": true,
+      "buildsFrom": [],
       "buildsInto": []
     },
     {
@@ -4276,7 +4537,11 @@
     {
       "name": "Seeker's Armguard",
       "id": "2420",
-      "aliases": [],
+      "aliases": [
+        "seekers",
+        "seekers armguard",
+        "armguard"
+      ],
       "fame": 3,
       "goldTotal": 1600,
       "tags": [
@@ -4299,6 +4564,32 @@
       "buildsInto": [
         "Zhonya's Hourglass"
       ]
+    },
+    {
+      "name": "Seraph's Embrace",
+      "id": "3040",
+      "aliases": [
+        "seraphs",
+        "seraphs embrace"
+      ],
+      "fame": 3,
+      "goldTotal": 2900,
+      "tags": [
+        "SpellDamage",
+        "Mana",
+        "AbilityHaste"
+      ],
+      "stats": [
+        "ap",
+        "mana"
+      ],
+      "isCompleted": true,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [
+        "Archangel's Staff"
+      ],
+      "buildsInto": []
     },
     {
       "name": "Serpent's Fang",
@@ -4325,7 +4616,9 @@
     {
       "name": "Serrated Dirk",
       "id": "3134",
-      "aliases": [],
+      "aliases": [
+        "dirk"
+      ],
       "fame": 3,
       "goldTotal": 1000,
       "tags": [
@@ -4364,7 +4657,8 @@
       "id": "6694",
       "aliases": [
         "seryldas",
-        "serylda's"
+        "serylda's",
+        "grudge"
       ],
       "fame": 4,
       "goldTotal": 3000,
@@ -4389,7 +4683,9 @@
     {
       "name": "Shadowflame",
       "id": "4645",
-      "aliases": [],
+      "aliases": [
+        "shadow flame"
+      ],
       "fame": 3,
       "goldTotal": 3200,
       "tags": [
@@ -4457,7 +4753,10 @@
     {
       "name": "Shurelya's Battlesong",
       "id": "322065",
-      "aliases": [],
+      "aliases": [
+        "shurelyas",
+        "shurelya's reverie"
+      ],
       "fame": 4,
       "goldTotal": 2600,
       "tags": [
@@ -4562,7 +4861,10 @@
     {
       "name": "Spectre's Cowl",
       "id": "3211",
-      "aliases": [],
+      "aliases": [
+        "spectres cowl",
+        "cowl"
+      ],
       "fame": 3,
       "goldTotal": 1250,
       "tags": [
@@ -4613,7 +4915,8 @@
       "name": "Spirit Visage",
       "id": "3065",
       "aliases": [
-        "sv"
+        "sv",
+        "visage"
       ],
       "fame": 2,
       "goldTotal": 2700,
@@ -4779,7 +5082,9 @@
     {
       "name": "Stormsurge",
       "id": "4646",
-      "aliases": [],
+      "aliases": [
+        "storm surge"
+      ],
       "fame": 2,
       "goldTotal": 2800,
       "tags": [
@@ -4811,7 +5116,8 @@
         "Health",
         "Damage",
         "AttackSpeed",
-        "Slow"
+        "Slow",
+        "Active"
       ],
       "stats": [
         "ad",
@@ -4820,7 +5126,7 @@
       ],
       "isCompleted": true,
       "isBoots": false,
-      "hasActive": false,
+      "hasActive": true,
       "buildsFrom": [
         "Tiamat",
         "Phage",
@@ -4857,7 +5163,8 @@
       "name": "Sunfire Aegis",
       "id": "3068",
       "aliases": [
-        "sunfire"
+        "sunfire",
+        "sunfire cape"
       ],
       "fame": 2,
       "goldTotal": 2800,
@@ -4940,6 +5247,27 @@
       ],
       "isCompleted": true,
       "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [],
+      "buildsInto": []
+    },
+    {
+      "name": "Symbiotic Soles",
+      "id": "3010",
+      "aliases": [
+        "synchronized souls",
+        "symbiotic"
+      ],
+      "fame": 5,
+      "goldTotal": 900,
+      "tags": [
+        "Boots"
+      ],
+      "stats": [
+        "movementSpeed"
+      ],
+      "isCompleted": false,
+      "isBoots": true,
       "hasActive": false,
       "buildsFrom": [],
       "buildsInto": []
@@ -5029,7 +5357,9 @@
     {
       "name": "The Collector",
       "id": "667666",
-      "aliases": [],
+      "aliases": [
+        "collector"
+      ],
       "fame": 3,
       "goldTotal": 3000,
       "tags": [
@@ -5083,14 +5413,15 @@
       "goldTotal": 1200,
       "tags": [
         "Damage",
-        "OnHit"
+        "OnHit",
+        "Active"
       ],
       "stats": [
         "ad"
       ],
       "isCompleted": false,
       "isBoots": false,
-      "hasActive": false,
+      "hasActive": true,
       "buildsFrom": [
         "Long Sword",
         "Long Sword"
@@ -5114,7 +5445,8 @@
         "Health",
         "HealthRegen",
         "Damage",
-        "OnHit"
+        "OnHit",
+        "Active"
       ],
       "stats": [
         "ad",
@@ -5122,7 +5454,7 @@
       ],
       "isCompleted": true,
       "isBoots": false,
-      "hasActive": false,
+      "hasActive": true,
       "buildsFrom": [
         "Tiamat",
         "Tunneler",
@@ -5131,11 +5463,36 @@
       "buildsInto": []
     },
     {
+      "name": "Trailblazer",
+      "id": "3002",
+      "aliases": [],
+      "fame": 5,
+      "goldTotal": 2400,
+      "tags": [
+        "Health",
+        "Armor",
+        "NonbootsMovement"
+      ],
+      "stats": [
+        "health",
+        "armor"
+      ],
+      "isCompleted": true,
+      "isBoots": false,
+      "hasActive": false,
+      "buildsFrom": [
+        "Winged Moonplate",
+        "Chain Vest"
+      ],
+      "buildsInto": []
+    },
+    {
       "name": "Trinity Force",
       "id": "3078",
       "aliases": [
         "triforce",
-        "tf item"
+        "tf item",
+        "tri force"
       ],
       "fame": 1,
       "goldTotal": 3333,
@@ -5251,7 +5608,10 @@
     {
       "name": "Vampiric Scepter",
       "id": "1053",
-      "aliases": [],
+      "aliases": [
+        "vamp",
+        "vamp scepter"
+      ],
       "fame": 3,
       "goldTotal": 900,
       "tags": [
@@ -5372,7 +5732,9 @@
     {
       "name": "Warden's Mail",
       "id": "3082",
-      "aliases": [],
+      "aliases": [
+        "wardens mail"
+      ],
       "fame": 3,
       "goldTotal": 1000,
       "tags": [
@@ -5448,31 +5810,6 @@
       ]
     },
     {
-      "name": "Diadem of Songs",
-      "id": "322530",
-      "aliases": [
-        "diadem"
-      ],
-      "fame": 5,
-      "goldTotal": 2250,
-      "tags": [
-        "Health",
-        "Mana",
-        "ManaRegen"
-      ],
-      "stats": [
-        "health",
-        "mana"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [
-        "Whispering Circlet"
-      ],
-      "buildsInto": []
-    },
-    {
       "name": "Winged Moonplate",
       "id": "3066",
       "aliases": [],
@@ -5504,7 +5841,6 @@
       "name": "Winter's Approach",
       "id": "323119",
       "aliases": [
-        "fimbulwinter",
         "winters approach"
       ],
       "fame": 6,
@@ -5745,7 +6081,8 @@
       "aliases": [
         "zhonyas",
         "zhonya's",
-        "zhonya"
+        "zhonya",
+        "hourglass"
       ],
       "fame": 1,
       "goldTotal": 3250,

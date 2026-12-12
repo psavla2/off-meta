@@ -281,8 +281,7 @@
     "text": "Name an item that gives lifesteal",
     "source": "items",
     "filter": {
-      "itemTag": "LifeSteal",
-      "isCompleted": true
+      "itemTag": "LifeSteal"
     }
   },
   {
@@ -290,8 +289,7 @@
     "text": "Name an item that gives critical strike chance",
     "source": "items",
     "filter": {
-      "itemTag": "CriticalStrike",
-      "isCompleted": true
+      "itemTag": "CriticalStrike"
     },
     "fameOverrides": {
       "Atma's Reckoning": 5,
@@ -302,11 +300,9 @@
   {
     "id": "item-armor",
     "text": "Name an item that gives armor",
-    "hint": "Completed items only",
     "source": "items",
     "filter": {
-      "itemTag": "Armor",
-      "isCompleted": true
+      "itemTag": "Armor"
     },
     "fameOverrides": {
       "Demon King's Crown": 5,
@@ -332,8 +328,7 @@
     "text": "Name an item with an active effect",
     "source": "items",
     "filter": {
-      "hasActive": true,
-      "isCompleted": true
+      "hasActive": true
     }
   },
   {
@@ -341,8 +336,7 @@
     "text": "Name an item that gives attack speed",
     "source": "items",
     "filter": {
-      "itemTag": "AttackSpeed",
-      "isCompleted": true
+      "itemTag": "AttackSpeed"
     },
     "fameOverrides": {
       "Bandlepipes": 5,
@@ -354,8 +348,7 @@
     "text": "Name an item that gives magic penetration",
     "source": "items",
     "filter": {
-      "itemTag": "MagicPenetration",
-      "isCompleted": true
+      "itemTag": "MagicPenetration"
     },
     "fameOverrides": {
       "Bloodletter's Curse": 5,
@@ -367,8 +360,7 @@
     "text": "Name an item that gives lethality or armor penetration",
     "source": "items",
     "filter": {
-      "itemTag": "ArmorPenetration",
-      "isCompleted": true
+      "itemTag": "ArmorPenetration"
     },
     "fameOverrides": {
       "Flesheater": 5,
@@ -997,47 +989,65 @@
     "answers": [
       {
         "canonical": "Conqueror",
-        "aliases": ["conq"],
+        "aliases": [
+          "conq"
+        ],
         "fame": 1
       },
       {
         "canonical": "Electrocute",
-        "aliases": ["elec"],
+        "aliases": [
+          "elec"
+        ],
         "fame": 1
       },
       {
         "canonical": "Lethal Tempo",
-        "aliases": ["lt"],
+        "aliases": [
+          "lt"
+        ],
         "fame": 1
       },
       {
         "canonical": "Grasp of the Undying",
-        "aliases": ["grasp"],
+        "aliases": [
+          "grasp"
+        ],
         "fame": 1
       },
       {
         "canonical": "Press the Attack",
-        "aliases": ["pta"],
+        "aliases": [
+          "pta"
+        ],
         "fame": 2
       },
       {
         "canonical": "Dark Harvest",
-        "aliases": ["dh"],
+        "aliases": [
+          "dh"
+        ],
         "fame": 2
       },
       {
         "canonical": "Arcane Comet",
-        "aliases": ["comet"],
+        "aliases": [
+          "comet"
+        ],
         "fame": 2
       },
       {
         "canonical": "Fleet Footwork",
-        "aliases": ["fleet"],
+        "aliases": [
+          "fleet"
+        ],
         "fame": 2
       },
       {
         "canonical": "Summon Aery",
-        "aliases": ["aery"],
+        "aliases": [
+          "aery"
+        ],
         "fame": 3
       },
       {
@@ -1047,7 +1057,9 @@
       },
       {
         "canonical": "Hail of Blades",
-        "aliases": ["hob"],
+        "aliases": [
+          "hob"
+        ],
         "fame": 3
       },
       {
@@ -1067,12 +1079,16 @@
       },
       {
         "canonical": "Glacial Augment",
-        "aliases": ["glacial"],
+        "aliases": [
+          "glacial"
+        ],
         "fame": 5
       },
       {
         "canonical": "Unsealed Spellbook",
-        "aliases": ["spellbook"],
+        "aliases": [
+          "spellbook"
+        ],
         "fame": 6
       }
     ]
@@ -1108,7 +1124,9 @@
       },
       {
         "canonical": "Freljord",
-        "aliases": ["the freljord"],
+        "aliases": [
+          "the freljord"
+        ],
         "fame": 2
       },
       {
@@ -1123,17 +1141,24 @@
       },
       {
         "canonical": "Shadow Isles",
-        "aliases": ["the shadow isles"],
+        "aliases": [
+          "the shadow isles"
+        ],
         "fame": 4
       },
       {
         "canonical": "The Void",
-        "aliases": ["void"],
+        "aliases": [
+          "void"
+        ],
         "fame": 4
       },
       {
         "canonical": "Targon",
-        "aliases": ["mount targon", "mt targon"],
+        "aliases": [
+          "mount targon",
+          "mt targon"
+        ],
         "fame": 5
       },
       {
@@ -1154,17 +1179,23 @@
     "answers": [
       {
         "canonical": "PROJECT",
-        "aliases": ["project"],
+        "aliases": [
+          "project"
+        ],
         "fame": 1
       },
       {
         "canonical": "Star Guardian",
-        "aliases": ["star guardians"],
+        "aliases": [
+          "star guardians"
+        ],
         "fame": 1
       },
       {
         "canonical": "K/DA",
-        "aliases": ["kda"],
+        "aliases": [
+          "kda"
+        ],
         "fame": 1
       },
       {
@@ -1250,57 +1281,94 @@
     "answers": [
       {
         "canonical": "Blue Sentinel",
-        "aliases": ["blue buff", "blue"],
+        "aliases": [
+          "blue buff",
+          "blue"
+        ],
         "fame": 1
       },
       {
         "canonical": "Red Brambleback",
-        "aliases": ["red buff", "red"],
+        "aliases": [
+          "red buff",
+          "red"
+        ],
         "fame": 1
       },
       {
         "canonical": "Baron Nashor",
-        "aliases": ["baron"],
+        "aliases": [
+          "baron"
+        ],
         "fame": 1
       },
       {
         "canonical": "Raptors",
-        "aliases": ["raptor", "chickens", "crimson raptor", "wraiths"],
+        "aliases": [
+          "raptor",
+          "chickens",
+          "crimson raptor",
+          "wraiths"
+        ],
         "fame": 2
       },
       {
         "canonical": "Murk Wolves",
-        "aliases": ["wolves", "wolf", "greater murk wolf"],
+        "aliases": [
+          "wolves",
+          "wolf",
+          "greater murk wolf"
+        ],
         "fame": 2
       },
       {
         "canonical": "Gromp",
-        "aliases": ["frog"],
+        "aliases": [
+          "frog"
+        ],
         "fame": 2
       },
       {
         "canonical": "Krugs",
-        "aliases": ["krug", "ancient krug", "golems"],
+        "aliases": [
+          "krug",
+          "ancient krug",
+          "golems"
+        ],
         "fame": 3
       },
       {
         "canonical": "Rift Herald",
-        "aliases": ["herald", "shelly"],
+        "aliases": [
+          "herald",
+          "shelly"
+        ],
         "fame": 3
       },
       {
         "canonical": "Rift Scuttler",
-        "aliases": ["scuttle", "scuttle crab", "crab"],
+        "aliases": [
+          "scuttle",
+          "scuttle crab",
+          "crab"
+        ],
         "fame": 4
       },
       {
         "canonical": "Voidgrubs",
-        "aliases": ["voidgrub", "grubs", "void grubs"],
+        "aliases": [
+          "voidgrub",
+          "grubs",
+          "void grubs"
+        ],
         "fame": 5
       },
       {
         "canonical": "Elder Dragon",
-        "aliases": ["elder", "elder drake"],
+        "aliases": [
+          "elder",
+          "elder drake"
+        ],
         "fame": 6
       }
     ]
