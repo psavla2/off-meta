@@ -1,6 +1,38 @@
 "use client";
 
-import { useState, useCallback, useEffect } from "react";
+import { Fragment, useState, useCallback, useEffect } from "react";
+
+const TIER_OPTIONS = [
+  { fame: 1, label: "Iron (+5 LP)" },
+  { fame: 2, label: "Silver (+15 LP)" },
+  { fame: 3, label: "Gold (+30 LP)" },
+  { fame: 4, label: "Diamond (+50 LP)" },
+  { fame: 5, label: "Master (+75 LP)" },
+] as const;
+
+const FAME_LABEL: Record<number, string> = {
+  1: "Iron",
+  2: "Silver",
+  3: "Gold",
+  4: "Diamond",
+  5: "Master",
+};
+
+function toTitleCase(input: string): string {
+  const minor = new Set(["of", "the", "in", "and", "or", "to", "for", "on", "at"]);
+  return input
+    .trim()
+    .split(/\s+/)
+    .map((word, idx) => {
+      if (!word) return "";
+      // Preserve mixed case if user typed e.g. "xPeke" or "Bel'Veth"
+      if (word !== word.toLowerCase() && word !== word.toUpperCase()) return word;
+      const lower = word.toLowerCase();
+      if (idx > 0 && minor.has(lower)) return lower;
+      return lower.charAt(0).toUpperCase() + lower.slice(1);
+    })
+    .join(" ");
+}
 
 interface DistributionAnswer {
   canonical: string;
@@ -19,6 +51,24 @@ interface AnswerReport {
   guess: string;
   count: number;
   lastReported: string;
+}
+
+interface LiveAddedAnswer {
+  id: number;
+  packId: string;
+  promptId: string;
+  canonical: string;
+  fame: number;
+  aliases: string[];
+  createdAt: string;
+}
+
+interface AcceptDraft {
+  promptId: string;
+  guess: string;
+  canonical: string;
+  fame: number;
+  aliasesText: string;
 }
 
 interface QuestionSuggestion {
@@ -56,6 +106,9 @@ export default function AdminPage() {
   const [rejectedGuesses, setRejectedGuesses] = useState<RejectedGuess[]>([]);
   const [answerReports, setAnswerReports] = useState<AnswerReport[]>([]);
   const [resolvedReportCount, setResolvedReportCount] = useState(0);
+  const [liveAddedAnswers, setLiveAddedAnswers] = useState<LiveAddedAnswer[]>([]);
+  const [acceptDraft, setAcceptDraft] = useState<AcceptDraft | null>(null);
+  const [savingAccept, setSavingAccept] = useState(false);
   const [suggestions, setSuggestions] = useState<QuestionSuggestion[]>([]);
   const [playStats, setPlayStats] = useState<AdminPlayStats | null>(null);
   const [reportsLoaded, setReportsLoaded] = useState(false);
@@ -237,13 +290,100 @@ export default function AdminPage() {
     }
   }, [authHeader]);
 
-  // Auto-load player stats, reports, and question ideas once logged in
+  const fetchAddedAnswers = useCallback(async () => {
+    try {
+      const res = await fetch(`/api/admin/answers?packId=${packId}`, {
+        headers: { Authorization: authHeader },
+      });
+      if (res.status === 401 || res.status === 403) {
+        setAuthed(false);
+        return;
+      }
+      const data = await res.json();
+      setLiveAddedAnswers(data.answers || []);
+    } catch (err) {
+      console.error(err);
+    }
+  }, [authHeader, packId]);
+
+  const submitAcceptAnswer = useCallback(async () => {
+    if (!acceptDraft || !acceptDraft.canonical.trim()) return;
+    setSavingAccept(true);
+    try {
+      const parsedAliases = acceptDraft.aliasesText
+        .split(",")
+        .map((s) => s.trim())
+        .filter(Boolean);
+      if (
+        acceptDraft.guess.trim().toLowerCase() !==
+        acceptDraft.canonical.trim().toLowerCase()
+      ) {
+        parsedAliases.push(acceptDraft.guess.trim());
+      }
+
+      const res = await fetch("/api/admin/answers", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: authHeader,
+        },
+        body: JSON.stringify({
+          packId,
+          promptId: acceptDraft.promptId,
+          canonical: acceptDraft.canonical.trim(),
+          fame: acceptDraft.fame,
+          aliases: parsedAliases,
+        }),
+      });
+      if (res.ok) {
+        setMessage(
+          `Accepted "${acceptDraft.canonical.trim()}" (${FAME_LABEL[acceptDraft.fame] ?? "Master"}) on ${acceptDraft.promptId} — live now!`
+        );
+        setAcceptDraft(null);
+        fetchReports();
+        fetchAddedAnswers();
+      } else {
+        const err = await res.json().catch(() => ({}));
+        setMessage(`Error: ${err.error || "Failed to accept answer"}`);
+      }
+    } catch (err) {
+      console.error(err);
+    } finally {
+      setSavingAccept(false);
+    }
+  }, [acceptDraft, authHeader, packId, fetchReports, fetchAddedAnswers]);
+
+  const deleteLiveAnswer = useCallback(
+    async (answer: LiveAddedAnswer) => {
+      try {
+        const res = await fetch("/api/admin/answers", {
+          method: "DELETE",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: authHeader,
+          },
+          body: JSON.stringify({ id: answer.id }),
+        });
+        if (res.ok) {
+          setLiveAddedAnswers((prev) => prev.filter((a) => a.id !== answer.id));
+          setMessage(`Removed "${answer.canonical}" from ${answer.promptId}`);
+          fetchReports();
+        }
+      } catch (err) {
+        console.error(err);
+      }
+    },
+    [authHeader, fetchReports]
+  );
+
+  // Auto-load player stats, reports, live added answers, and question ideas once logged in
   useEffect(() => {
     if (!authed) return;
     fetchStats();
     fetchReports();
+    fetchAddedAnswers();
     fetchSuggestions();
-  }, [authed, fetchStats, fetchReports, fetchSuggestions]);
+  }, [authed, fetchStats, fetchReports, fetchAddedAnswers, fetchSuggestions]);
 
   if (!authed) {
     return (
@@ -512,33 +652,135 @@ export default function AdminPage() {
                 </tr>
               </thead>
               <tbody>
-                {answerReports.map((r, i) => (
-                  <tr key={`${r.promptId}:${r.guess}:${i}`} className="border-b border-card-border/50 last:border-0">
-                    <td className="px-4 py-2 text-muted text-xs">{r.promptId}</td>
-                    <td className="px-4 py-2 text-foreground">{r.guess}</td>
-                    <td className="px-4 py-2 text-right tabular-nums font-semibold text-accent">{r.count}</td>
-                    <td className="px-4 py-2 text-right text-xs text-dim tabular-nums">
-                      {r.lastReported ? new Date(r.lastReported).toLocaleDateString() : "—"}
-                    </td>
-                    <td className="px-4 py-2 text-right space-x-3 whitespace-nowrap">
-                      <button
-                        onClick={() => {
-                          const canonical = window.prompt(`Add "${r.guess}" as alias for which answer?`);
-                          if (canonical) addAlias(canonical, r.guess, r.promptId);
-                        }}
-                        className="text-xs text-accent-secondary hover:underline"
-                      >
-                        Add alias
-                      </button>
-                      <button
-                        onClick={() => dismissReport(r.promptId, r.guess)}
-                        className="text-xs text-muted hover:text-danger hover:underline"
-                      >
-                        Dismiss
-                      </button>
-                    </td>
-                  </tr>
-                ))}
+                {answerReports.map((r, i) => {
+                  const isAccepting =
+                    acceptDraft?.promptId === r.promptId &&
+                    acceptDraft?.guess === r.guess;
+                  return (
+                    <Fragment key={`${r.promptId}:${r.guess}:${i}`}>
+                      <tr className="border-b border-card-border/50 last:border-0">
+                        <td className="px-4 py-2 text-muted text-xs">{r.promptId}</td>
+                        <td className="px-4 py-2 text-foreground">{r.guess}</td>
+                        <td className="px-4 py-2 text-right tabular-nums font-semibold text-accent">{r.count}</td>
+                        <td className="px-4 py-2 text-right text-xs text-dim tabular-nums">
+                          {r.lastReported ? new Date(r.lastReported).toLocaleDateString() : "—"}
+                        </td>
+                        <td className="px-4 py-2 text-right space-x-3 whitespace-nowrap">
+                          <button
+                            onClick={() =>
+                              setAcceptDraft(
+                                isAccepting
+                                  ? null
+                                  : {
+                                      promptId: r.promptId,
+                                      guess: r.guess,
+                                      canonical: toTitleCase(r.guess),
+                                      fame: 5,
+                                      aliasesText: "",
+                                    }
+                              )
+                            }
+                            className="rounded bg-success/15 px-2 py-0.5 text-xs font-semibold text-success hover:bg-success/25"
+                          >
+                            Accept
+                          </button>
+                          <button
+                            onClick={() => {
+                              const canonical = window.prompt(`Add "${r.guess}" as alias for which answer?`);
+                              if (canonical) addAlias(canonical, r.guess, r.promptId);
+                            }}
+                            className="text-xs text-accent-secondary hover:underline"
+                          >
+                            Add alias
+                          </button>
+                          <button
+                            onClick={() => dismissReport(r.promptId, r.guess)}
+                            className="text-xs text-muted hover:text-danger hover:underline"
+                          >
+                            Dismiss
+                          </button>
+                        </td>
+                      </tr>
+                      {isAccepting && acceptDraft && (
+                        <tr className="border-b border-card-border/50 bg-card/70">
+                          <td colSpan={5} className="px-4 py-3">
+                            <div className="flex flex-wrap items-end gap-3">
+                              <div className="flex-1 min-w-[160px]">
+                                <label className="block text-[11px] text-muted mb-1">
+                                  Answer Name
+                                </label>
+                                <input
+                                  type="text"
+                                  value={acceptDraft.canonical}
+                                  onChange={(e) =>
+                                    setAcceptDraft({
+                                      ...acceptDraft,
+                                      canonical: e.target.value,
+                                    })
+                                  }
+                                  className="w-full rounded border border-card-border bg-background px-2.5 py-1.5 text-xs text-foreground focus:border-accent-secondary focus:outline-none"
+                                />
+                              </div>
+                              <div className="w-40">
+                                <label className="block text-[11px] text-muted mb-1">
+                                  Tier
+                                </label>
+                                <select
+                                  value={acceptDraft.fame}
+                                  onChange={(e) =>
+                                    setAcceptDraft({
+                                      ...acceptDraft,
+                                      fame: Number(e.target.value),
+                                    })
+                                  }
+                                  className="w-full rounded border border-card-border bg-background px-2 py-1.5 text-xs text-foreground focus:border-accent-secondary focus:outline-none"
+                                >
+                                  {TIER_OPTIONS.map((opt) => (
+                                    <option key={opt.fame} value={opt.fame}>
+                                      {opt.label}
+                                    </option>
+                                  ))}
+                                </select>
+                              </div>
+                              <div className="flex-1 min-w-[160px]">
+                                <label className="block text-[11px] text-muted mb-1">
+                                  Extra Aliases (comma-separated, optional)
+                                </label>
+                                <input
+                                  type="text"
+                                  value={acceptDraft.aliasesText}
+                                  onChange={(e) =>
+                                    setAcceptDraft({
+                                      ...acceptDraft,
+                                      aliasesText: e.target.value,
+                                    })
+                                  }
+                                  placeholder="e.g. nickname, short form"
+                                  className="w-full rounded border border-card-border bg-background px-2.5 py-1.5 text-xs text-foreground placeholder:text-dim focus:border-accent-secondary focus:outline-none"
+                                />
+                              </div>
+                              <div className="flex items-center gap-2">
+                                <button
+                                  onClick={submitAcceptAnswer}
+                                  disabled={savingAccept || !acceptDraft.canonical.trim()}
+                                  className="rounded bg-success/20 px-3 py-1.5 text-xs font-semibold text-success hover:bg-success/30 disabled:opacity-40"
+                                >
+                                  {savingAccept ? "Saving..." : "Save & Go Live"}
+                                </button>
+                                <button
+                                  onClick={() => setAcceptDraft(null)}
+                                  className="rounded border border-card-border px-2.5 py-1.5 text-xs text-muted hover:text-foreground"
+                                >
+                                  Cancel
+                                </button>
+                              </div>
+                            </div>
+                          </td>
+                        </tr>
+                      )}
+                    </Fragment>
+                  );
+                })}
               </tbody>
             </table>
           </div>
@@ -546,6 +788,55 @@ export default function AdminPage() {
           <p className="text-xs text-dim">No unresolved reports.</p>
         ) : null}
       </section>
+
+      {/* Live Admin-Added Answers */}
+      {liveAddedAnswers.length > 0 && (
+        <section className="mt-8">
+          <div className="flex items-center gap-3 mb-3">
+            <h2 className="font-title text-lg font-bold text-foreground">
+              Live Added Answers
+            </h2>
+            <span className="text-xs text-dim">
+              ({liveAddedAnswers.length} active without redeploy)
+            </span>
+          </div>
+          <div className="rounded-lg border border-card-border overflow-hidden">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="border-b border-card-border bg-card/50">
+                  <th className="px-4 py-2 text-left text-xs text-muted font-medium">Prompt</th>
+                  <th className="px-4 py-2 text-left text-xs text-muted font-medium">Answer</th>
+                  <th className="px-4 py-2 text-left text-xs text-muted font-medium">Tier</th>
+                  <th className="px-4 py-2 text-left text-xs text-muted font-medium">Aliases</th>
+                  <th className="px-4 py-2 text-right text-xs text-muted font-medium">Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                {liveAddedAnswers.map((a) => (
+                  <tr key={a.id} className="border-b border-card-border/50 last:border-0">
+                    <td className="px-4 py-2 text-muted text-xs">{a.promptId}</td>
+                    <td className="px-4 py-2 text-foreground font-medium">{a.canonical}</td>
+                    <td className="px-4 py-2 text-xs text-accent">
+                      {FAME_LABEL[a.fame] ?? `Fame ${a.fame}`}
+                    </td>
+                    <td className="px-4 py-2 text-xs text-dim">
+                      {a.aliases.length > 0 ? a.aliases.join(", ") : "—"}
+                    </td>
+                    <td className="px-4 py-2 text-right">
+                      <button
+                        onClick={() => deleteLiveAnswer(a)}
+                        className="text-xs text-muted hover:text-danger hover:underline"
+                      >
+                        Remove
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
 
       {/* Player Question Suggestions */}
       <section className="mt-8">

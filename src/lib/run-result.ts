@@ -1,5 +1,6 @@
 import { storage, kv, type RunRecord } from "./storage";
 import { getPrompt } from "./packs/loader";
+import { getEffectivePromptAnswers } from "./packs/runtime-answers";
 import { rankFromLP, answerPercentage } from "./scoring/tiers";
 import { generateShareText, getDayNumber } from "./scoring/share";
 import { FAME_TO_TIER, type AnswerTier } from "./packs/types";
@@ -26,6 +27,10 @@ export async function buildRunResultPayload(params: {
 
       let promptTotalAnswers = 0;
       if (prompt) {
+        const effectiveAnswers =
+          (await getEffectivePromptAnswers(run.packId, promptId)) ??
+          prompt.answers;
+
         const [{ counts: persistedCounts, totalPlayers: persistedTotal }, bufferedTotal] =
           await Promise.all([
             storage.getAllPersistedPickCounts(run.packId, promptId),
@@ -36,13 +41,13 @@ export async function buildRunResultPayload(params: {
         promptTotalAnswers = persistedTotal + (bufferedTotal || 0);
 
         const bufferedCounts = await kv.mget<number>(
-          prompt.answers.map(
+          effectiveAnswers.map(
             (answer) => `pick_buffer:${run.packId}:${promptId}:${answer.canonical}`
           )
         );
 
-        for (let idx = 0; idx < prompt.answers.length; idx++) {
-          const answer = prompt.answers[idx];
+        for (let idx = 0; idx < effectiveAnswers.length; idx++) {
+          const answer = effectiveAnswers[idx];
           const resolvedTier = FAME_TO_TIER[answer.fame] ?? "iron";
           answerPool.push({ canonical: answer.canonical, tier: resolvedTier });
 

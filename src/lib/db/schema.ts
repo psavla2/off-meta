@@ -191,3 +191,25 @@ export const aliasAdditions = pgTable(
     ),
   ]
 );
+
+export const promptAnswerAdditions = pgTable(
+  "prompt_answer_additions",
+  {
+    id: bigserial("id", { mode: "number" }).primaryKey(),
+    packId: text("pack_id").notNull(),
+    promptId: text("prompt_id").notNull(),
+    canonical: text("canonical").notNull(),
+    fame: smallint("fame").notNull().default(5), // 1=Iron .. 5=Master (never 6=Challenger)
+    aliases: jsonb("aliases").notNull().default([]), // string[]
+    addedBy: text("added_by").notNull().default("admin"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("pk_prompt_answer_additions").on(
+      table.packId,
+      table.promptId,
+      table.canonical
+    ),
+    index("idx_prompt_answer_additions_lookup").on(table.packId, table.promptId),
+  ]
+);

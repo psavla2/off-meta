@@ -39,9 +39,20 @@ export interface RunPromptRecord {
   answerPct: number | null;
 }
 
-// ---- Alias cache (60s TTL per pack:prompt, invalidated immediately on addAlias) ----
+export interface AddedAnswerRecord {
+  id: number;
+  packId: string;
+  promptId: string;
+  canonical: string;
+  fame: number;
+  aliases: string[];
+  createdAt: string;
+}
+
+// ---- Alias & Answer Addition caches (60s TTL per pack:prompt, invalidated immediately on write) ----
 const ALIAS_CACHE_TTL_MS = 60_000;
 const aliasCache = new Map<string, { expiresAt: number; map: Map<string, string[]> }>();
+const addedAnswerCache = new Map<string, { expiresAt: number; rows: AddedAnswerRecord[] }>();
 
 // ---- Storage API ----
 
@@ -730,6 +741,176 @@ export const storage = {
       map,
     });
     return map;
+  },
+
+  // Dynamic admin-added full answers (merged into prompt answers at match & display time)
+  async addPromptAnswer(entry: {
+    packId: string;
+    promptId: string;
+    canonical: string;
+    fame: number;
+    aliases: string[];
+  }): Promise<AddedAnswerRecord> {
+    const safeFame = Math.max(1, Math.min(5, Math.round(entry.fame)));
+    const cleanAliases = Array.from(
+      new Set(
+        entry.aliases
+          .map((a) => a.trim())
+          .filter((a) => a.length > 0 && a.toLowerCase() !== entry.canonical.toLowerCase())
+      )
+    );
+
+    let record: AddedAnswerRecord;
+    if (hasExternalServices()) {
+      const { db } = await import("./db/client");
+      const { promptAnswerAdditions } = await import("./db/schema");
+      const { sql } = await import("drizzle-orm");
+
+      const [row] = await db
+        .insert(promptAnswerAdditions)
+        .values({
+          packId: entry.packId,
+          promptId: entry.promptId,
+          canonical: entry.canonical,
+          fame: safeFame,
+          aliases: cleanAliases,
+        })
+        .onConflictDoUpdate({
+          target: [
+            promptAnswerAdditions.packId,
+            promptAnswerAdditions.promptId,
+            promptAnswerAdditions.canonical,
+          ],
+          set: {
+            fame: safeFame,
+            aliases: sql`COALESCE(${promptAnswerAdditions.aliases}, '[]'::jsonb) || ${JSON.stringify(cleanAliases)}::jsonb`,
+          },
+        })
+        .returning();
+
+      record = {
+        id: row.id,
+        packId: row.packId,
+        promptId: row.promptId,
+        canonical: row.canonical,
+        fame: row.fame,
+        aliases: Array.isArray(row.aliases)
+          ? Array.from(new Set((row.aliases as unknown[]).map(String)))
+          : [],
+        createdAt: row.createdAt.toISOString(),
+      };
+    } else {
+      const created = mockDB.addPromptAnswer({
+        ...entry,
+        fame: safeFame,
+        aliases: cleanAliases,
+      });
+      record = {
+        ...created,
+        createdAt: created.createdAt.toISOString(),
+      };
+    }
+
+    addedAnswerCache.delete(`${entry.packId}:${entry.promptId}`);
+    return record;
+  },
+
+  async getAddedAnswersForPrompt(
+    packId: string,
+    promptId: string
+  ): Promise<AddedAnswerRecord[]> {
+    const cacheKey = `${packId}:${promptId}`;
+    const cached = addedAnswerCache.get(cacheKey);
+    if (cached && cached.expiresAt > Date.now()) {
+      return cached.rows;
+    }
+
+    let rows: AddedAnswerRecord[];
+    if (hasExternalServices()) {
+      const { db } = await import("./db/client");
+      const { promptAnswerAdditions } = await import("./db/schema");
+      const { and, eq } = await import("drizzle-orm");
+
+      const dbRows = await db
+        .select()
+        .from(promptAnswerAdditions)
+        .where(
+          and(
+            eq(promptAnswerAdditions.packId, packId),
+            eq(promptAnswerAdditions.promptId, promptId)
+          )
+        );
+      rows = dbRows.map((r) => ({
+        id: r.id,
+        packId: r.packId,
+        promptId: r.promptId,
+        canonical: r.canonical,
+        fame: r.fame,
+        aliases: Array.isArray(r.aliases)
+          ? Array.from(new Set((r.aliases as unknown[]).map(String)))
+          : [],
+        createdAt: r.createdAt.toISOString(),
+      }));
+    } else {
+      rows = mockDB.getAddedAnswersForPrompt(packId, promptId);
+    }
+
+    addedAnswerCache.set(cacheKey, {
+      expiresAt: Date.now() + ALIAS_CACHE_TTL_MS,
+      rows,
+    });
+    return rows;
+  },
+
+  async listAddedAnswers(packId: string): Promise<AddedAnswerRecord[]> {
+    if (hasExternalServices()) {
+      const { db } = await import("./db/client");
+      const { promptAnswerAdditions } = await import("./db/schema");
+      const { desc, eq } = await import("drizzle-orm");
+
+      const dbRows = await db
+        .select()
+        .from(promptAnswerAdditions)
+        .where(eq(promptAnswerAdditions.packId, packId))
+        .orderBy(desc(promptAnswerAdditions.createdAt));
+      return dbRows.map((r) => ({
+        id: r.id,
+        packId: r.packId,
+        promptId: r.promptId,
+        canonical: r.canonical,
+        fame: r.fame,
+        aliases: Array.isArray(r.aliases)
+          ? Array.from(new Set((r.aliases as unknown[]).map(String)))
+          : [],
+        createdAt: r.createdAt.toISOString(),
+      }));
+    }
+
+    return mockDB.listAddedAnswers(packId);
+  },
+
+  async deletePromptAnswer(id: number): Promise<boolean> {
+    if (hasExternalServices()) {
+      const { db } = await import("./db/client");
+      const { promptAnswerAdditions } = await import("./db/schema");
+      const { eq } = await import("drizzle-orm");
+
+      const deleted = await db
+        .delete(promptAnswerAdditions)
+        .where(eq(promptAnswerAdditions.id, id))
+        .returning({
+          packId: promptAnswerAdditions.packId,
+          promptId: promptAnswerAdditions.promptId,
+        });
+      if (deleted.length === 0) return false;
+      addedAnswerCache.delete(`${deleted[0].packId}:${deleted[0].promptId}`);
+      return true;
+    }
+
+    const removed = mockDB.deletePromptAnswer(id);
+    if (!removed) return false;
+    addedAnswerCache.delete(`${removed.packId}:${removed.promptId}`);
+    return true;
   },
 
   async getAdminPlayStats(days = 14): Promise<{

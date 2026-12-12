@@ -80,6 +80,16 @@ interface AliasAdditionEntry {
   createdAt: Date;
 }
 
+interface PromptAnswerAdditionEntry {
+  id: number;
+  packId: string;
+  promptId: string;
+  canonical: string;
+  fame: number;
+  aliases: string[];
+  createdAt: Date;
+}
+
 class MockDB {
   players = new Map<string, Player>();
   playersByDevice = new Map<string, Player>();
@@ -90,9 +100,11 @@ class MockDB {
   answerReports: AnswerReportEntry[] = [];
   questionSuggestions: QuestionSuggestionEntry[] = [];
   aliasAdditions: AliasAdditionEntry[] = [];
+  promptAnswerAdditions: PromptAnswerAdditionEntry[] = [];
   private nextGuessId = 1;
   private nextReportId = 1;
   private nextSuggestionId = 1;
+  private nextAnswerAdditionId = 1;
 
   findPlayerByDevice(deviceId: string): Player | undefined {
     return this.playersByDevice.get(deviceId);
@@ -405,6 +417,79 @@ class MockDB {
       map.set(a.canonical, list);
     }
     return map;
+  }
+
+  addPromptAnswer(entry: {
+    packId: string;
+    promptId: string;
+    canonical: string;
+    fame: number;
+    aliases: string[];
+  }): PromptAnswerAdditionEntry {
+    const existing = this.promptAnswerAdditions.find(
+      (a) =>
+        a.packId === entry.packId &&
+        a.promptId === entry.promptId &&
+        a.canonical.toLowerCase() === entry.canonical.toLowerCase()
+    );
+    if (existing) {
+      existing.fame = entry.fame;
+      existing.aliases = Array.from(new Set([...existing.aliases, ...entry.aliases]));
+      return existing;
+    }
+    const created: PromptAnswerAdditionEntry = {
+      id: this.nextAnswerAdditionId++,
+      packId: entry.packId,
+      promptId: entry.promptId,
+      canonical: entry.canonical,
+      fame: entry.fame,
+      aliases: entry.aliases,
+      createdAt: new Date(),
+    };
+    this.promptAnswerAdditions.push(created);
+    return created;
+  }
+
+  getAddedAnswersForPrompt(packId: string, promptId: string): {
+    id: number;
+    packId: string;
+    promptId: string;
+    canonical: string;
+    fame: number;
+    aliases: string[];
+    createdAt: string;
+  }[] {
+    return this.promptAnswerAdditions
+      .filter((a) => a.packId === packId && a.promptId === promptId)
+      .map((a) => ({
+        ...a,
+        createdAt: a.createdAt.toISOString(),
+      }));
+  }
+
+  listAddedAnswers(packId: string): {
+    id: number;
+    packId: string;
+    promptId: string;
+    canonical: string;
+    fame: number;
+    aliases: string[];
+    createdAt: string;
+  }[] {
+    return [...this.promptAnswerAdditions]
+      .filter((a) => a.packId === packId)
+      .sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime())
+      .map((a) => ({
+        ...a,
+        createdAt: a.createdAt.toISOString(),
+      }));
+  }
+
+  deletePromptAnswer(id: number): { packId: string; promptId: string } | null {
+    const idx = this.promptAnswerAdditions.findIndex((a) => a.id === id);
+    if (idx === -1) return null;
+    const [removed] = this.promptAnswerAdditions.splice(idx, 1);
+    return { packId: removed.packId, promptId: removed.promptId };
   }
 
   getAdminPlayStats(days = 14) {

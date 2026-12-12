@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/auth/admin";
 import { storage } from "@/lib/storage";
-import { getPrompt, isValidPackId, loadEntities } from "@/lib/packs/loader";
+import { isValidPackId, loadEntities } from "@/lib/packs/loader";
+import { getEffectivePromptAnswers } from "@/lib/packs/runtime-answers";
 import { matchGuess } from "@/lib/matching/matcher";
 import type { Answer } from "@/lib/packs/types";
 
@@ -24,21 +25,7 @@ async function classifyReports(
   for (const r of reports) {
     let answers = answersByPrompt.get(r.promptId);
     if (answers === undefined) {
-      const prompt = getPrompt(packId, r.promptId);
-      if (!prompt) {
-        answers = null;
-      } else {
-        const extraAliases = await storage.getAliasesForPrompt(packId, r.promptId);
-        answers =
-          extraAliases.size > 0
-            ? prompt.answers.map((a) => {
-                const added = extraAliases.get(a.canonical);
-                return added && added.length > 0
-                  ? { ...a, aliases: [...a.aliases, ...added] }
-                  : a;
-              })
-            : prompt.answers;
-      }
+      answers = await getEffectivePromptAnswers(packId, r.promptId);
       answersByPrompt.set(r.promptId, answers);
     }
 

@@ -158,11 +158,17 @@ async function main() {
     return;
   }
 
-  // Load dynamic admin aliases for this pack
-  const aliasRows = await db
-    .select()
-    .from(schema.aliasAdditions)
-    .where(eq(schema.aliasAdditions.packId, packId));
+  // Load dynamic admin aliases & added answers for this pack
+  const [aliasRows, addedAnswerRows] = await Promise.all([
+    db
+      .select()
+      .from(schema.aliasAdditions)
+      .where(eq(schema.aliasAdditions.packId, packId)),
+    db
+      .select()
+      .from(schema.promptAnswerAdditions)
+      .where(eq(schema.promptAnswerAdditions.packId, packId)),
+  ]);
   const dynamicAliasesByPrompt = new Map<string, Map<string, string[]>>();
   for (const row of aliasRows) {
     let promptMap = dynamicAliasesByPrompt.get(row.promptId);
@@ -173,6 +179,15 @@ async function main() {
     const list = promptMap.get(row.canonical) ?? [];
     list.push(row.alias);
     promptMap.set(row.canonical, list);
+  }
+  const addedAnswersByPrompt = new Map<
+    string,
+    (typeof schema.promptAnswerAdditions.$inferSelect)[]
+  >();
+  for (const row of addedAnswerRows) {
+    const list = addedAnswersByPrompt.get(row.promptId) ?? [];
+    list.push(row);
+    addedAnswersByPrompt.set(row.promptId, list);
   }
 
   const entities = loadEntities(packId);
@@ -234,7 +249,17 @@ async function main() {
               ? { ...a, aliases: [...a.aliases, ...added] }
               : a;
           })
-        : prompt.answers;
+        : [...prompt.answers];
+    const existingLower = new Set(merged.map((a) => a.canonical.toLowerCase()));
+    for (const added of addedAnswersByPrompt.get(promptId) ?? []) {
+      if (existingLower.has(added.canonical.toLowerCase())) continue;
+      existingLower.add(added.canonical.toLowerCase());
+      merged.push({
+        canonical: added.canonical,
+        aliases: Array.isArray(added.aliases) ? added.aliases.map(String) : [],
+        fame: Math.max(1, Math.min(5, Math.round(added.fame))) as 1 | 2 | 3 | 4 | 5,
+      });
+    }
     answersCache.set(promptId, merged);
     return merged;
   }

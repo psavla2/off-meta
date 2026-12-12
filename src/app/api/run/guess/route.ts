@@ -8,7 +8,8 @@ import {
 import { getDeviceId } from "@/lib/auth/device-id";
 import { matchGuess } from "@/lib/matching/matcher";
 import { lpForTier, answerPercentage } from "@/lib/scoring/tiers";
-import { getPrompt, loadEntities } from "@/lib/packs/loader";
+import { loadEntities } from "@/lib/packs/loader";
+import { getEffectivePromptAnswers } from "@/lib/packs/runtime-answers";
 import { FAME_TO_TIER } from "@/lib/packs/types";
 import { normalize } from "@/lib/matching/normalize";
 import { storage, kv } from "@/lib/storage";
@@ -59,29 +60,16 @@ export async function POST(request: NextRequest) {
     }
 
     const promptId = tokenData.promptIds[promptIndex];
-    const prompt = getPrompt(tokenData.packId, promptId);
-    if (!prompt) {
+    const effectiveAnswers = await getEffectivePromptAnswers(
+      tokenData.packId,
+      promptId
+    );
+    if (!effectiveAnswers) {
       return NextResponse.json({ error: "Prompt not found" }, { status: 500 });
     }
 
     const entities = loadEntities(tokenData.packId);
-
-    // Merge any admin-added runtime aliases for this prompt
-    const extraAliases = await storage.getAliasesForPrompt(
-      tokenData.packId,
-      promptId
-    );
-    const answersWithDynamicAliases =
-      extraAliases.size > 0
-        ? prompt.answers.map((a) => {
-            const added = extraAliases.get(a.canonical);
-            return added && added.length > 0
-              ? { ...a, aliases: [...a.aliases, ...added] }
-              : a;
-          })
-        : prompt.answers;
-
-    const result = matchGuess(guess, answersWithDynamicAliases, entities);
+    const result = matchGuess(guess, effectiveAnswers, entities);
 
     // Log guess asynchronously
     storage
