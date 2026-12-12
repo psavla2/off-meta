@@ -744,7 +744,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "lpl"
       ]
     },
     {
@@ -801,7 +802,8 @@
       "fame": 4,
       "country": "es",
       "roles": [
-        "mid"
+        "mid",
+        "top"
       ],
       "tags": [
         "worlds-winner",
@@ -1434,6 +1436,471 @@
       "tags": [
         "worlds-winner",
         "lck"
+      ]
+    },
+    {
+      "name": "Jojopyun",
+      "aliases": [
+        "jojo",
+        "joseph pyun",
+        "joseph joon pyun"
+      ],
+      "fame": 4,
+      "country": "ca",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "BrokenBlade",
+      "aliases": [
+        "bb",
+        "broken blade",
+        "sergen celik"
+      ],
+      "fame": 2,
+      "country": "de",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Hans Sama",
+      "aliases": [
+        "hanssama",
+        "hans",
+        "steven liv"
+      ],
+      "fame": 2,
+      "country": "fr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Bwipo",
+      "aliases": [
+        "gabriel rau"
+      ],
+      "fame": 2,
+      "country": "be",
+      "roles": [
+        "top",
+        "jungle"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Hylissang",
+      "aliases": [
+        "hyli",
+        "zdravets galabov"
+      ],
+      "fame": 3,
+      "country": "bg",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lec"
+      ]
+    },
+    {
+      "name": "Broxah",
+      "aliases": [
+        "mads brock-pedersen"
+      ],
+      "fame": 3,
+      "country": "dk",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-finalist",
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Humanoid",
+      "aliases": [
+        "marek brazda"
+      ],
+      "fame": 3,
+      "country": "cz",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Elyoya",
+      "aliases": [
+        "javier prades"
+      ],
+      "fame": 3,
+      "country": "es",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Upset",
+      "aliases": [
+        "elias lipp"
+      ],
+      "fame": 3,
+      "country": "de",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Razork",
+      "aliases": [
+        "ivan martin"
+      ],
+      "fame": 3,
+      "country": "es",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Larssen",
+      "aliases": [
+        "emil larsson"
+      ],
+      "fame": 4,
+      "country": "se",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Odoamne",
+      "aliases": [
+        "odo",
+        "andrei pascu"
+      ],
+      "fame": 4,
+      "country": "ro",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Nisqy",
+      "aliases": [
+        "yasin dincer"
+      ],
+      "fame": 3,
+      "country": "be",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Carzzy",
+      "aliases": [
+        "matyas orsag"
+      ],
+      "fame": 4,
+      "country": "cz",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Yike",
+      "aliases": [
+        "martin sundelin"
+      ],
+      "fame": 3,
+      "country": "se",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Zven",
+      "aliases": [
+        "niels",
+        "jesper svenningsen"
+      ],
+      "fame": 3,
+      "country": "dk",
+      "roles": [
+        "adc",
+        "support"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Mithy",
+      "aliases": [
+        "alfonso aguirre"
+      ],
+      "fame": 4,
+      "country": "es",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Froggen",
+      "aliases": [
+        "henrik hansen"
+      ],
+      "fame": 3,
+      "country": "dk",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Diamondprox",
+      "aliases": [
+        "danil reshetnikov"
+      ],
+      "fame": 4,
+      "country": "ru",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Alex Ich",
+      "aliases": [
+        "alexich",
+        "alexey ichetovkin"
+      ],
+      "fame": 4,
+      "country": "ru",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Febiven",
+      "aliases": [
+        "fabian diepstraten"
+      ],
+      "fame": 4,
+      "country": "nl",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "FORG1VEN",
+      "aliases": [
+        "forg1ven",
+        "forgiven",
+        "konstantinos tzortziou"
+      ],
+      "fame": 4,
+      "country": "gr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Nemesis",
+      "aliases": [
+        "tim lipovsek"
+      ],
+      "fame": 3,
+      "country": "si",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Inspired",
+      "aliases": [
+        "kacper sloma"
+      ],
+      "fame": 3,
+      "country": "pl",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Alphari",
+      "aliases": [
+        "barney morris"
+      ],
+      "fame": 4,
+      "country": "gb",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Caliste",
+      "aliases": [
+        "caliste hennebaut"
+      ],
+      "fame": 3,
+      "country": "fr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Labrov",
+      "aliases": [
+        "labros papoutsakis"
+      ],
+      "fame": 4,
+      "country": "gr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Trymbi",
+      "aliases": [
+        "adrian trybus"
+      ],
+      "fame": 5,
+      "country": "pl",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Nukeduck",
+      "aliases": [
+        "erlend holm"
+      ],
+      "fame": 5,
+      "country": "no",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Vizicsacsi",
+      "aliases": [
+        "tamas kiss"
+      ],
+      "fame": 5,
+      "country": "hu",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Kobbe",
+      "aliases": [
+        "kasper kobberup"
+      ],
+      "fame": 5,
+      "country": "dk",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
       ]
     }
   ]

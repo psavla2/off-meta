@@ -47,6 +47,22 @@ const aliasCache = new Map<string, { expiresAt: number; map: Map<string, string[
 
 export const storage = {
   // Players
+  async findPlayerByDeviceId(deviceId: string): Promise<PlayerRecord | null> {
+    if (hasExternalServices()) {
+      const { db } = await import("./db/client");
+      const { players } = await import("./db/schema");
+      const { eq } = await import("drizzle-orm");
+
+      const player = await db.query.players.findFirst({
+        where: eq(players.deviceId, deviceId),
+      });
+      return player ? { id: player.id, deviceId: player.deviceId } : null;
+    }
+
+    const player = mockDB.findPlayerByDevice(deviceId);
+    return player ? { id: player.id, deviceId: player.deviceId } : null;
+  },
+
   async findOrCreatePlayer(deviceId: string): Promise<PlayerRecord> {
     if (hasExternalServices()) {
       const { db } = await import("./db/client");

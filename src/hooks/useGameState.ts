@@ -113,8 +113,11 @@ export function useGameState(): UseGameStateReturn {
     modeRef.current = mode;
 
     // If player already completed today's Daily locally, show their saved result right away
+    // and silently refresh from the server in the background (live percentiles, updated pools,
+    // and any retroactive score upgrades).
     if (mode === "daily") {
-      const saved = loadSavedDailyResult(packId, getTodayUtcDate());
+      const today = getTodayUtcDate();
+      const saved = loadSavedDailyResult(packId, today);
       if (saved) {
         setRunResult(saved);
         setPromptResults(
@@ -122,6 +125,51 @@ export function useGameState(): UseGameStateReturn {
         );
         setTotalLpSoFar(saved.totalLp);
         setPhase("run_complete");
+
+        // Fire-and-forget read-only server refresh
+        fetch(`/api/run/daily-result?packId=${encodeURIComponent(packId)}`, {
+          cache: "no-store",
+        })
+          .then((res) => (res.ok ? res.json() : null))
+          .then((data) => {
+            if (!data?.completedResult) return;
+            const fresh = data.completedResult as RunResult;
+            const merged: RunResult = {
+              ...fresh,
+              promptResults: fresh.promptResults.map((fpr, idx) => {
+                const prev = saved.promptResults[idx];
+                const sameAnswer =
+                  prev && prev.playerAnswer === fpr.playerAnswer;
+                const acceptedNorm = fpr.playerAnswer
+                  ? fpr.playerAnswer.toLowerCase().trim()
+                  : null;
+                const localRejected = prev?.rejectedGuesses ?? [];
+                const filteredRejected = acceptedNorm
+                  ? localRejected.filter(
+                      (g) => g.toLowerCase().trim() !== acceptedNorm
+                    )
+                  : localRejected;
+                return {
+                  ...fpr,
+                  playerRawInput: sameAnswer ? (prev?.playerRawInput ?? null) : null,
+                  rejectedGuesses:
+                    fpr.rejectedGuesses.length > 0
+                      ? fpr.rejectedGuesses
+                      : filteredRejected,
+                };
+              }),
+            };
+            saveDailyResult(packId, data.dailyDate || today, merged);
+            setRunResult(merged);
+            setPromptResults(
+              merged.promptResults.map((pr) => ({ tier: pr.tier, lp: pr.lp }))
+            );
+            setTotalLpSoFar(merged.totalLp);
+          })
+          .catch(() => {
+            // Silently keep cached result on network error
+          });
+
         return;
       }
     }
