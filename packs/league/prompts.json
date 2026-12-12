@@ -471,7 +471,6 @@
       "GimGoon": 5,
       "Looper": 5,
       "PawN": 5,
-      "Yellowstar": 5,
       "Bebe": 5,
       "LaMiaZeaLoT": 5
     }
@@ -732,6 +731,572 @@
           "scuttle",
           "rift scuttler"
         ],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "ixtal-champions",
+    "text": "Name a champion from Ixtal",
+    "filter": {
+      "faction": "ixtal"
+    },
+    "fameOverrides": {
+      "Qiyana": 2,
+      "Milio": 5
+    }
+  },
+  {
+    "id": "piltover-champions",
+    "text": "Name a champion from Piltover",
+    "filter": {
+      "faction": "piltover"
+    },
+    "fameOverrides": {
+      "Ezreal": 3,
+      "Camille": 4,
+      "Seraphine": 5,
+      "Heimerdinger": 6
+    }
+  },
+  {
+    "id": "zaun-champions",
+    "text": "Name a champion from Zaun",
+    "filter": {
+      "faction": "zaun"
+    },
+    "fameOverrides": {
+      "Twitch": 5,
+      "Urgot": 5,
+      "Zeri": 5
+    }
+  },
+  {
+    "id": "top-champions",
+    "text": "Name a champion commonly played in the Top lane",
+    "filter": {
+      "position": "TOP"
+    },
+    "fameOverrides": {
+      "Illaoi": 5,
+      "K'Sante": 5,
+      "Kled": 5,
+      "Quinn": 5,
+      "Udyr": 5,
+      "Urgot": 5,
+      "Yorick": 5
+    }
+  },
+  {
+    "id": "mid-champions",
+    "text": "Name a champion commonly played in the Mid lane",
+    "filter": {
+      "position": "MIDDLE"
+    },
+    "fameOverrides": {
+      "Corki": 5
+    }
+  },
+  {
+    "id": "champion-2009",
+    "text": "Name a champion released in 2009",
+    "hint": "Original League of Legends launch year",
+    "filter": {
+      "releasedBetween": [
+        "2009-01-01",
+        "2009-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Fiddlesticks": 5,
+      "Twitch": 5,
+      "Udyr": 5
+    }
+  },
+  {
+    "id": "champion-2010",
+    "text": "Name a champion released in 2010",
+    "filter": {
+      "releasedBetween": [
+        "2010-01-01",
+        "2010-12-31"
+      ]
+    }
+  },
+  {
+    "id": "champion-enchanter",
+    "text": "Name an enchanter champion",
+    "filter": {
+      "champRole": "ENCHANTER"
+    },
+    "fameOverrides": {
+      "Seraphine": 4,
+      "Milio": 5
+    }
+  },
+  {
+    "id": "champion-juggernaut",
+    "text": "Name a juggernaut champion",
+    "filter": {
+      "champRole": "JUGGERNAUT"
+    },
+    "fameOverrides": {
+      "Illaoi": 5,
+      "Udyr": 5,
+      "Yorick": 5
+    }
+  },
+  {
+    "id": "champion-artillery",
+    "text": "Name an artillery mage champion",
+    "filter": {
+      "champRole": "ARTILLERY"
+    },
+    "fameOverrides": {
+      "Jayce": 2,
+      "Vel'Koz": 6
+    }
+  },
+  {
+    "id": "item-on-hit",
+    "text": "Name a completed item with an on-hit effect",
+    "source": "items",
+    "filter": {
+      "itemTag": "OnHit",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Sword of Blossoming Dawn": 6
+    }
+  },
+  {
+    "id": "item-movement-speed",
+    "text": "Name a completed non-boots item that gives movement speed",
+    "source": "items",
+    "filter": {
+      "itemTag": "NonbootsMovement",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Bandlepipes": 5,
+      "Fiendhunter Bolts": 5
+    }
+  },
+  {
+    "id": "item-tenacity",
+    "text": "Name an item that gives tenacity",
+    "source": "items",
+    "filter": {
+      "itemTag": "Tenacity"
+    },
+    "fameOverrides": {
+      "Chainlaced Crushers": 6
+    }
+  },
+  {
+    "id": "item-health-regen",
+    "text": "Name a completed item that gives health regeneration",
+    "source": "items",
+    "filter": {
+      "itemTag": "HealthRegen",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Warmog's Armor": 1,
+      "Kaenic Rookern": 5
+    }
+  },
+  {
+    "id": "item-mana-regen",
+    "text": "Name a completed item that gives mana regeneration",
+    "source": "items",
+    "filter": {
+      "itemTag": "ManaRegen",
+      "isCompleted": true
+    },
+    "fameOverrides": {
+      "Essence Reaver": 1,
+      "Dawncore": 5
+    }
+  },
+  {
+    "id": "team-lec",
+    "text": "Name an LEC (European) team",
+    "source": "teams",
+    "filter": {
+      "region": "lec"
+    },
+    "fameOverrides": {
+      "G2 Esports": 1,
+      "Team Vitality": 3,
+      "Team BDS": 5
+    }
+  },
+  {
+    "id": "team-lcs",
+    "text": "Name an LCS (North American) team",
+    "source": "teams",
+    "filter": {
+      "region": "lcs"
+    },
+    "fameOverrides": {
+      "Cloud9": 1,
+      "Team Dignitas": 6
+    }
+  },
+  {
+    "id": "player-worlds-top",
+    "text": "Name a top laner who has won Worlds",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-winner",
+      "role": "top"
+    },
+    "fameOverrides": {
+      "Zeus": 1,
+      "MaRin": 5,
+      "GimGoon": 5
+    }
+  },
+  {
+    "id": "player-worlds-jungle",
+    "text": "Name a jungler who has won Worlds",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-winner",
+      "role": "jungle"
+    },
+    "fameOverrides": {
+      "Oner": 1,
+      "Lilballz": 6
+    }
+  },
+  {
+    "id": "player-worlds-support",
+    "text": "Name a support who has won Worlds",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-winner",
+      "role": "support"
+    },
+    "fameOverrides": {
+      "Keria": 1,
+      "Wolf": 2,
+      "PoohManDu": 5,
+      "Baolan": 5,
+      "Mellisan": 6
+    }
+  },
+  {
+    "id": "keystone-runes",
+    "text": "Name a Keystone Rune",
+    "answers": [
+      {
+        "canonical": "Conqueror",
+        "aliases": ["conq"],
+        "fame": 1
+      },
+      {
+        "canonical": "Electrocute",
+        "aliases": ["elec"],
+        "fame": 1
+      },
+      {
+        "canonical": "Lethal Tempo",
+        "aliases": ["lt"],
+        "fame": 1
+      },
+      {
+        "canonical": "Grasp of the Undying",
+        "aliases": ["grasp"],
+        "fame": 1
+      },
+      {
+        "canonical": "Press the Attack",
+        "aliases": ["pta"],
+        "fame": 2
+      },
+      {
+        "canonical": "Dark Harvest",
+        "aliases": ["dh"],
+        "fame": 2
+      },
+      {
+        "canonical": "Arcane Comet",
+        "aliases": ["comet"],
+        "fame": 2
+      },
+      {
+        "canonical": "Fleet Footwork",
+        "aliases": ["fleet"],
+        "fame": 2
+      },
+      {
+        "canonical": "Summon Aery",
+        "aliases": ["aery"],
+        "fame": 3
+      },
+      {
+        "canonical": "Phase Rush",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Hail of Blades",
+        "aliases": ["hob"],
+        "fame": 3
+      },
+      {
+        "canonical": "First Strike",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Aftershock",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Guardian",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Glacial Augment",
+        "aliases": ["glacial"],
+        "fame": 5
+      },
+      {
+        "canonical": "Unsealed Spellbook",
+        "aliases": ["spellbook"],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "runeterra-regions",
+    "text": "Name a region of Runeterra",
+    "answers": [
+      {
+        "canonical": "Ionia",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Noxus",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Demacia",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Piltover",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Zaun",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Freljord",
+        "aliases": ["the freljord"],
+        "fame": 2
+      },
+      {
+        "canonical": "Shurima",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Bilgewater",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Shadow Isles",
+        "aliases": ["the shadow isles"],
+        "fame": 4
+      },
+      {
+        "canonical": "The Void",
+        "aliases": ["void"],
+        "fame": 4
+      },
+      {
+        "canonical": "Targon",
+        "aliases": ["mount targon", "mt targon"],
+        "fame": 5
+      },
+      {
+        "canonical": "Bandle City",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Ixtal",
+        "aliases": [],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "skin-lines",
+    "text": "Name a League of Legends skin line",
+    "answers": [
+      {
+        "canonical": "PROJECT",
+        "aliases": ["project"],
+        "fame": 1
+      },
+      {
+        "canonical": "Star Guardian",
+        "aliases": ["star guardians"],
+        "fame": 1
+      },
+      {
+        "canonical": "K/DA",
+        "aliases": ["kda"],
+        "fame": 1
+      },
+      {
+        "canonical": "Spirit Blossom",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Pool Party",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "High Noon",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Blood Moon",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Dark Star",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Arcade",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Coven",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Pulsefire",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Battle Academia",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Cosmic",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "True Damage",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Soul Fighter",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Empyrean",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Winterblessed",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Inkshadow",
+        "aliases": [],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "jungle-camps",
+    "text": "Name a jungle monster or camp on Summoner's Rift",
+    "answers": [
+      {
+        "canonical": "Blue Sentinel",
+        "aliases": ["blue buff", "blue"],
+        "fame": 1
+      },
+      {
+        "canonical": "Red Brambleback",
+        "aliases": ["red buff", "red"],
+        "fame": 1
+      },
+      {
+        "canonical": "Baron Nashor",
+        "aliases": ["baron"],
+        "fame": 1
+      },
+      {
+        "canonical": "Raptors",
+        "aliases": ["raptor", "chickens", "crimson raptor", "wraiths"],
+        "fame": 2
+      },
+      {
+        "canonical": "Murk Wolves",
+        "aliases": ["wolves", "wolf", "greater murk wolf"],
+        "fame": 2
+      },
+      {
+        "canonical": "Gromp",
+        "aliases": ["frog"],
+        "fame": 2
+      },
+      {
+        "canonical": "Krugs",
+        "aliases": ["krug", "ancient krug", "golems"],
+        "fame": 3
+      },
+      {
+        "canonical": "Rift Herald",
+        "aliases": ["herald", "shelly"],
+        "fame": 3
+      },
+      {
+        "canonical": "Rift Scuttler",
+        "aliases": ["scuttle", "scuttle crab", "crab"],
+        "fame": 4
+      },
+      {
+        "canonical": "Voidgrubs",
+        "aliases": ["voidgrub", "grubs", "void grubs"],
+        "fame": 5
+      },
+      {
+        "canonical": "Elder Dragon",
+        "aliases": ["elder", "elder drake"],
         "fame": 6
       }
     ]

@@ -18,7 +18,15 @@ function categorize(prompts: Prompt[]): Categories {
   const item: Prompt[] = [];
   const esports: Prompt[] = [];
   const manual: Prompt[] = [];
-  const manualIds = new Set(["summoner-spells", "dragon-types", "objectives-on-rift"]);
+  const manualIds = new Set([
+    "summoner-spells",
+    "dragon-types",
+    "objectives-on-rift",
+    "keystone-runes",
+    "runeterra-regions",
+    "skin-lines",
+    "jungle-camps",
+  ]);
   for (const p of prompts) {
     if (manualIds.has(p.id)) manual.push(p);
     else if (p.id.startsWith("item-")) item.push(p);

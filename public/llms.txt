@@ -7,7 +7,7 @@ Off-Meta is a web-based League of Legends daily trivia game built for players wh
 
 ### How Gameplay Works
 - **7 prompts per run**, 25 seconds per prompt.
-- **54+ curated League of Legends prompts** spanning regions (Ionia, Noxus, Demacia, Freljord, Shadow Isles, Bilgewater, Piltover/Zaun, Shurima, Void), roles, champion mechanics (hooks, dashes, stealth, revives, clones, globals, shapeshifters), shop items, Summoner's Rift objectives, and LoL esports history (Worlds winners, MVPs, MSI champions, LCK/LPL/LEC teams and players).
+- **78 curated League of Legends prompts** spanning regions (Ionia, Noxus, Demacia, Freljord, Shadow Isles, Bilgewater, Piltover, Zaun, Shurima, Void, Ixtal), roles & classes (enchanters, juggernauts, artillery mages), launch-year champions, champion mechanics (hooks, dashes, stealth, revives, clones, globals, shapeshifters), shop items, keystone runes, skin lines, Summoner's Rift camps & objectives, and LoL esports history (Worlds winners by role, Finals MVPs, MSI champions, LCK/LPL/LEC/LCS teams and players).
 - **Rarity Scoring (up to 700 LP):**
   - Iron: +5 LP (most common answers)
   - Silver: +15 LP

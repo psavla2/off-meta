@@ -119,6 +119,7 @@ export interface FilterSpec {
   // Champion filters
   faction?: string | string[];
   position?: string;
+  champRole?: string;
   tag?: string;
   resourceNot?: string;
   releasedBetween?: [string, string];

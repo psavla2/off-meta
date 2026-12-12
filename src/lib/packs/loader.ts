@@ -72,6 +72,9 @@ function matchesFilter(ch: ChampionEntry, filter: FilterSpec): boolean {
   if (filter.position !== undefined) {
     if (!ch.positions.includes(filter.position)) return false;
   }
+  if (filter.champRole !== undefined) {
+    if (!ch.roles.includes(filter.champRole)) return false;
+  }
   if (filter.tag !== undefined) {
     if (!ch.tags.includes(filter.tag)) return false;
   }

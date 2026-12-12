@@ -29,6 +29,7 @@ function matchChamp(c, f) {
     if (!facs.includes(c.faction)) return false;
   }
   if (f.position && !c.positions.includes(f.position)) return false;
+  if (f.champRole && !c.roles.includes(f.champRole)) return false;
   if (f.tag && !c.tags.includes(f.tag)) return false;
   if (f.resourceNot && c.resource === f.resourceNot) return false;
   if (f.releasedBetween) {

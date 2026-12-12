@@ -931,7 +931,6 @@
         "support"
       ],
       "tags": [
-        "worlds-winner",
         "worlds-finalist",
         "lec"
       ]
@@ -1167,16 +1166,19 @@
       ]
     },
     {
-      "name": "knight",
+      "name": "Knight",
       "aliases": [
+        "knight",
         "zhuo ding"
       ],
-      "fame": 3,
+      "fame": 2,
       "country": "cn",
       "roles": [
         "mid"
       ],
       "tags": [
+        "worlds-winner",
+        "worlds-mvp",
         "worlds-finalist",
         "lpl"
       ]
@@ -1226,6 +1228,85 @@
       "tags": [
         "worlds-winner",
         "lec"
+      ]
+    },
+    {
+      "name": "Xun",
+      "aliases": [
+        "zhao li-jie",
+        "zhao lijie"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-finalist",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Cyanide",
+      "aliases": [
+        "cyanidefi",
+        "lauri happonen"
+      ],
+      "fame": 5,
+      "country": "fi",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lec"
+      ]
+    },
+    {
+      "name": "Lilballz",
+      "aliases": [
+        "alex sung"
+      ],
+      "fame": 5,
+      "country": "tw",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "pcs"
+      ]
+    },
+    {
+      "name": "Mellisan",
+      "aliases": [
+        "peter meisen"
+      ],
+      "fame": 5,
+      "country": "de",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lec"
+      ]
+    },
+    {
+      "name": "MiSTakE",
+      "aliases": [
+        "mistake",
+        "chen hui-chung"
+      ],
+      "fame": 5,
+      "country": "tw",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "worlds-winner",
+        "pcs"
       ]
     }
   ]
