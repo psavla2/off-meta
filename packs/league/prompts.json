@@ -224,6 +224,13 @@
     "text": "Name a champion whose ultimate is a crowd control ability",
     "filter": {
       "tag": "cc-ult"
+    },
+    "fameOverrides": {
+      "Rell": 5,
+      "Skarner": 5,
+      "Renata Glasc": 5,
+      "Urgot": 5,
+      "K'Sante": 5
     }
   },
   {
