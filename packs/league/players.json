@@ -1342,6 +1342,51 @@
         "lck",
         "lpl"
       ]
+    },
+    {
+      "name": "Haru",
+      "aliases": [
+        "kang min-seung"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Blank",
+      "aliases": [
+        "kang sun-gu"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Juhan",
+      "aliases": [
+        "lee ju-han"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
     }
   ]
 }

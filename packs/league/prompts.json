@@ -167,6 +167,16 @@
     "text": "Name a champion with a dash or blink ability",
     "filter": {
       "tag": "dash"
+    },
+    "fameOverrides": {
+      "Bel'Veth": 5,
+      "Corki": 5,
+      "Kled": 5,
+      "Lillia": 5,
+      "Naafiri": 5,
+      "Rell": 5,
+      "Urgot": 5,
+      "Zeri": 5
     }
   },
   {
@@ -177,7 +187,8 @@
     },
     "fameOverrides": {
       "Ivern": 5,
-      "Milio": 5
+      "Milio": 5,
+      "K'Sante": 5
     }
   },
   {
@@ -192,6 +203,9 @@
     "text": "Name a champion with an execute ability",
     "filter": {
       "tag": "execute"
+    },
+    "fameOverrides": {
+      "Zeri": 5
     }
   },
   {
@@ -203,7 +217,10 @@
     "fameOverrides": {
       "Ivern": 5,
       "Yorick": 5,
-      "Bel'Veth": 5
+      "Bel'Veth": 5,
+      "Illaoi": 5,
+      "Fiddlesticks": 5,
+      "Kled": 5
     }
   },
   {
@@ -259,6 +276,11 @@
     "text": "Name a champion that transforms or shapeshifts",
     "filter": {
       "tag": "transform"
+    },
+    "fameOverrides": {
+      "Bel'Veth": 5,
+      "K'Sante": 5,
+      "Quinn": 5
     }
   },
   {
