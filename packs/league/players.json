@@ -1308,6 +1308,40 @@
         "worlds-winner",
         "pcs"
       ]
+    },
+    {
+      "name": "Shushei",
+      "aliases": [
+        "maciej ratuszniak"
+      ],
+      "fame": 5,
+      "country": "pl",
+      "roles": [
+        "mid",
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "worlds-mvp",
+        "lec"
+      ]
+    },
+    {
+      "name": "Easyhoon",
+      "aliases": [
+        "lee ji-hoon",
+        "the hoon"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck",
+        "lpl"
+      ]
     }
   ]
 }
