@@ -6,7 +6,8 @@
       "faction": "ionia"
     },
     "fameOverrides": {
-      "Lillia": 5
+      "Lillia": 5,
+      "Udyr": 5
     }
   },
   {
@@ -59,7 +60,8 @@
     "fameOverrides": {
       "Twitch": 5,
       "Urgot": 5,
-      "Zeri": 5
+      "Zeri": 5,
+      "Corki": 5
     }
   },
   {
@@ -159,7 +161,9 @@
       "tag": "hook"
     },
     "fameOverrides": {
-      "Kled": 5
+      "Kled": 5,
+      "Urgot": 5,
+      "Skarner": 5
     }
   },
   {
@@ -262,6 +266,9 @@
     "text": "Name a champion that can create a clone of themselves",
     "filter": {
       "tag": "clone"
+    },
+    "fameOverrides": {
+      "Illaoi": 5
     }
   },
   {
@@ -788,7 +795,8 @@
       "Ezreal": 3,
       "Camille": 4,
       "Seraphine": 5,
-      "Heimerdinger": 6
+      "Heimerdinger": 6,
+      "Corki": 5
     }
   },
   {

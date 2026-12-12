@@ -155,7 +155,8 @@
       "tags": [
         "worlds-winner",
         "msi-winner",
-        "lck"
+        "lck",
+        "worlds-mvp"
       ]
     },
     {
@@ -187,7 +188,6 @@
       "tags": [
         "worlds-winner",
         "msi-winner",
-        "worlds-mvp",
         "lck"
       ]
     },
@@ -204,7 +204,8 @@
       "tags": [
         "worlds-winner",
         "msi-winner",
-        "lck"
+        "lck",
+        "worlds-mvp"
       ]
     },
     {
@@ -388,7 +389,6 @@
       ],
       "tags": [
         "worlds-winner",
-        "worlds-mvp",
         "lck"
       ]
     },
@@ -404,7 +404,6 @@
       ],
       "tags": [
         "worlds-winner",
-        "worlds-mvp",
         "lck"
       ]
     },
@@ -435,7 +434,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-mvp"
       ]
     },
     {
@@ -605,7 +605,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lpl"
+        "lpl",
+        "worlds-mvp"
       ]
     },
     {
@@ -1382,6 +1383,53 @@
       "country": "kr",
       "roles": [
         "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    {
+      "name": "Stanley",
+      "aliases": [
+        "wang june-tsan"
+      ],
+      "fame": 5,
+      "country": "tw",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "worlds-winner",
+        "pcs"
+      ]
+    },
+    {
+      "name": "JunJia",
+      "aliases": [
+        "junjia",
+        "yu chun-chia"
+      ],
+      "fame": 5,
+      "country": "tw",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "worlds-winner",
+        "lpl",
+        "pcs"
+      ]
+    },
+    {
+      "name": "Doran",
+      "aliases": [
+        "choi hyeon-joon"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "top"
       ],
       "tags": [
         "worlds-winner",

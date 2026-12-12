@@ -9,7 +9,8 @@
       "tags": [
         "dash",
         "healing",
-        "transform"
+        "transform",
+        "hook"
       ],
       "faction": [
         "unaffiliated",
@@ -54,7 +55,8 @@
       "fame": 1,
       "tags": [
         "dash",
-        "stealth"
+        "stealth",
+        "faker-champ"
       ],
       "faction": "ionia",
       "positions": [
@@ -142,7 +144,8 @@
       "tags": [
         "cc-ult",
         "yordle",
-        "dash"
+        "dash",
+        "hook"
       ],
       "faction": "shurima",
       "positions": [
@@ -269,7 +272,8 @@
         "stealth",
         "cc-ult",
         "dash",
-        "wall"
+        "wall",
+        "faker-champ"
       ],
       "faction": "freljord",
       "positions": [
@@ -496,7 +500,10 @@
         "faker-champ",
         "cc-ult"
       ],
-      "faction": "noxus",
+      "faction": [
+        "noxus",
+        "shurima"
+      ],
       "positions": [
         "MIDDLE"
       ],
@@ -540,7 +547,10 @@
         "yordle",
         "dash"
       ],
-      "faction": "bandle-city",
+      "faction": [
+        "bandle-city",
+        "piltover"
+      ],
       "positions": [
         "MIDDLE"
       ],
@@ -777,7 +787,11 @@
         "yordle",
         "dash"
       ],
-      "faction": "unaffiliated",
+      "faction": [
+        "unaffiliated",
+        "bilgewater",
+        "bandle-city"
+      ],
       "positions": [
         "MIDDLE"
       ],
@@ -865,7 +879,10 @@
         "cc-ult",
         "dash"
       ],
-      "faction": "freljord",
+      "faction": [
+        "freljord",
+        "bandle-city"
+      ],
       "positions": [
         "TOP"
       ],
@@ -884,7 +901,8 @@
       "fame": 3,
       "tags": [
         "cc-ult",
-        "dash"
+        "dash",
+        "faker-champ"
       ],
       "faction": "freljord",
       "positions": [
@@ -975,7 +993,10 @@
         "pet-summon",
         "yordle"
       ],
-      "faction": "piltover",
+      "faction": [
+        "piltover",
+        "bandle-city"
+      ],
       "positions": [
         "MIDDLE",
         "SUPPORT",
@@ -1017,7 +1038,8 @@
       "fame": 6,
       "tags": [
         "healing",
-        "pet-summon"
+        "pet-summon",
+        "clone"
       ],
       "faction": "bilgewater",
       "positions": [
@@ -1281,7 +1303,8 @@
       "aliases": [],
       "fame": 3,
       "tags": [
-        "shield-allies"
+        "shield-allies",
+        "faker-champ"
       ],
       "faction": "ionia",
       "positions": [
@@ -1373,7 +1396,10 @@
       "tags": [
         "execute"
       ],
-      "faction": "demacia",
+      "faction": [
+        "demacia",
+        "mount-targon"
+      ],
       "positions": [
         "TOP"
       ],
@@ -1395,7 +1421,10 @@
         "healing",
         "dash"
       ],
-      "faction": "ionia",
+      "faction": [
+        "ionia",
+        "noxus"
+      ],
       "positions": [
         "JUNGLE"
       ],
@@ -1416,7 +1445,10 @@
         "yordle",
         "cc-ult"
       ],
-      "faction": "ionia",
+      "faction": [
+        "ionia",
+        "bandle-city"
+      ],
       "positions": [
         "TOP"
       ],
@@ -1483,7 +1515,10 @@
         "dash",
         "pet-summon"
       ],
-      "faction": "noxus",
+      "faction": [
+        "noxus",
+        "bandle-city"
+      ],
       "positions": [
         "TOP"
       ],
@@ -1616,7 +1651,8 @@
       "fame": 5,
       "tags": [
         "cc-ult",
-        "pet-summon"
+        "pet-summon",
+        "faker-champ"
       ],
       "faction": "freljord",
       "positions": [
@@ -1727,7 +1763,10 @@
         "cc-ult",
         "dash"
       ],
-      "faction": "ixtal",
+      "faction": [
+        "ixtal",
+        "shurima"
+      ],
       "positions": [
         "MIDDLE",
         "SUPPORT",
@@ -1799,7 +1838,8 @@
       ],
       "fame": 1,
       "tags": [
-        "dash"
+        "dash",
+        "faker-champ"
       ],
       "faction": "ionia",
       "positions": [
@@ -1909,7 +1949,10 @@
         "shield-allies",
         "cc-ult"
       ],
-      "faction": "demacia",
+      "faction": [
+        "demacia",
+        "mount-targon"
+      ],
       "positions": [
         "SUPPORT"
       ],
@@ -2013,7 +2056,8 @@
         "cc-ult",
         "clone",
         "stealth",
-        "transform"
+        "transform",
+        "faker-champ"
       ],
       "faction": "ixtal",
       "positions": [
@@ -2150,7 +2194,10 @@
         "faker-champ",
         "shield-allies"
       ],
-      "faction": "piltover",
+      "faction": [
+        "piltover",
+        "zaun"
+      ],
       "positions": [
         "MIDDLE"
       ],
@@ -2221,7 +2268,10 @@
         "cc-ult",
         "dash"
       ],
-      "faction": "demacia",
+      "faction": [
+        "demacia",
+        "bandle-city"
+      ],
       "positions": [
         "JUNGLE",
         "TOP"
@@ -2464,9 +2514,13 @@
       "fame": 1,
       "tags": [
         "dash",
-        "execute"
+        "execute",
+        "faker-champ"
       ],
-      "faction": "noxus",
+      "faction": [
+        "noxus",
+        "ionia"
+      ],
       "positions": [
         "TOP"
       ],
@@ -2575,7 +2629,11 @@
         "healing",
         "global-ult"
       ],
-      "faction": "unaffiliated",
+      "faction": [
+        "unaffiliated",
+        "demacia",
+        "shadow-isles"
+      ],
       "positions": [
         "BOTTOM",
         "SUPPORT"
@@ -2600,7 +2658,10 @@
         "shield-allies",
         "cc-ult"
       ],
-      "faction": "piltover",
+      "faction": [
+        "piltover",
+        "zaun"
+      ],
       "positions": [
         "BOTTOM",
         "SUPPORT"
@@ -2763,7 +2824,8 @@
       "aliases": [],
       "fame": 6,
       "tags": [
-        "cc-ult"
+        "cc-ult",
+        "hook"
       ],
       "faction": "ixtal",
       "positions": [
@@ -2809,7 +2871,10 @@
         "healing",
         "shield-allies"
       ],
-      "faction": "demacia",
+      "faction": [
+        "demacia",
+        "ionia"
+      ],
       "positions": [
         "SUPPORT"
       ],
@@ -2874,9 +2939,13 @@
       "fame": 2,
       "tags": [
         "healing",
-        "dash"
+        "dash",
+        "faker-champ"
       ],
-      "faction": "demacia",
+      "faction": [
+        "demacia",
+        "freljord"
+      ],
       "positions": [
         "MIDDLE",
         "TOP"
@@ -2939,7 +3008,8 @@
       "fame": 4,
       "tags": [
         "wall",
-        "global-ult"
+        "global-ult",
+        "faker-champ"
       ],
       "faction": "shurima",
       "positions": [
@@ -3121,7 +3191,8 @@
       ],
       "fame": 2,
       "tags": [
-        "global-ult"
+        "global-ult",
+        "faker-champ"
       ],
       "faction": "bilgewater",
       "positions": [
@@ -3165,7 +3236,10 @@
       "tags": [
         "transform"
       ],
-      "faction": "freljord",
+      "faction": [
+        "freljord",
+        "ionia"
+      ],
       "positions": [
         "JUNGLE",
         "TOP"
@@ -3186,7 +3260,8 @@
       "tags": [
         "execute",
         "cc-ult",
-        "dash"
+        "dash",
+        "hook"
       ],
       "faction": "zaun",
       "positions": [
@@ -3297,7 +3372,10 @@
         "yordle",
         "global-ult"
       ],
-      "faction": "shadow-isles",
+      "faction": [
+        "shadow-isles",
+        "bandle-city"
+      ],
       "positions": [
         "MIDDLE"
       ],
@@ -3317,7 +3395,10 @@
         "cc-ult",
         "dash"
       ],
-      "faction": "piltover",
+      "faction": [
+        "piltover",
+        "zaun"
+      ],
       "positions": [
         "JUNGLE"
       ],
@@ -3358,8 +3439,13 @@
       "name": "Viktor",
       "aliases": [],
       "fame": 3,
-      "tags": [],
-      "faction": "zaun",
+      "tags": [
+        "faker-champ"
+      ],
+      "faction": [
+        "zaun",
+        "piltover"
+      ],
       "positions": [
         "MIDDLE"
       ],
@@ -3516,7 +3602,11 @@
         "cc-ult",
         "dash"
       ],
-      "faction": "demacia",
+      "faction": [
+        "demacia",
+        "ionia",
+        "noxus"
+      ],
       "positions": [
         "JUNGLE"
       ],
@@ -3538,7 +3628,8 @@
       "tags": [
         "dash",
         "cc-ult",
-        "wall"
+        "wall",
+        "faker-champ"
       ],
       "faction": "ionia",
       "positions": [
@@ -3561,7 +3652,8 @@
       "fame": 2,
       "tags": [
         "dash",
-        "cc-ult"
+        "cc-ult",
+        "faker-champ"
       ],
       "faction": "ionia",
       "positions": [
@@ -3673,7 +3765,8 @@
         "revive",
         "healing",
         "cc-ult",
-        "dash"
+        "dash",
+        "hook"
       ],
       "faction": "zaun",
       "positions": [
@@ -3738,7 +3831,11 @@
         "global-ult",
         "yordle"
       ],
-      "faction": "zaun",
+      "faction": [
+        "zaun",
+        "piltover",
+        "bandle-city"
+      ],
       "positions": [
         "BOTTOM",
         "MIDDLE"
