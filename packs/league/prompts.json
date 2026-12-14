@@ -458,7 +458,8 @@
       "tag": "worlds-finalist"
     },
     "fameOverrides": {
-      "Weibo Gaming": 5
+      "Weibo Gaming": 5,
+      "Taipei Assassins": 5
     }
   },
   {
@@ -1372,6 +1373,14 @@
           "frog"
         ],
         "fame": 2
+      },
+      {
+        "canonical": "Wight",
+        "aliases": [
+          "wight camp",
+          "giant wight"
+        ],
+        "fame": 5
       },
       {
         "canonical": "Krugs",

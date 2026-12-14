@@ -51,7 +51,11 @@ function matchItem(i, f) {
 
 function matchTeam(t, f) {
   if (f.tag && !t.tags.includes(f.tag)) return false;
-  if (f.region && t.region !== f.region) return false;
+  if (f.region) {
+    const tRegions = Array.isArray(t.region) ? t.region : [t.region];
+    const targetRegions = Array.isArray(f.region) ? f.region : [f.region];
+    if (!tRegions.some((r) => targetRegions.includes(r))) return false;
+  }
   return true;
 }
 

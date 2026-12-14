@@ -157,11 +157,11 @@ function matchesTeamFilter(team: TeamEntry, filter: FilterSpec): boolean {
     if (!team.tags.includes(filter.tag)) return false;
   }
   if (filter.region !== undefined) {
-    if (Array.isArray(filter.region)) {
-      if (!filter.region.includes(team.region)) return false;
-    } else {
-      if (team.region !== filter.region) return false;
-    }
+    const teamRegions = Array.isArray(team.region) ? team.region : [team.region];
+    const targetRegions = Array.isArray(filter.region)
+      ? filter.region
+      : [filter.region];
+    if (!teamRegions.some((r) => targetRegions.includes(r))) return false;
   }
   return true;
 }
