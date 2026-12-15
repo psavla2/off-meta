@@ -124,10 +124,12 @@ export interface FilterSpec {
   champRole?: string;
   attackType?: "MELEE" | "RANGED";
   tag?: string;
+  tags?: string[];
   resourceNot?: string;
   releasedBetween?: [string, string];
   // Item filters
   itemTag?: string;
+  itemTags?: string[];
   minGold?: number;
   maxGold?: number;
   isCompleted?: boolean;

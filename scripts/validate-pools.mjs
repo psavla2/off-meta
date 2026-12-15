@@ -33,6 +33,7 @@ function matchChamp(c, f) {
   if (f.champRole && !c.roles.includes(f.champRole)) return false;
   if (f.attackType && c.attackType !== f.attackType) return false;
   if (f.tag && !c.tags.includes(f.tag)) return false;
+  if (f.tags && !f.tags.every((t) => c.tags.includes(t))) return false;
   if (f.resourceNot && c.resource === f.resourceNot) return false;
   if (f.releasedBetween) {
     if (c.releaseDate < f.releasedBetween[0] || c.releaseDate > f.releasedBetween[1]) return false;
@@ -42,6 +43,7 @@ function matchChamp(c, f) {
 
 function matchItem(i, f) {
   if (f.itemTag && !i.tags.includes(f.itemTag)) return false;
+  if (f.itemTags && !f.itemTags.every((t) => i.tags.includes(t))) return false;
   if (f.isCompleted !== undefined && i.isCompleted !== f.isCompleted) return false;
   if (f.isBoots !== undefined && i.isBoots !== f.isBoots) return false;
   if (f.hasActive !== undefined && i.hasActive !== f.hasActive) return false;
@@ -53,6 +55,7 @@ function matchItem(i, f) {
 
 function matchTeam(t, f) {
   if (f.tag && !t.tags.includes(f.tag)) return false;
+  if (f.tags && !f.tags.every((tag) => t.tags.includes(tag))) return false;
   if (f.region) {
     const tRegions = Array.isArray(t.region) ? t.region : [t.region];
     const targetRegions = Array.isArray(f.region) ? f.region : [f.region];
@@ -63,6 +66,7 @@ function matchTeam(t, f) {
 
 function matchPlayer(p, f) {
   if (f.tag && !p.tags.includes(f.tag)) return false;
+  if (f.tags && !f.tags.every((tag) => p.tags.includes(tag))) return false;
   if (f.role && !p.roles.includes(f.role)) return false;
   if (f.region && !p.tags.includes(f.region)) return false;
   if (f.country && p.country.toLowerCase() !== f.country.toLowerCase()) return false;

@@ -81,6 +81,9 @@ function matchesFilter(ch: ChampionEntry, filter: FilterSpec): boolean {
   if (filter.tag !== undefined) {
     if (!ch.tags.includes(filter.tag)) return false;
   }
+  if (filter.tags !== undefined) {
+    if (!filter.tags.every((t) => ch.tags.includes(t))) return false;
+  }
   if (filter.resourceNot !== undefined) {
     if (ch.resource === filter.resourceNot) return false;
   }
@@ -106,6 +109,9 @@ export function loadItems(packId: string): ItemEntry[] {
 function matchesItemFilter(item: ItemEntry, filter: FilterSpec): boolean {
   if (filter.itemTag !== undefined) {
     if (!item.tags.includes(filter.itemTag)) return false;
+  }
+  if (filter.itemTags !== undefined) {
+    if (!filter.itemTags.every((t) => item.tags.includes(t))) return false;
   }
   if (filter.minGold !== undefined) {
     if (item.goldTotal < filter.minGold) return false;
@@ -159,6 +165,9 @@ function matchesTeamFilter(team: TeamEntry, filter: FilterSpec): boolean {
   if (filter.tag !== undefined) {
     if (!team.tags.includes(filter.tag)) return false;
   }
+  if (filter.tags !== undefined) {
+    if (!filter.tags.every((t) => team.tags.includes(t))) return false;
+  }
   if (filter.region !== undefined) {
     const teamRegions = Array.isArray(team.region) ? team.region : [team.region];
     const targetRegions = Array.isArray(filter.region)
@@ -173,6 +182,9 @@ function matchesTeamFilter(team: TeamEntry, filter: FilterSpec): boolean {
 function matchesPlayerFilter(player: PlayerEntry, filter: FilterSpec): boolean {
   if (filter.tag !== undefined) {
     if (!player.tags.includes(filter.tag)) return false;
+  }
+  if (filter.tags !== undefined) {
+    if (!filter.tags.every((t) => player.tags.includes(t))) return false;
   }
   if (filter.region !== undefined) {
     if (Array.isArray(filter.region)) {

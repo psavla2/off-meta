@@ -122,28 +122,38 @@ describe("league pack prompt pools", () => {
     expect(adcNames.has("Elk"), "Elk never won Worlds").toBe(false);
   });
 
-  it("deals 16 consecutive dailies with zero repeated prompts and never repeats back-to-back across 60 days", () => {
+  it("deals 17 consecutive dailies with zero repeated prompts, 32 days with zero champ/item/esports repeats, and never repeats back-to-back across 90 days", () => {
     const start = Date.parse("2026-12-16T00:00:00Z");
     const fmt = (offsetDays: number) =>
       new Date(start + offsetDays * 86_400_000).toISOString().slice(0, 10);
 
-    // First 16 consecutive days (112 total prompts) must be 100% unique
-    const seen16 = new Set<string>();
-    for (let d = 0; d < 16; d++) {
+    // First 17 consecutive days (119 total prompts) must be 100% unique across all 7 slots
+    const seenAll = new Set<string>();
+    const seenNonManual = new Set<string>();
+    for (let d = 0; d < 32; d++) {
       const daily = getDailyPrompts("league", fmt(d));
       expect(daily.length).toBe(7);
       for (const p of daily) {
-        expect(
-          seen16.has(p.id),
-          `Prompt "${p.id}" repeated within first 16 days (day ${d})`
-        ).toBe(false);
-        seen16.add(p.id);
+        if (d < 17) {
+          expect(
+            seenAll.has(p.id),
+            `Prompt "${p.id}" repeated within first 17 days (day ${d})`
+          ).toBe(false);
+          seenAll.add(p.id);
+        }
+        if (p.category !== "manual") {
+          expect(
+            seenNonManual.has(p.id),
+            `Non-manual prompt "${p.id}" repeated within first 32 days (day ${d})`
+          ).toBe(false);
+          seenNonManual.add(p.id);
+        }
       }
     }
 
-    // Across 60 consecutive days, no prompt ever repeats on adjacent days
+    // Across 90 consecutive days, no prompt ever repeats on adjacent days
     let prevIds = new Set<string>();
-    for (let d = 0; d < 60; d++) {
+    for (let d = 0; d < 90; d++) {
       const daily = getDailyPrompts("league", fmt(d));
       expect(daily.length).toBe(7);
       const ids = new Set(daily.map((p) => p.id));

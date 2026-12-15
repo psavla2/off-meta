@@ -3175,5 +3175,1180 @@
         "fame": 6
       }
     ]
+  },
+  {
+    "id": "assassin-2009-2010",
+    "text": "Name an Assassin released in 2009–2010",
+    "filter": {
+      "champRole": "ASSASSIN",
+      "releasedBetween": [
+        "2009-01-01",
+        "2010-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Kassadin": 5
+    }
+  },
+  {
+    "id": "marksman-2009-2010",
+    "text": "Name a Marksman released in 2009–2010",
+    "filter": {
+      "champRole": "MARKSMAN",
+      "releasedBetween": [
+        "2009-01-01",
+        "2010-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Corki": 5
+    }
+  },
+  {
+    "id": "tank-2009-2010",
+    "text": "Name a Tank released in 2009–2010",
+    "filter": {
+      "champRole": "TANK",
+      "releasedBetween": [
+        "2009-01-01",
+        "2010-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Udyr": 5
+    }
+  },
+  {
+    "id": "fighter-2009-2010",
+    "text": "Name a Fighter released in 2009–2010",
+    "filter": {
+      "champRole": "FIGHTER",
+      "releasedBetween": [
+        "2009-01-01",
+        "2010-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Udyr": 5
+    }
+  },
+  {
+    "id": "assassin-2011-2013",
+    "text": "Name an Assassin released between 2011 and 2013",
+    "filter": {
+      "champRole": "ASSASSIN",
+      "releasedBetween": [
+        "2011-01-01",
+        "2013-12-31"
+      ]
+    }
+  },
+  {
+    "id": "mage-2011-2013",
+    "text": "Name a Mage released between 2011 and 2013",
+    "filter": {
+      "champRole": "MAGE",
+      "releasedBetween": [
+        "2011-01-01",
+        "2013-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Zyra": 6
+    }
+  },
+  {
+    "id": "fighter-2011-2013",
+    "text": "Name a Fighter released between 2011 and 2013",
+    "filter": {
+      "champRole": "FIGHTER",
+      "releasedBetween": [
+        "2011-01-01",
+        "2013-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Skarner": 5
+    }
+  },
+  {
+    "id": "tank-2011-2013",
+    "text": "Name a Tank released between 2011 and 2013",
+    "filter": {
+      "champRole": "TANK",
+      "releasedBetween": [
+        "2011-01-01",
+        "2013-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Skarner": 5
+    }
+  },
+  {
+    "id": "marksman-2011-2013",
+    "text": "Name a Marksman released between 2011 and 2013",
+    "filter": {
+      "champRole": "MARKSMAN",
+      "releasedBetween": [
+        "2011-01-01",
+        "2013-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Graves": 4,
+      "Draven": 5
+    }
+  },
+  {
+    "id": "mage-2014-2019",
+    "text": "Name a Mage released between 2014 and 2019",
+    "filter": {
+      "champRole": "MAGE",
+      "releasedBetween": [
+        "2014-01-01",
+        "2019-12-31"
+      ]
+    }
+  },
+  {
+    "id": "fighter-2014-2019",
+    "text": "Name a Fighter released between 2014 and 2019",
+    "filter": {
+      "champRole": "FIGHTER",
+      "releasedBetween": [
+        "2014-01-01",
+        "2019-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Illaoi": 5,
+      "Gnar": 2,
+      "Camille": 3
+    }
+  },
+  {
+    "id": "marksman-2014-2019",
+    "text": "Name a Marksman released between 2014 and 2019",
+    "filter": {
+      "champRole": "MARKSMAN",
+      "releasedBetween": [
+        "2014-01-01",
+        "2019-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Kindred": 6,
+      "Aphelios": 4
+    }
+  },
+  {
+    "id": "support-role-2014-2019",
+    "text": "Name a Support champion released between 2014 and 2019",
+    "filter": {
+      "position": "SUPPORT",
+      "releasedBetween": [
+        "2014-01-01",
+        "2019-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Tahm Kench": 6
+    }
+  },
+  {
+    "id": "assassin-2020-plus",
+    "text": "Name an Assassin released in 2020 or later",
+    "filter": {
+      "champRole": "ASSASSIN",
+      "releasedBetween": [
+        "2020-01-01",
+        "2026-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Samira": 1
+    }
+  },
+  {
+    "id": "mage-2020-plus",
+    "text": "Name a Mage released in 2020 or later",
+    "filter": {
+      "champRole": "MAGE",
+      "releasedBetween": [
+        "2020-01-01",
+        "2026-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Lillia": 5,
+      "Milio": 5,
+      "Aurora": 3
+    }
+  },
+  {
+    "id": "fighter-2020-plus",
+    "text": "Name a Fighter released in 2020 or later",
+    "filter": {
+      "champRole": "FIGHTER",
+      "releasedBetween": [
+        "2020-01-01",
+        "2026-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Bel'Veth": 5,
+      "K'Sante": 5,
+      "Lillia": 5,
+      "Sett": 1
+    }
+  },
+  {
+    "id": "top-2009-2010",
+    "text": "Name a Top laner released in 2009–2010",
+    "filter": {
+      "position": "TOP",
+      "releasedBetween": [
+        "2009-01-01",
+        "2010-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Udyr": 5
+    }
+  },
+  {
+    "id": "jungle-2009-2010",
+    "text": "Name a Jungler released in 2009–2010",
+    "filter": {
+      "position": "JUNGLE",
+      "releasedBetween": [
+        "2009-01-01",
+        "2010-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Fiddlesticks": 5
+    }
+  },
+  {
+    "id": "mid-2009-2010",
+    "text": "Name a Mid laner released in 2009–2010",
+    "filter": {
+      "position": "MIDDLE",
+      "releasedBetween": [
+        "2009-01-01",
+        "2010-12-31"
+      ]
+    }
+  },
+  {
+    "id": "jungle-2011-2013",
+    "text": "Name a Jungler released between 2011 and 2013",
+    "filter": {
+      "position": "JUNGLE",
+      "releasedBetween": [
+        "2011-01-01",
+        "2013-12-31"
+      ]
+    }
+  },
+  {
+    "id": "top-2011-2013",
+    "text": "Name a Top laner released between 2011 and 2013",
+    "filter": {
+      "position": "TOP",
+      "releasedBetween": [
+        "2011-01-01",
+        "2013-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Quinn": 5,
+      "Skarner": 5
+    }
+  },
+  {
+    "id": "mid-2011-2013",
+    "text": "Name a Mid laner released between 2011 and 2013",
+    "filter": {
+      "position": "MIDDLE",
+      "releasedBetween": [
+        "2011-01-01",
+        "2013-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Xerath": 6
+    }
+  },
+  {
+    "id": "mid-2014-2019",
+    "text": "Name a Mid laner released between 2014 and 2019",
+    "filter": {
+      "position": "MIDDLE",
+      "releasedBetween": [
+        "2014-01-01",
+        "2019-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Aurelion Sol": 6,
+      "Neeko": 5
+    }
+  },
+  {
+    "id": "top-2020-plus",
+    "text": "Name a Top laner released in 2020 or later",
+    "filter": {
+      "position": "TOP",
+      "releasedBetween": [
+        "2020-01-01",
+        "2026-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Sett": 1,
+      "Ambessa": 3
+    }
+  },
+  {
+    "id": "jungle-tank",
+    "text": "Name a Tank champion played in the Jungle",
+    "filter": {
+      "champRole": "TANK",
+      "position": "JUNGLE"
+    },
+    "fameOverrides": {
+      "Skarner": 5,
+      "Nunu & Willump": 1
+    }
+  },
+  {
+    "id": "jungle-assassin",
+    "text": "Name an Assassin champion played in the Jungle",
+    "filter": {
+      "champRole": "ASSASSIN",
+      "position": "JUNGLE"
+    },
+    "fameOverrides": {
+      "Talon": 6
+    }
+  },
+  {
+    "id": "jungle-mage",
+    "text": "Name a Mage champion played in the Jungle",
+    "filter": {
+      "champRole": "MAGE",
+      "position": "JUNGLE"
+    },
+    "fameOverrides": {
+      "Fiddlesticks": 5,
+      "Ivern": 5
+    }
+  },
+  {
+    "id": "jungle-fighter",
+    "text": "Name a Fighter champion played in the Jungle",
+    "filter": {
+      "champRole": "FIGHTER",
+      "position": "JUNGLE"
+    },
+    "fameOverrides": {
+      "Bel'Veth": 5,
+      "Lillia": 5,
+      "Skarner": 5
+    }
+  },
+  {
+    "id": "mid-assassin",
+    "text": "Name an Assassin played in the Mid lane",
+    "filter": {
+      "champRole": "ASSASSIN",
+      "position": "MIDDLE"
+    }
+  },
+  {
+    "id": "mid-fighter",
+    "text": "Name a Fighter played in the Mid lane",
+    "filter": {
+      "champRole": "FIGHTER",
+      "position": "MIDDLE"
+    }
+  },
+  {
+    "id": "top-tank",
+    "text": "Name a Tank played in the Top lane",
+    "filter": {
+      "champRole": "TANK",
+      "position": "TOP"
+    },
+    "fameOverrides": {
+      "Illaoi": 5,
+      "K'Sante": 5,
+      "Kled": 5,
+      "Skarner": 5,
+      "Udyr": 5,
+      "Urgot": 5
+    }
+  },
+  {
+    "id": "top-assassin",
+    "text": "Name an Assassin played in the Top lane",
+    "filter": {
+      "champRole": "ASSASSIN",
+      "position": "TOP"
+    }
+  },
+  {
+    "id": "top-mage",
+    "text": "Name a Mage played in the Top lane",
+    "filter": {
+      "champRole": "MAGE",
+      "position": "TOP"
+    },
+    "fameOverrides": {
+      "Rumble": 6
+    }
+  },
+  {
+    "id": "top-marksman",
+    "text": "Name a Marksman played in the Top lane",
+    "filter": {
+      "champRole": "MARKSMAN",
+      "position": "TOP"
+    },
+    "fameOverrides": {
+      "Smolder": 5
+    }
+  },
+  {
+    "id": "support-mage",
+    "text": "Name a Mage played as Support",
+    "filter": {
+      "champRole": "MAGE",
+      "position": "SUPPORT"
+    },
+    "fameOverrides": {
+      "Milio": 5
+    }
+  },
+  {
+    "id": "support-tank",
+    "text": "Name a Tank played as Support",
+    "filter": {
+      "champRole": "TANK",
+      "position": "SUPPORT"
+    }
+  },
+  {
+    "id": "ionia-assassin",
+    "text": "Name an Ionian Assassin champion",
+    "filter": {
+      "faction": "ionia",
+      "champRole": "ASSASSIN"
+    },
+    "fameOverrides": {
+      "Yone": 6,
+      "Ahri": 3,
+      "Akali": 4,
+      "Kayn": 5
+    }
+  },
+  {
+    "id": "ionia-mage",
+    "text": "Name an Ionian Mage champion",
+    "filter": {
+      "faction": "ionia",
+      "champRole": "MAGE"
+    },
+    "fameOverrides": {
+      "Ivern": 5
+    }
+  },
+  {
+    "id": "ionia-fighter",
+    "text": "Name an Ionian Fighter champion",
+    "filter": {
+      "faction": "ionia",
+      "champRole": "FIGHTER"
+    },
+    "fameOverrides": {
+      "Lillia": 5,
+      "Irelia": 3
+    }
+  },
+  {
+    "id": "noxus-fighter",
+    "text": "Name a Noxian Fighter champion",
+    "filter": {
+      "faction": "noxus",
+      "champRole": "FIGHTER"
+    }
+  },
+  {
+    "id": "noxus-assassin",
+    "text": "Name a Noxian Assassin champion",
+    "filter": {
+      "faction": "noxus",
+      "champRole": "ASSASSIN"
+    },
+    "fameOverrides": {
+      "Talon": 6,
+      "Briar": 5
+    }
+  },
+  {
+    "id": "demacia-melee",
+    "text": "Name a melee champion from Demacia",
+    "filter": {
+      "faction": "demacia",
+      "attackType": "MELEE"
+    },
+    "fameOverrides": {
+      "Locke": 6
+    }
+  },
+  {
+    "id": "demacia-mage",
+    "text": "Name a Mage champion from Demacia",
+    "filter": {
+      "faction": "demacia",
+      "champRole": "MAGE"
+    },
+    "fameOverrides": {
+      "Locke": 6,
+      "Morgana": 4
+    }
+  },
+  {
+    "id": "freljord-tank",
+    "text": "Name a Tank champion from the Freljord",
+    "filter": {
+      "faction": "freljord",
+      "champRole": "TANK"
+    },
+    "fameOverrides": {
+      "Braum": 1
+    }
+  },
+  {
+    "id": "freljord-fighter",
+    "text": "Name a Fighter champion from the Freljord",
+    "filter": {
+      "faction": "freljord",
+      "champRole": "FIGHTER"
+    },
+    "fameOverrides": {
+      "Gragas": 1
+    }
+  },
+  {
+    "id": "shurima-mage",
+    "text": "Name a Mage champion from Shurima",
+    "filter": {
+      "faction": "shurima",
+      "champRole": "MAGE"
+    },
+    "fameOverrides": {
+      "Xerath": 6,
+      "Kassadin": 5
+    }
+  },
+  {
+    "id": "bandle-city-mage",
+    "text": "Name a Mage champion from Bandle City",
+    "filter": {
+      "faction": "bandle-city",
+      "champRole": "MAGE"
+    },
+    "fameOverrides": {
+      "Lulu": 2
+    }
+  },
+  {
+    "id": "zaun-ranged",
+    "text": "Name a ranged champion from Zaun",
+    "filter": {
+      "faction": "zaun",
+      "attackType": "RANGED"
+    },
+    "fameOverrides": {
+      "Renata Glasc": 5,
+      "Twitch": 5,
+      "Urgot": 5
+    }
+  },
+  {
+    "id": "piltover-ranged",
+    "text": "Name a ranged champion from Piltover",
+    "filter": {
+      "faction": "piltover",
+      "attackType": "RANGED"
+    }
+  },
+  {
+    "id": "top-dash",
+    "text": "Name a Top laner with a dash or blink",
+    "filter": {
+      "position": "TOP",
+      "tag": "dash"
+    },
+    "fameOverrides": {
+      "K'Sante": 5,
+      "Kled": 5
+    }
+  },
+  {
+    "id": "mid-dash",
+    "text": "Name a Mid laner with a dash or blink",
+    "filter": {
+      "position": "MIDDLE",
+      "tag": "dash"
+    },
+    "fameOverrides": {
+      "Corki": 5
+    }
+  },
+  {
+    "id": "jungle-dash",
+    "text": "Name a Jungler with a dash or blink",
+    "filter": {
+      "position": "JUNGLE",
+      "tag": "dash"
+    },
+    "fameOverrides": {
+      "Bel'Veth": 5
+    }
+  },
+  {
+    "id": "adc-dash",
+    "text": "Name an ADC / Bot laner with a dash or blink",
+    "filter": {
+      "position": "BOTTOM",
+      "tag": "dash"
+    },
+    "fameOverrides": {
+      "Lucian": 3,
+      "Kalista": 4
+    }
+  },
+  {
+    "id": "ranged-dash",
+    "text": "Name a ranged champion with a dash or blink",
+    "filter": {
+      "attackType": "RANGED",
+      "tag": "dash"
+    },
+    "fameOverrides": {
+      "Corki": 5,
+      "Urgot": 5
+    }
+  },
+  {
+    "id": "top-healing",
+    "text": "Name a Top laner with built-in healing",
+    "filter": {
+      "position": "TOP",
+      "tag": "healing"
+    }
+  },
+  {
+    "id": "support-healing",
+    "text": "Name a Support champion with healing",
+    "filter": {
+      "position": "SUPPORT",
+      "tag": "healing"
+    }
+  },
+  {
+    "id": "top-cc-ult",
+    "text": "Name a Top laner whose ultimate is a CC ability",
+    "filter": {
+      "position": "TOP",
+      "tag": "cc-ult"
+    },
+    "fameOverrides": {
+      "K'Sante": 5,
+      "Skarner": 5
+    }
+  },
+  {
+    "id": "jungle-cc-ult",
+    "text": "Name a Jungler whose ultimate is a CC ability",
+    "filter": {
+      "position": "JUNGLE",
+      "tag": "cc-ult"
+    },
+    "fameOverrides": {
+      "Lillia": 5
+    }
+  },
+  {
+    "id": "mid-cc-ult",
+    "text": "Name a Mid laner whose ultimate is a CC ability",
+    "filter": {
+      "position": "MIDDLE",
+      "tag": "cc-ult"
+    },
+    "fameOverrides": {
+      "Lissandra": 6
+    }
+  },
+  {
+    "id": "support-cc-ult",
+    "text": "Name a Support whose ultimate is a CC ability",
+    "filter": {
+      "position": "SUPPORT",
+      "tag": "cc-ult"
+    },
+    "fameOverrides": {
+      "Rell": 5
+    }
+  },
+  {
+    "id": "manaless-top",
+    "text": "Name a manaless Top laner",
+    "filter": {
+      "resourceNot": "MANA",
+      "position": "TOP"
+    }
+  },
+  {
+    "id": "manaless-jungle",
+    "text": "Name a manaless Jungler",
+    "filter": {
+      "resourceNot": "MANA",
+      "position": "JUNGLE"
+    }
+  },
+  {
+    "id": "assassin-stealth",
+    "text": "Name an Assassin with stealth or invisibility",
+    "filter": {
+      "champRole": "ASSASSIN",
+      "tag": "stealth"
+    }
+  },
+  {
+    "id": "top-execute",
+    "text": "Name a Top laner with an execute ability",
+    "filter": {
+      "position": "TOP",
+      "tag": "execute"
+    },
+    "fameOverrides": {
+      "Kayle": 4,
+      "Cho'Gath": 5
+    }
+  },
+  {
+    "id": "jungle-execute",
+    "text": "Name a Jungler with an execute ability",
+    "filter": {
+      "position": "JUNGLE",
+      "tag": "execute"
+    },
+    "fameOverrides": {
+      "Rek'Sai": 6
+    }
+  },
+  {
+    "id": "item-health-ap",
+    "text": "Name a completed item that gives both Health and AP",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Health",
+        "SpellDamage"
+      ]
+    },
+    "fameOverrides": {
+      "Bloodletter's Curse": 5,
+      "Liandry's Torment": 1
+    }
+  },
+  {
+    "id": "item-health-ad",
+    "text": "Name a completed item that gives both Health and AD",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Health",
+        "Damage"
+      ]
+    }
+  },
+  {
+    "id": "item-health-armor",
+    "text": "Name a completed item that gives both Health and Armor",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Health",
+        "Armor"
+      ]
+    },
+    "fameOverrides": {
+      "Bandlepipes": 5,
+      "Demon King's Crown": 5,
+      "Randuin's Omen": 1
+    }
+  },
+  {
+    "id": "item-health-mr",
+    "text": "Name a completed item that gives both Health and Magic Resist",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Health",
+        "SpellBlock"
+      ]
+    },
+    "fameOverrides": {
+      "Bandlepipes": 5,
+      "Abyssal Mask": 1
+    }
+  },
+  {
+    "id": "item-health-ms",
+    "text": "Name a completed item that gives both Health and Movement Speed",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Health",
+        "NonbootsMovement"
+      ]
+    }
+  },
+  {
+    "id": "item-ad-as",
+    "text": "Name a completed item that gives both AD and Attack Speed",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Damage",
+        "AttackSpeed"
+      ]
+    }
+  },
+  {
+    "id": "item-ad-crit",
+    "text": "Name a completed item that gives both AD and Crit Chance",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Damage",
+        "CriticalStrike"
+      ]
+    },
+    "fameOverrides": {
+      "Hexoptics C44": 5
+    }
+  },
+  {
+    "id": "item-ad-lifesteal",
+    "text": "Name a completed item that gives both AD and Lifesteal",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Damage",
+        "LifeSteal"
+      ]
+    },
+    "fameOverrides": {
+      "Hextech Gunblade": 6
+    }
+  },
+  {
+    "id": "item-ad-ms",
+    "text": "Name a completed item that gives both AD and Movement Speed",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Damage",
+        "NonbootsMovement"
+      ]
+    },
+    "fameOverrides": {
+      "Experimental Hexplate": 3,
+      "Hullbreaker": 5
+    }
+  },
+  {
+    "id": "item-ap-mana",
+    "text": "Name a completed item that gives both AP and Mana",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "SpellDamage",
+        "Mana"
+      ]
+    },
+    "fameOverrides": {
+      "Crown of the Shattered Queen": 6
+    }
+  },
+  {
+    "id": "item-ap-ms",
+    "text": "Name a completed item that gives both AP and Movement Speed",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "SpellDamage",
+        "NonbootsMovement"
+      ]
+    },
+    "fameOverrides": {
+      "Shurelya's Battlesong": 6,
+      "Statikk Shiv": 1,
+      "Cosmic Drive": 5
+    }
+  },
+  {
+    "id": "item-as-ms",
+    "text": "Name a completed item that gives both Attack Speed and Movement Speed",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "AttackSpeed",
+        "NonbootsMovement"
+      ]
+    },
+    "fameOverrides": {
+      "Bandlepipes": 5
+    }
+  },
+  {
+    "id": "item-armor-haste",
+    "text": "Name a completed item that gives both Armor and Ability Haste",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "Armor",
+        "AbilityHaste"
+      ]
+    },
+    "fameOverrides": {
+      "Bandlepipes": 5,
+      "Death's Dance": 1
+    }
+  },
+  {
+    "id": "item-mr-haste",
+    "text": "Name a completed item that gives both Magic Resist and Ability Haste",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "itemTags": [
+        "SpellBlock",
+        "AbilityHaste"
+      ]
+    },
+    "fameOverrides": {
+      "Abyssal Mask": 1
+    }
+  },
+  {
+    "id": "player-lck-worlds-winner",
+    "text": "Name a Worlds winner who has played in the LCK",
+    "source": "players",
+    "filter": {
+      "tags": [
+        "worlds-winner",
+        "lck"
+      ]
+    },
+    "fameOverrides": {
+      "Wolf": 5,
+      "MaRin": 5,
+      "PoohManDu": 5,
+      "Looper": 5
+    }
+  },
+  {
+    "id": "player-lpl-worlds-winner",
+    "text": "Name a Worlds winner who has played in the LPL",
+    "source": "players",
+    "filter": {
+      "tags": [
+        "worlds-winner",
+        "lpl"
+      ]
+    },
+    "fameOverrides": {
+      "Baolan": 5,
+      "TheShy": 1
+    }
+  },
+  {
+    "id": "player-kr-worlds-winner",
+    "text": "Name a South Korean player who has won Worlds",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-winner",
+      "country": "kr"
+    },
+    "fameOverrides": {
+      "Wolf": 5,
+      "MaRin": 5,
+      "PoohManDu": 5,
+      "GimGoon": 5,
+      "Looper": 5
+    }
+  },
+  {
+    "id": "player-cn-worlds-winner",
+    "text": "Name a Chinese player who has won Worlds",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-winner",
+      "country": "cn"
+    },
+    "fameOverrides": {
+      "Meiko": 1
+    }
+  },
+  {
+    "id": "player-lpl-worlds-finalist",
+    "text": "Name an LPL player who has reached Worlds Finals",
+    "source": "players",
+    "filter": {
+      "tags": [
+        "worlds-finalist",
+        "lpl"
+      ]
+    },
+    "fameOverrides": {
+      "Yagao": 6,
+      "ON": 5
+    }
+  },
+  {
+    "id": "player-lck-msi-winner",
+    "text": "Name an LCK player who has won MSI",
+    "source": "players",
+    "filter": {
+      "tags": [
+        "msi-winner",
+        "lck"
+      ]
+    },
+    "fameOverrides": {
+      "Wolf": 5,
+      "Gumayusi": 4
+    }
+  },
+  {
+    "id": "player-lck-top",
+    "text": "Name an LCK Top laner",
+    "source": "players",
+    "filter": {
+      "region": "lck",
+      "role": "top"
+    },
+    "fameOverrides": {
+      "MaRin": 4,
+      "Zeus": 1
+    }
+  },
+  {
+    "id": "player-lck-jungle",
+    "text": "Name an LCK Jungler",
+    "source": "players",
+    "filter": {
+      "region": "lck",
+      "role": "jungle"
+    },
+    "fameOverrides": {
+      "Pyosik": 6,
+      "Oner": 1
+    }
+  },
+  {
+    "id": "player-lck-mid",
+    "text": "Name an LCK Mid laner",
+    "source": "players",
+    "filter": {
+      "region": "lck",
+      "role": "mid"
+    }
+  },
+  {
+    "id": "player-lck-adc",
+    "text": "Name an LCK ADC",
+    "source": "players",
+    "filter": {
+      "region": "lck",
+      "role": "adc"
+    },
+    "fameOverrides": {
+      "Ghost": 6,
+      "Piglet": 5
+    }
+  },
+  {
+    "id": "player-lec-top",
+    "text": "Name an LEC / EU LCS Top laner",
+    "source": "players",
+    "filter": {
+      "region": "lec",
+      "role": "top"
+    },
+    "fameOverrides": {
+      "Vizicsacsi": 6,
+      "BrokenBlade": 1
+    }
+  },
+  {
+    "id": "player-lec-jungle",
+    "text": "Name an LEC / EU LCS Jungler",
+    "source": "players",
+    "filter": {
+      "region": "lec",
+      "role": "jungle"
+    },
+    "fameOverrides": {
+      "Cyanide": 6,
+      "Jankos": 1,
+      "Broxah": 5
+    }
+  },
+  {
+    "id": "player-lec-mid",
+    "text": "Name an LEC / EU LCS Mid laner",
+    "source": "players",
+    "filter": {
+      "region": "lec",
+      "role": "mid"
+    },
+    "fameOverrides": {
+      "Shushei": 6
+    }
+  },
+  {
+    "id": "player-lec-adc",
+    "text": "Name an LEC / EU LCS ADC",
+    "source": "players",
+    "filter": {
+      "region": "lec",
+      "role": "adc"
+    },
+    "fameOverrides": {
+      "Perkz": 1
+    }
   }
 ]
