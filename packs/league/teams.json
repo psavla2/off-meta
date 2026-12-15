@@ -25,6 +25,8 @@
         "gen g",
         "samsung galaxy",
         "ssg",
+        "samsung white",
+        "ssw",
         "ksv"
       ],
       "fame": 2,
@@ -154,7 +156,9 @@
       "name": "Royal Never Give Up",
       "aliases": [
         "rng",
-        "royal club"
+        "royal club",
+        "star horn royal club",
+        "shrc"
       ],
       "fame": 2,
       "region": "lpl",
@@ -167,7 +171,8 @@
     {
       "name": "Invictus Gaming",
       "aliases": [
-        "ig"
+        "ig",
+        "invictus"
       ],
       "fame": 2,
       "region": "lpl",
@@ -180,7 +185,8 @@
     {
       "name": "FunPlus Phoenix",
       "aliases": [
-        "fpx"
+        "fpx",
+        "funplus"
       ],
       "fame": 5,
       "region": "lpl",
@@ -206,7 +212,8 @@
     {
       "name": "Bilibili Gaming",
       "aliases": [
-        "blg"
+        "blg",
+        "bilibili"
       ],
       "fame": 3,
       "region": "lpl",
@@ -219,7 +226,8 @@
     {
       "name": "Weibo Gaming",
       "aliases": [
-        "wbg"
+        "wbg",
+        "weibo"
       ],
       "fame": 6,
       "region": "lpl",
@@ -424,7 +432,8 @@
       "name": "Karmine Corp",
       "aliases": [
         "kc",
-        "kcorp"
+        "kcorp",
+        "karmine"
       ],
       "fame": 2,
       "region": "lec",
@@ -531,7 +540,8 @@
     {
       "name": "Team Liquid",
       "aliases": [
-        "tl"
+        "tl",
+        "liquid"
       ],
       "fame": 2,
       "region": "lcs",
