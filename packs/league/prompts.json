@@ -1426,5 +1426,1754 @@
         "fame": 6
       }
     ]
+  },
+  {
+    "id": "targon-champions",
+    "text": "Name a champion from Mount Targon",
+    "filter": {
+      "faction": "mount-targon"
+    },
+    "fameOverrides": {
+      "Taric": 6,
+      "Aphelios": 4,
+      "Kayle": 5
+    }
+  },
+  {
+    "id": "bandle-city-champions",
+    "text": "Name a champion from Bandle City",
+    "filter": {
+      "faction": "bandle-city"
+    },
+    "fameOverrides": {
+      "Corki": 5
+    }
+  },
+  {
+    "id": "arcane-champions",
+    "text": "Name a League champion who appears in Arcane",
+    "hint": "Champions featured in Arcane Seasons 1 or 2",
+    "filter": {
+      "tag": "arcane"
+    },
+    "fameOverrides": {
+      "Singed": 6,
+      "Ambessa": 5
+    }
+  },
+  {
+    "id": "vastaya-champions",
+    "text": "Name a Vastayan champion",
+    "filter": {
+      "tag": "vastaya"
+    },
+    "fameOverrides": {
+      "Wukong": 6
+    }
+  },
+  {
+    "id": "champion-assassin",
+    "text": "Name an Assassin champion",
+    "filter": {
+      "champRole": "ASSASSIN"
+    },
+    "fameOverrides": {
+      "Naafiri": 5,
+      "Quinn": 5
+    }
+  },
+  {
+    "id": "champion-marksman",
+    "text": "Name a Marksman champion",
+    "filter": {
+      "champRole": "MARKSMAN"
+    },
+    "fameOverrides": {
+      "Corki": 5,
+      "Quinn": 5,
+      "Twitch": 5
+    }
+  },
+  {
+    "id": "champion-tank",
+    "text": "Name a Tank champion",
+    "filter": {
+      "champRole": "TANK"
+    },
+    "fameOverrides": {
+      "Illaoi": 5,
+      "K'Sante": 5,
+      "Kled": 5,
+      "Rell": 5,
+      "Skarner": 5,
+      "Udyr": 5,
+      "Urgot": 5
+    }
+  },
+  {
+    "id": "champion-mage",
+    "text": "Name a Mage champion",
+    "filter": {
+      "champRole": "MAGE"
+    },
+    "fameOverrides": {
+      "Corki": 5,
+      "Fiddlesticks": 5,
+      "Ivern": 5,
+      "Lillia": 5,
+      "Milio": 5
+    }
+  },
+  {
+    "id": "champion-fighter",
+    "text": "Name a Fighter champion",
+    "filter": {
+      "champRole": "FIGHTER"
+    },
+    "fameOverrides": {
+      "Bel'Veth": 5,
+      "Illaoi": 5,
+      "K'Sante": 5,
+      "Kled": 5,
+      "Lillia": 5,
+      "Naafiri": 5,
+      "Skarner": 5,
+      "Udyr": 5,
+      "Urgot": 5
+    }
+  },
+  {
+    "id": "champion-diver",
+    "text": "Name a Diver champion",
+    "hint": "Mobile fighters that dive the backline",
+    "filter": {
+      "champRole": "DIVER"
+    },
+    "fameOverrides": {
+      "Wukong": 6
+    }
+  },
+  {
+    "id": "champion-skirmisher",
+    "text": "Name a Skirmisher champion",
+    "hint": "High-DPS duelists like Yasuo, Fiora, or Jax",
+    "filter": {
+      "champRole": "SKIRMISHER"
+    },
+    "fameOverrides": {
+      "Bel'Veth": 5,
+      "K'Sante": 5,
+      "Kled": 5,
+      "Fiora": 3
+    }
+  },
+  {
+    "id": "champion-burst-mage",
+    "text": "Name a Burst Mage champion",
+    "filter": {
+      "champRole": "BURST"
+    },
+    "fameOverrides": {
+      "Vex": 6
+    }
+  },
+  {
+    "id": "champion-battlemage",
+    "text": "Name a Battlemage champion",
+    "hint": "Close-to-mid range sustained mages",
+    "filter": {
+      "champRole": "BATTLEMAGE"
+    },
+    "fameOverrides": {
+      "Rumble": 6
+    }
+  },
+  {
+    "id": "champion-vanguard",
+    "text": "Name a Vanguard tank champion",
+    "hint": "Engage tanks that start teamfights",
+    "filter": {
+      "champRole": "VANGUARD"
+    },
+    "fameOverrides": {
+      "Rell": 5
+    }
+  },
+  {
+    "id": "champion-catcher",
+    "text": "Name a Catcher champion",
+    "hint": "Pick-focused controllers like Thresh, Morgana, or Blitzcrank",
+    "filter": {
+      "champRole": "CATCHER"
+    },
+    "fameOverrides": {
+      "Bard": 3
+    }
+  },
+  {
+    "id": "champion-specialist",
+    "text": "Name a Specialist champion",
+    "hint": "Unique playstyle champions outside standard subclasses",
+    "filter": {
+      "champRole": "SPECIALIST"
+    },
+    "fameOverrides": {
+      "Fiddlesticks": 5
+    }
+  },
+  {
+    "id": "champion-melee-mid",
+    "text": "Name a melee champion commonly played in the Mid lane",
+    "filter": {
+      "attackType": "MELEE",
+      "position": "MIDDLE"
+    }
+  },
+  {
+    "id": "champion-melee-support",
+    "text": "Name a melee Support champion",
+    "filter": {
+      "attackType": "MELEE",
+      "position": "SUPPORT"
+    }
+  },
+  {
+    "id": "champion-ranged-top",
+    "text": "Name a ranged champion commonly played in the Top lane",
+    "filter": {
+      "attackType": "RANGED",
+      "position": "TOP"
+    },
+    "fameOverrides": {
+      "Quinn": 5
+    }
+  },
+  {
+    "id": "champion-ranged-jungle",
+    "text": "Name a ranged Jungle champion",
+    "filter": {
+      "attackType": "RANGED",
+      "position": "JUNGLE"
+    },
+    "fameOverrides": {
+      "Fiddlesticks": 5,
+      "Karthus": 2
+    }
+  },
+  {
+    "id": "champion-2011",
+    "text": "Name a champion released in 2011",
+    "filter": {
+      "releasedBetween": [
+        "2011-01-01",
+        "2011-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Skarner": 5
+    }
+  },
+  {
+    "id": "champion-2012",
+    "text": "Name a champion released in 2012",
+    "filter": {
+      "releasedBetween": [
+        "2012-01-01",
+        "2012-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Zyra": 6
+    }
+  },
+  {
+    "id": "champion-2013",
+    "text": "Name a champion released in 2013",
+    "filter": {
+      "releasedBetween": [
+        "2013-01-01",
+        "2013-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Aatrox": 3
+    }
+  },
+  {
+    "id": "champion-2014-2016",
+    "text": "Name a champion released between 2014 and 2016",
+    "filter": {
+      "releasedBetween": [
+        "2014-01-01",
+        "2016-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Illaoi": 5,
+      "Ivern": 5
+    }
+  },
+  {
+    "id": "champion-2017-2019",
+    "text": "Name a champion released between 2017 and 2019",
+    "filter": {
+      "releasedBetween": [
+        "2017-01-01",
+        "2019-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Ornn": 6,
+      "Neeko": 5
+    }
+  },
+  {
+    "id": "champion-2020-2022",
+    "text": "Name a champion released between 2020 and 2022",
+    "filter": {
+      "releasedBetween": [
+        "2020-01-01",
+        "2022-12-31"
+      ]
+    },
+    "fameOverrides": {
+      "Bel'Veth": 5,
+      "K'Sante": 5,
+      "Lillia": 5,
+      "Rell": 5,
+      "Renata Glasc": 5,
+      "Samira": 1,
+      "Sett": 3
+    }
+  },
+  {
+    "id": "item-legendary",
+    "text": "Name a Legendary (completed) item",
+    "hint": "Any completed non-boots item",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "isBoots": false
+    },
+    "fameOverrides": {
+      "Atma's Reckoning": 5,
+      "Bandlepipes": 5,
+      "Bastionbreaker": 5,
+      "Bloodletter's Curse": 5,
+      "Cloak of Starry Night": 5,
+      "Demon King's Crown": 5,
+      "Fiendhunter Bolts": 5,
+      "Flesheater": 5,
+      "Gambler's Blade": 5,
+      "Hexoptics C44": 5,
+      "Shield of Molten Stone": 5,
+      "Sword of the Divine": 5,
+      "Winter's Approach": 5
+    }
+  },
+  {
+    "id": "item-health",
+    "text": "Name an item that gives Health",
+    "source": "items",
+    "filter": {
+      "itemTag": "Health"
+    },
+    "fameOverrides": {
+      "Atma's Reckoning": 5,
+      "Bandlepipes": 5,
+      "Bloodletter's Curse": 5,
+      "Cloak of Starry Night": 5,
+      "Demon King's Crown": 5,
+      "Shield of Molten Stone": 5,
+      "Winter's Approach": 5
+    }
+  },
+  {
+    "id": "item-ad",
+    "text": "Name an item that gives Attack Damage",
+    "source": "items",
+    "filter": {
+      "itemTag": "Damage"
+    },
+    "fameOverrides": {
+      "Bastionbreaker": 5,
+      "Demon King's Crown": 5,
+      "Flesheater": 5,
+      "Gambler's Blade": 5,
+      "Hexoptics C44": 5
+    }
+  },
+  {
+    "id": "item-ap",
+    "text": "Name an item that gives Ability Power",
+    "source": "items",
+    "filter": {
+      "itemTag": "SpellDamage"
+    },
+    "fameOverrides": {
+      "Bloodletter's Curse": 5,
+      "Demon King's Crown": 5,
+      "Flesheater": 5
+    }
+  },
+  {
+    "id": "item-ability-haste",
+    "text": "Name an item that gives Ability Haste",
+    "source": "items",
+    "filter": {
+      "itemTag": "AbilityHaste"
+    },
+    "fameOverrides": {
+      "Bandlepipes": 5,
+      "Bastionbreaker": 5,
+      "Demon King's Crown": 5,
+      "Fiendhunter Bolts": 5,
+      "Gambler's Blade": 5
+    }
+  },
+  {
+    "id": "item-cheap-legendary",
+    "text": "Name a completed non-boots item costing 2500 gold or less",
+    "source": "items",
+    "filter": {
+      "isCompleted": true,
+      "isBoots": false,
+      "maxGold": 2500
+    },
+    "fameOverrides": {
+      "Atma's Reckoning": 5,
+      "Bandlepipes": 5,
+      "Cloak of Starry Night": 5,
+      "Demon King's Crown": 5,
+      "Flesheater": 5,
+      "Gambler's Blade": 5,
+      "Shield of Molten Stone": 5,
+      "Sword of the Divine": 5,
+      "Winter's Approach": 5,
+      "Bloodsong": 1,
+      "Celestial Opposition": 2
+    }
+  },
+  {
+    "id": "item-component",
+    "text": "Name a shop item costing 1000 gold or less",
+    "source": "items",
+    "filter": {
+      "minGold": 1,
+      "maxGold": 1000
+    },
+    "fameOverrides": {
+      "Swiftmarch": 5
+    }
+  },
+  {
+    "id": "item-builds-from-pickaxe",
+    "text": "Name an item that builds from Pickaxe",
+    "source": "items",
+    "filter": {
+      "buildsFrom": "Pickaxe"
+    }
+  },
+  {
+    "id": "item-builds-from-kindlegem",
+    "text": "Name an item that builds from Kindlegem",
+    "source": "items",
+    "filter": {
+      "buildsFrom": "Kindlegem"
+    },
+    "fameOverrides": {
+      "Bandlepipes": 5,
+      "Black Cleaver": 1
+    }
+  },
+  {
+    "id": "item-builds-from-warhammer",
+    "text": "Name an item that builds from Caulfield's Warhammer",
+    "source": "items",
+    "filter": {
+      "buildsFrom": "Caulfield's Warhammer"
+    },
+    "fameOverrides": {
+      "Endless Hunger": 6,
+      "Death's Dance": 1,
+      "Chempunk Chainsword": 5
+    }
+  },
+  {
+    "id": "item-builds-from-blasting-wand",
+    "text": "Name an item that builds from Blasting Wand",
+    "source": "items",
+    "filter": {
+      "buildsFrom": "Blasting Wand"
+    },
+    "fameOverrides": {
+      "Dusk and Dawn": 6
+    }
+  },
+  {
+    "id": "item-builds-from-dirk",
+    "text": "Name an item that builds from Serrated Dirk",
+    "source": "items",
+    "filter": {
+      "buildsFrom": "Serrated Dirk"
+    },
+    "fameOverrides": {
+      "Serpent's Fang": 2,
+      "Edge of Night": 5
+    }
+  },
+  {
+    "id": "player-lck",
+    "text": "Name a pro player who has played in the LCK",
+    "source": "players",
+    "filter": {
+      "region": "lck"
+    },
+    "fameOverrides": {
+      "Wolf": 5,
+      "MaRin": 5,
+      "PoohManDu": 5,
+      "Looper": 5
+    }
+  },
+  {
+    "id": "player-lpl",
+    "text": "Name a pro player who has played in the LPL",
+    "source": "players",
+    "filter": {
+      "region": "lpl"
+    },
+    "fameOverrides": {
+      "Baolan": 5
+    }
+  },
+  {
+    "id": "player-lcs",
+    "text": "Name a pro player who has played in the LCS",
+    "source": "players",
+    "filter": {
+      "region": "lcs"
+    },
+    "fameOverrides": {
+      "Kobbe": 6,
+      "Perkz": 1,
+      "Jojopyun": 5
+    }
+  },
+  {
+    "id": "player-worlds-finalist",
+    "text": "Name a pro player who has played in a Worlds grand final",
+    "source": "players",
+    "filter": {
+      "tag": "worlds-finalist"
+    }
+  },
+  {
+    "id": "player-korean",
+    "text": "Name a South Korean League of Legends pro player",
+    "source": "players",
+    "filter": {
+      "country": "kr"
+    },
+    "fameOverrides": {
+      "Wolf": 5,
+      "MaRin": 5,
+      "PoohManDu": 5,
+      "GimGoon": 5,
+      "Looper": 5
+    }
+  },
+  {
+    "id": "player-chinese",
+    "text": "Name a Chinese League of Legends pro player",
+    "source": "players",
+    "filter": {
+      "country": "cn"
+    }
+  },
+  {
+    "id": "team-lpl-champion",
+    "text": "Name a team that has won an LPL title",
+    "source": "teams",
+    "filter": {
+      "tag": "lpl-champion"
+    },
+    "fameOverrides": {
+      "Weibo Gaming": 5
+    }
+  },
+  {
+    "id": "team-lec-champion",
+    "text": "Name a team that has won an LEC / EU LCS title",
+    "source": "teams",
+    "filter": {
+      "tag": "lec-champion"
+    },
+    "fameOverrides": {
+      "SK Gaming": 6,
+      "Fnatic": 1
+    }
+  },
+  {
+    "id": "arcane-characters",
+    "text": "Name a character from Arcane",
+    "hint": "Champions or original characters from Arcane Seasons 1 & 2",
+    "answers": [
+      {
+        "canonical": "Jinx",
+        "aliases": [
+          "powder"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Vi",
+        "aliases": [
+          "violet"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Caitlyn",
+        "aliases": [
+          "cait",
+          "caitlyn kiramman"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Jayce",
+        "aliases": [
+          "jayce talis"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Viktor",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Ekko",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Silco",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Vander",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Mel",
+        "aliases": [
+          "mel medarda"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Heimerdinger",
+        "aliases": [
+          "heimer"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Ambessa",
+        "aliases": [
+          "ambessa medarda"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Singed",
+        "aliases": [
+          "dr reveck",
+          "corin reveck"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Sevika",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Warwick",
+        "aliases": [
+          "ww"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Isha",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Mylo",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Claggor",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Marcus",
+        "aliases": [
+          "sheriff marcus"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Grayson",
+        "aliases": [
+          "sheriff grayson"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Sky",
+        "aliases": [
+          "sky young"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Maddie",
+        "aliases": [
+          "maddie nolen"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Loris",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Rictus",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Cassandra Kiramman",
+        "aliases": [
+          "cassandra"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Smeech",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Lest",
+        "aliases": [],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "removed-items",
+    "text": "Name a removed or legacy League of Legends item",
+    "hint": "Classic or former Mythic items no longer in the Summoner's Rift shop",
+    "answers": [
+      {
+        "canonical": "Duskblade of Draktharr",
+        "aliases": [
+          "duskblade"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Galeforce",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Goredrinker",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Divine Sunderer",
+        "aliases": [
+          "sunderer"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Hextech Gunblade",
+        "aliases": [
+          "gunblade"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Deathfire Grasp",
+        "aliases": [
+          "dfg"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Everfrost",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Prowler's Claw",
+        "aliases": [
+          "prowlers claw",
+          "prowlers"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Zz'Rot Portal",
+        "aliases": [
+          "zzrot",
+          "zzrot portal"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Banner of Command",
+        "aliases": [
+          "banner"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Frozen Mallet",
+        "aliases": [
+          "mallet"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Night Harvester",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Crown of the Shattered Queen",
+        "aliases": [
+          "crown"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Turbo Chemtank",
+        "aliases": [
+          "chemtank"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Sanguine Blade",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Heart of Gold",
+        "aliases": [
+          "hog"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Atma's Impaler",
+        "aliases": [
+          "atmas impaler"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Sword of the Occult",
+        "aliases": [
+          "soto"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Wriggle's Lantern",
+        "aliases": [
+          "wriggles",
+          "wriggles lantern"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Philosopher's Stone",
+        "aliases": [
+          "philo stone",
+          "philosophers stone"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Silvermere Dawn",
+        "aliases": [
+          "silvermere"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Ohmwrecker",
+        "aliases": [],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "crowd-control-types",
+    "text": "Name a type of crowd control (CC) in League",
+    "answers": [
+      {
+        "canonical": "Stun",
+        "aliases": [
+          "stunned"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Slow",
+        "aliases": [
+          "slowed"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Root",
+        "aliases": [
+          "snare",
+          "snared",
+          "rooted"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Knockup",
+        "aliases": [
+          "knock up",
+          "knock-up",
+          "airborne"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Silence",
+        "aliases": [
+          "silenced"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Fear",
+        "aliases": [
+          "flee",
+          "feared"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Taunt",
+        "aliases": [
+          "taunted"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Charm",
+        "aliases": [
+          "charmed"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Suppression",
+        "aliases": [
+          "suppress",
+          "suppressed"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Blind",
+        "aliases": [
+          "blinded"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Knockback",
+        "aliases": [
+          "knock back",
+          "knock-back",
+          "displacement",
+          "pull",
+          "knockaside"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Polymorph",
+        "aliases": [
+          "poly"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Sleep",
+        "aliases": [
+          "drowsy",
+          "asleep"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Grounded",
+        "aliases": [
+          "ground"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Stasis",
+        "aliases": [
+          "invulnerable"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Berserk",
+        "aliases": [
+          "berserked"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Nearsight",
+        "aliases": [
+          "nearsighted"
+        ],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "game-modes",
+    "text": "Name a League of Legends game mode (past or present)",
+    "answers": [
+      {
+        "canonical": "Summoner's Rift",
+        "aliases": [
+          "sr",
+          "draft",
+          "ranked",
+          "solo queue",
+          "soloq",
+          "normals"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "ARAM",
+        "aliases": [
+          "howling abyss",
+          "all random all mid"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "URF",
+        "aliases": [
+          "ultra rapid fire"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Arena",
+        "aliases": [
+          "2v2v2v2"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "One For All",
+        "aliases": [
+          "ofa"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "ARURF",
+        "aliases": [
+          "all random urf"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Twisted Treeline",
+        "aliases": [
+          "3v3",
+          "tt"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Nexus Blitz",
+        "aliases": [
+          "nb"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Ultimate Spellbook",
+        "aliases": [
+          "spellbook"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Swarm",
+        "aliases": [
+          "anima squad"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Dominion",
+        "aliases": [
+          "crystal scar"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Swiftplay",
+        "aliases": [
+          "quickplay"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Brawl",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Doom Bots",
+        "aliases": [
+          "doom bots of doom"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Ascension",
+        "aliases": [],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "minor-runes",
+    "text": "Name a non-Keystone rune",
+    "hint": "Any secondary/minor rune from Precision, Domination, Sorcery, Resolve, or Inspiration",
+    "answers": [
+      {
+        "canonical": "Triumph",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Presence of Mind",
+        "aliases": [
+          "pom"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Coup de Grace",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Manaflow Band",
+        "aliases": [
+          "manaflow"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Bone Plating",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Second Wind",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Demolish",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Last Stand",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Legend: Alacrity",
+        "aliases": [
+          "alacrity",
+          "legend alacrity"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Biscuit Delivery",
+        "aliases": [
+          "biscuits",
+          "biscuit"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Magical Footwear",
+        "aliases": [
+          "free boots"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Cosmic Insight",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Scorch",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Gathering Storm",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Transcendence",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Sudden Impact",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Ultimate Hunter",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Cut Down",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Overgrowth",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Conditioning",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Revitalize",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Nimbus Cloak",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Treasure Hunter",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Legend: Bloodline",
+        "aliases": [
+          "bloodline",
+          "legend bloodline"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Legend: Haste",
+        "aliases": [
+          "legend haste"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Cash Back",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Triple Tonic",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Jack of All Trades",
+        "aliases": [
+          "joat"
+        ],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "ranked-tiers",
+    "text": "Name a League of Legends ranked tier",
+    "answers": [
+      {
+        "canonical": "Iron",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Bronze",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Silver",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Gold",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Platinum",
+        "aliases": [
+          "plat"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Diamond",
+        "aliases": [
+          "dia"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Challenger",
+        "aliases": [
+          "chall"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Emerald",
+        "aliases": [
+          "em"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Master",
+        "aliases": [
+          "masters"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Grandmaster",
+        "aliases": [
+          "gm"
+        ],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "consumables-trinkets",
+    "text": "Name a shop consumable, ward, or trinket",
+    "answers": [
+      {
+        "canonical": "Health Potion",
+        "aliases": [
+          "hp pot",
+          "pot",
+          "red pot",
+          "potion"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Control Ward",
+        "aliases": [
+          "pink ward",
+          "pink"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Stealth Ward",
+        "aliases": [
+          "yellow trinket",
+          "warding totem",
+          "totem"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Refillable Potion",
+        "aliases": [
+          "refillable"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Oracle Lens",
+        "aliases": [
+          "sweeper",
+          "red trinket",
+          "oracle"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Farsight Alteration",
+        "aliases": [
+          "blue trinket",
+          "blue ward",
+          "farsight"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Elixir of Wrath",
+        "aliases": [
+          "red elixir",
+          "ad elixir"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Elixir of Sorcery",
+        "aliases": [
+          "blue elixir",
+          "ap elixir"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Elixir of Iron",
+        "aliases": [
+          "tank elixir",
+          "iron elixir"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Total Biscuit of Everlasting Will",
+        "aliases": [
+          "biscuit"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Cappa Juice",
+        "aliases": [],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "rift-pings",
+    "text": "Name a ping type in League of Legends",
+    "answers": [
+      {
+        "canonical": "Enemy Missing",
+        "aliases": [
+          "missing",
+          "mia",
+          "question mark",
+          "ss"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "On My Way",
+        "aliases": [
+          "omw"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "Danger",
+        "aliases": [
+          "careful",
+          "caution"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Assist Me",
+        "aliases": [
+          "assist",
+          "help"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Retreat",
+        "aliases": [
+          "fall back",
+          "back"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Push",
+        "aliases": [
+          "push forward"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "All-In",
+        "aliases": [
+          "all in"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Enemy Vision",
+        "aliases": [
+          "enemy has vision",
+          "warded"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Need Vision",
+        "aliases": [
+          "ward here"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Vision Cleared",
+        "aliases": [
+          "area is warded"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Hold",
+        "aliases": [],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "worlds-host-countries",
+    "text": "Name a country that has hosted Worlds",
+    "hint": "Any country where League of Legends World Championship matches were played",
+    "answers": [
+      {
+        "canonical": "South Korea",
+        "aliases": [
+          "korea",
+          "kr"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "China",
+        "aliases": [
+          "cn"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "United States",
+        "aliases": [
+          "usa",
+          "us",
+          "america"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "France",
+        "aliases": [
+          "paris"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Germany",
+        "aliases": [
+          "berlin"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "United Kingdom",
+        "aliases": [
+          "uk",
+          "england",
+          "london"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Sweden",
+        "aliases": [
+          "jonkoping"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Iceland",
+        "aliases": [
+          "reykjavik"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Mexico",
+        "aliases": [
+          "mexico city"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [
+          "madrid"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Taiwan",
+        "aliases": [
+          "taipei"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Singapore",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Belgium",
+        "aliases": [
+          "brussels"
+        ],
+        "fame": 6
+      }
+    ]
+  },
+  {
+    "id": "worlds-anthems",
+    "text": "Name an official Worlds anthem song",
+    "answers": [
+      {
+        "canonical": "Legends Never Die",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "Warriors",
+        "aliases": [],
+        "fame": 1
+      },
+      {
+        "canonical": "RISE",
+        "aliases": [
+          "rise"
+        ],
+        "fame": 1
+      },
+      {
+        "canonical": "GODS",
+        "aliases": [
+          "gods"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Heavy Is The Crown",
+        "aliases": [
+          "heavy is the crown"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Phoenix",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "STAR WALKIN'",
+        "aliases": [
+          "star walkin",
+          "star walking"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Burn It All Down",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Ignite",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Take Over",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Sacrifice",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Worlds Collide",
+        "aliases": [],
+        "fame": 6
+      }
+    ]
   }
 ]

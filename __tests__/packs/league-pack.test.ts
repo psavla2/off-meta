@@ -2,6 +2,7 @@ import { describe, it, expect, beforeEach } from "vitest";
 import { readFileSync } from "fs";
 import { join } from "path";
 import { loadPrompts, clearPackCaches } from "@/lib/packs/loader";
+import { getDailyPrompts } from "@/lib/packs/daily";
 import type { RawPrompt } from "@/lib/packs/types";
 
 describe("league pack prompt pools", () => {
@@ -119,5 +120,41 @@ describe("league pack prompt pools", () => {
       expect(adcNames.has(expected), `player-worlds-adc missing ${expected}`).toBe(true);
     }
     expect(adcNames.has("Elk"), "Elk never won Worlds").toBe(false);
+  });
+
+  it("deals 16 consecutive dailies with zero repeated prompts and never repeats back-to-back across 60 days", () => {
+    const start = Date.parse("2026-12-16T00:00:00Z");
+    const fmt = (offsetDays: number) =>
+      new Date(start + offsetDays * 86_400_000).toISOString().slice(0, 10);
+
+    // First 16 consecutive days (112 total prompts) must be 100% unique
+    const seen16 = new Set<string>();
+    for (let d = 0; d < 16; d++) {
+      const daily = getDailyPrompts("league", fmt(d));
+      expect(daily.length).toBe(7);
+      for (const p of daily) {
+        expect(
+          seen16.has(p.id),
+          `Prompt "${p.id}" repeated within first 16 days (day ${d})`
+        ).toBe(false);
+        seen16.add(p.id);
+      }
+    }
+
+    // Across 60 consecutive days, no prompt ever repeats on adjacent days
+    let prevIds = new Set<string>();
+    for (let d = 0; d < 60; d++) {
+      const daily = getDailyPrompts("league", fmt(d));
+      expect(daily.length).toBe(7);
+      const ids = new Set(daily.map((p) => p.id));
+      expect(ids.size).toBe(7);
+      for (const id of ids) {
+        expect(
+          prevIds.has(id),
+          `Prompt "${id}" repeated back-to-back on day ${d}`
+        ).toBe(false);
+      }
+      prevIds = ids;
+    }
   });
 });

@@ -34,7 +34,8 @@
       "fame": 1,
       "tags": [
         "faker-champ",
-        "dash"
+        "dash",
+        "vastaya"
       ],
       "faction": "ionia",
       "positions": [
@@ -121,7 +122,8 @@
       "fame": 4,
       "tags": [
         "cc-ult",
-        "dash"
+        "dash",
+        "arcane"
       ],
       "faction": "noxus",
       "positions": [
@@ -273,7 +275,8 @@
         "cc-ult",
         "dash",
         "wall",
-        "faker-champ"
+        "faker-champ",
+        "vastaya"
       ],
       "faction": "freljord",
       "positions": [
@@ -453,7 +456,8 @@
       "fame": 1,
       "tags": [
         "dash",
-        "global-ult"
+        "global-ult",
+        "arcane"
       ],
       "faction": "piltover",
       "positions": [
@@ -652,7 +656,8 @@
       "fame": 1,
       "tags": [
         "dash",
-        "clone"
+        "clone",
+        "arcane"
       ],
       "faction": "zaun",
       "positions": [
@@ -991,7 +996,8 @@
       "fame": 3,
       "tags": [
         "pet-summon",
-        "yordle"
+        "yordle",
+        "arcane"
       ],
       "faction": [
         "piltover",
@@ -1169,7 +1175,8 @@
       "fame": 1,
       "tags": [
         "transform",
-        "dash"
+        "dash",
+        "arcane"
       ],
       "faction": "piltover",
       "positions": [
@@ -1212,7 +1219,8 @@
       "fame": 1,
       "tags": [
         "execute",
-        "global-ult"
+        "global-ult",
+        "arcane"
       ],
       "faction": "zaun",
       "positions": [
@@ -1859,7 +1867,8 @@
       "aliases": [],
       "fame": 4,
       "tags": [
-        "execute"
+        "execute",
+        "arcane"
       ],
       "faction": "noxus",
       "positions": [
@@ -1991,7 +2000,8 @@
       "fame": 2,
       "tags": [
         "healing",
-        "cc-ult"
+        "cc-ult",
+        "vastaya"
       ],
       "faction": "unaffiliated",
       "positions": [
@@ -2057,7 +2067,8 @@
         "clone",
         "stealth",
         "transform",
-        "faker-champ"
+        "faker-champ",
+        "vastaya"
       ],
       "faction": "ixtal",
       "positions": [
@@ -2192,7 +2203,8 @@
       "tags": [
         "cc-ult",
         "faker-champ",
-        "shield-allies"
+        "shield-allies",
+        "arcane"
       ],
       "faction": [
         "piltover",
@@ -2358,7 +2370,8 @@
       "tags": [
         "cc-ult",
         "shield-allies",
-        "dash"
+        "dash",
+        "vastaya"
       ],
       "faction": "ionia",
       "positions": [
@@ -2492,7 +2505,8 @@
       "fame": 3,
       "tags": [
         "stealth",
-        "dash"
+        "dash",
+        "vastaya"
       ],
       "faction": "ixtal",
       "positions": [
@@ -2681,7 +2695,8 @@
       "aliases": [],
       "fame": 2,
       "tags": [
-        "cc-ult"
+        "cc-ult",
+        "vastaya"
       ],
       "faction": "ionia",
       "positions": [
@@ -2767,7 +2782,9 @@
       "name": "Singed",
       "aliases": [],
       "fame": 4,
-      "tags": [],
+      "tags": [
+        "arcane"
+      ],
       "faction": "zaun",
       "positions": [
         "TOP"
@@ -3393,7 +3410,8 @@
       "fame": 1,
       "tags": [
         "cc-ult",
-        "dash"
+        "dash",
+        "arcane"
       ],
       "faction": [
         "piltover",
@@ -3440,7 +3458,8 @@
       "aliases": [],
       "fame": 3,
       "tags": [
-        "faker-champ"
+        "faker-champ",
+        "arcane"
       ],
       "faction": [
         "zaun",
@@ -3513,7 +3532,8 @@
       "tags": [
         "healing",
         "cc-ult",
-        "dash"
+        "dash",
+        "arcane"
       ],
       "faction": "zaun",
       "positions": [
@@ -3539,7 +3559,8 @@
         "clone",
         "stealth",
         "cc-ult",
-        "dash"
+        "dash",
+        "vastaya"
       ],
       "faction": "ionia",
       "positions": [
@@ -3559,7 +3580,9 @@
       "name": "Xayah",
       "aliases": [],
       "fame": 3,
-      "tags": [],
+      "tags": [
+        "vastaya"
+      ],
       "faction": "ionia",
       "positions": [
         "BOTTOM"

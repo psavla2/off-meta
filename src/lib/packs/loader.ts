@@ -75,6 +75,9 @@ function matchesFilter(ch: ChampionEntry, filter: FilterSpec): boolean {
   if (filter.champRole !== undefined) {
     if (!ch.roles.includes(filter.champRole)) return false;
   }
+  if (filter.attackType !== undefined) {
+    if (ch.attackType !== filter.attackType) return false;
+  }
   if (filter.tag !== undefined) {
     if (!ch.tags.includes(filter.tag)) return false;
   }
@@ -181,6 +184,9 @@ function matchesPlayerFilter(player: PlayerEntry, filter: FilterSpec): boolean {
   if (filter.role !== undefined) {
     if (!player.roles.includes(filter.role)) return false;
   }
+  if (filter.country !== undefined) {
+    if (player.country.toLowerCase() !== filter.country.toLowerCase()) return false;
+  }
   return true;
 }
 
@@ -189,6 +195,7 @@ function resolveGenericFilterPrompt<T extends { name: string; aliases: string[];
   raw: RawPrompt,
   entities: T[],
   matchFn: (entity: T, filter: FilterSpec) => boolean,
+  category: "champion" | "item" | "esports",
 ): Prompt {
   const matched = entities.filter((e) => matchFn(e, raw.filter!));
   const answers: Answer[] = matched.map((e) => ({
@@ -197,7 +204,7 @@ function resolveGenericFilterPrompt<T extends { name: string; aliases: string[];
     fame: raw.fameOverrides?.[e.name] ?? e.fame,
   }));
 
-  return { id: raw.id, text: raw.text, hint: raw.hint, answers };
+  return { id: raw.id, text: raw.text, hint: raw.hint, category, answers };
 }
 
 /** Load all prompts for a pack, resolving filters against fact tables */
@@ -217,20 +224,26 @@ export function loadPrompts(packId: string): Prompt[] {
   const prompts: Prompt[] = rawPrompts.map((raw) => {
     // Manual prompts pass through as-is
     if (raw.answers) {
-      return { id: raw.id, text: raw.text, hint: raw.hint, answers: raw.answers };
+      return {
+        id: raw.id,
+        text: raw.text,
+        hint: raw.hint,
+        category: "manual",
+        answers: raw.answers,
+      };
     }
 
     // Route filter prompts to the correct fact table
     const source = raw.source ?? "champions";
     switch (source) {
       case "items":
-        return resolveGenericFilterPrompt(raw, items, matchesItemFilter);
+        return resolveGenericFilterPrompt(raw, items, matchesItemFilter, "item");
       case "teams":
-        return resolveGenericFilterPrompt(raw, teams, matchesTeamFilter);
+        return resolveGenericFilterPrompt(raw, teams, matchesTeamFilter, "esports");
       case "players":
-        return resolveGenericFilterPrompt(raw, players, matchesPlayerFilter);
+        return resolveGenericFilterPrompt(raw, players, matchesPlayerFilter, "esports");
       default:
-        return resolveGenericFilterPrompt(raw, champions, matchesFilter);
+        return resolveGenericFilterPrompt(raw, champions, matchesFilter, "champion");
     }
   });
 

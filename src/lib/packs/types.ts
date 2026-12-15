@@ -16,6 +16,8 @@ export interface Prompt {
   text: string;
   /** Optional hint shown after some time or on the home screen */
   hint?: string;
+  /** Category for daily deck balancing */
+  category?: "champion" | "item" | "esports" | "manual";
   /** All valid answers for this prompt */
   answers: Answer[];
 }
@@ -120,6 +122,7 @@ export interface FilterSpec {
   faction?: string | string[];
   position?: string;
   champRole?: string;
+  attackType?: "MELEE" | "RANGED";
   tag?: string;
   resourceNot?: string;
   releasedBetween?: [string, string];
@@ -135,6 +138,7 @@ export interface FilterSpec {
   // Esports filters (teams + players)
   region?: string | string[];
   role?: string;
+  country?: string;
 }
 
 /** Which fact table a filter prompt resolves against */

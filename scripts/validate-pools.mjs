@@ -31,6 +31,7 @@ function matchChamp(c, f) {
   }
   if (f.position && !c.positions.includes(f.position)) return false;
   if (f.champRole && !c.roles.includes(f.champRole)) return false;
+  if (f.attackType && c.attackType !== f.attackType) return false;
   if (f.tag && !c.tags.includes(f.tag)) return false;
   if (f.resourceNot && c.resource === f.resourceNot) return false;
   if (f.releasedBetween) {
@@ -46,6 +47,7 @@ function matchItem(i, f) {
   if (f.hasActive !== undefined && i.hasActive !== f.hasActive) return false;
   if (f.minGold !== undefined && i.goldTotal < f.minGold) return false;
   if (f.maxGold !== undefined && i.goldTotal > f.maxGold) return false;
+  if (f.buildsFrom && !(i.buildsFrom || []).includes(f.buildsFrom)) return false;
   return true;
 }
 
@@ -63,6 +65,7 @@ function matchPlayer(p, f) {
   if (f.tag && !p.tags.includes(f.tag)) return false;
   if (f.role && !p.roles.includes(f.role)) return false;
   if (f.region && !p.tags.includes(f.region)) return false;
+  if (f.country && p.country.toLowerCase() !== f.country.toLowerCase()) return false;
   return true;
 }
 
