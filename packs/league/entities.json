@@ -1,23 +1,7 @@
 [
   {
-    "name": "100 Thieves",
-    "category": "team"
-  },
-  {
-    "name": "369",
-    "category": "player"
-  },
-  {
     "name": "Aatrox",
     "category": "champion"
-  },
-  {
-    "name": "Abyssal Mask",
-    "category": "item"
-  },
-  {
-    "name": "Actualizer",
-    "category": "item"
   },
   {
     "name": "Ahri",
@@ -40,10 +24,6 @@
     "category": "champion"
   },
   {
-    "name": "Ambition",
-    "category": "player"
-  },
-  {
     "name": "Amumu",
     "category": "champion"
   },
@@ -60,28 +40,8 @@
     "category": "champion"
   },
   {
-    "name": "Archangel's Staff",
-    "category": "item"
-  },
-  {
-    "name": "Ardent Censer",
-    "category": "item"
-  },
-  {
-    "name": "Armored Advance",
-    "category": "item"
-  },
-  {
     "name": "Ashe",
     "category": "champion"
-  },
-  {
-    "name": "Atakhan",
-    "category": "objective"
-  },
-  {
-    "name": "Atma's Reckoning",
-    "category": "item"
   },
   {
     "name": "Aurelion Sol",
@@ -92,132 +52,20 @@
     "category": "champion"
   },
   {
-    "name": "Axiom Arc",
-    "category": "item"
-  },
-  {
     "name": "Azir",
     "category": "champion"
-  },
-  {
-    "name": "Bandle City",
-    "category": "region"
-  },
-  {
-    "name": "Bandlepipes",
-    "category": "item"
-  },
-  {
-    "name": "Bang",
-    "category": "player"
-  },
-  {
-    "name": "Banshee's Veil",
-    "category": "item"
-  },
-  {
-    "name": "Baolan",
-    "category": "player"
   },
   {
     "name": "Bard",
     "category": "champion"
   },
   {
-    "name": "Baron Nashor",
-    "category": "objective"
-  },
-  {
-    "name": "Barrier",
-    "category": "summoner-spell"
-  },
-  {
-    "name": "Bastionbreaker",
-    "category": "item"
-  },
-  {
-    "name": "BDD",
-    "category": "player"
-  },
-  {
-    "name": "Bebe",
-    "category": "player"
-  },
-  {
     "name": "Bel'Veth",
     "category": "champion"
   },
   {
-    "name": "Bengi",
-    "category": "player"
-  },
-  {
-    "name": "Berserker's Greaves",
-    "category": "item"
-  },
-  {
-    "name": "BeryL",
-    "category": "player"
-  },
-  {
-    "name": "Bilgewater",
-    "category": "region"
-  },
-  {
-    "name": "Bilibili Gaming",
-    "category": "team"
-  },
-  {
-    "name": "Bin",
-    "category": "player"
-  },
-  {
-    "name": "Bjergsen",
-    "category": "player"
-  },
-  {
-    "name": "Blaber",
-    "category": "player"
-  },
-  {
-    "name": "Black Cleaver",
-    "category": "item"
-  },
-  {
-    "name": "Blackfire Torch",
-    "category": "item"
-  },
-  {
-    "name": "Blade of The Ruined King",
-    "category": "item"
-  },
-  {
     "name": "Blitzcrank",
     "category": "champion"
-  },
-  {
-    "name": "Bloodletter's Curse",
-    "category": "item"
-  },
-  {
-    "name": "Bloodsong",
-    "category": "item"
-  },
-  {
-    "name": "Bloodthirster",
-    "category": "item"
-  },
-  {
-    "name": "Blue Buff",
-    "category": "objective"
-  },
-  {
-    "name": "BNK FearX",
-    "category": "team"
-  },
-  {
-    "name": "Boots of Swiftness",
-    "category": "item"
   },
   {
     "name": "Brand",
@@ -240,292 +88,52 @@
     "category": "champion"
   },
   {
-    "name": "Canyon",
-    "category": "player"
-  },
-  {
-    "name": "Caps",
-    "category": "player"
-  },
-  {
     "name": "Cassiopeia",
     "category": "champion"
-  },
-  {
-    "name": "Celestial Opposition",
-    "category": "item"
-  },
-  {
-    "name": "Chainlaced Crushers",
-    "category": "item"
-  },
-  {
-    "name": "Chempunk Chainsword",
-    "category": "item"
-  },
-  {
-    "name": "Chemtech",
-    "category": "dragon"
   },
   {
     "name": "Cho'Gath",
     "category": "champion"
   },
   {
-    "name": "Chovy",
-    "category": "player"
-  },
-  {
-    "name": "Cleanse",
-    "category": "summoner-spell"
-  },
-  {
-    "name": "Cloak of Starry Night",
-    "category": "item"
-  },
-  {
-    "name": "Cloud",
-    "category": "dragon"
-  },
-  {
-    "name": "Cloud9",
-    "category": "team"
-  },
-  {
-    "name": "CoreJJ",
-    "category": "player"
-  },
-  {
     "name": "Corki",
     "category": "champion"
-  },
-  {
-    "name": "Cosmic Drive",
-    "category": "item"
-  },
-  {
-    "name": "Counter Logic Gaming",
-    "category": "team"
-  },
-  {
-    "name": "Crimson Lucidity",
-    "category": "item"
-  },
-  {
-    "name": "Crisp",
-    "category": "player"
-  },
-  {
-    "name": "Crown",
-    "category": "player"
-  },
-  {
-    "name": "Crown of the Shattered Queen",
-    "category": "item"
-  },
-  {
-    "name": "Cruelty",
-    "category": "item"
-  },
-  {
-    "name": "Cryptbloom",
-    "category": "item"
-  },
-  {
-    "name": "Cull",
-    "category": "item"
-  },
-  {
-    "name": "CuVee",
-    "category": "player"
-  },
-  {
-    "name": "DAMWON Gaming",
-    "category": "team"
-  },
-  {
-    "name": "DanDy",
-    "category": "player"
   },
   {
     "name": "Darius",
     "category": "champion"
   },
   {
-    "name": "Dawncore",
-    "category": "item"
-  },
-  {
-    "name": "Dead Man's Plate",
-    "category": "item"
-  },
-  {
-    "name": "Death's Dance",
-    "category": "item"
-  },
-  {
-    "name": "Deft",
-    "category": "team"
-  },
-  {
-    "name": "Demacia",
-    "category": "region"
-  },
-  {
-    "name": "Demon King's Crown",
-    "category": "item"
-  },
-  {
-    "name": "DetonatioN FocusMe",
-    "category": "team"
-  },
-  {
     "name": "Diana",
     "category": "champion"
-  },
-  {
-    "name": "DoinB",
-    "category": "player"
-  },
-  {
-    "name": "Doran's Blade",
-    "category": "item"
-  },
-  {
-    "name": "Doran's Bow",
-    "category": "item"
-  },
-  {
-    "name": "Doran's Helm",
-    "category": "item"
-  },
-  {
-    "name": "Doran's Ring",
-    "category": "item"
-  },
-  {
-    "name": "Doran's Shield",
-    "category": "item"
-  },
-  {
-    "name": "Doublelift",
-    "category": "player"
   },
   {
     "name": "Dr. Mundo",
     "category": "champion"
   },
   {
-    "name": "Dragon",
-    "category": "objective"
-  },
-  {
     "name": "Draven",
     "category": "champion"
-  },
-  {
-    "name": "Dream Maker",
-    "category": "item"
-  },
-  {
-    "name": "DRX",
-    "category": "team"
-  },
-  {
-    "name": "Duke",
-    "category": "player"
-  },
-  {
-    "name": "Dusk and Dawn",
-    "category": "item"
-  },
-  {
-    "name": "Echoes of Helia",
-    "category": "item"
-  },
-  {
-    "name": "Eclipse",
-    "category": "item"
-  },
-  {
-    "name": "Edge of Night",
-    "category": "item"
-  },
-  {
-    "name": "EDward Gaming",
-    "category": "team"
   },
   {
     "name": "Ekko",
     "category": "champion"
   },
   {
-    "name": "Elder",
-    "category": "dragon"
-  },
-  {
-    "name": "Elder Dragon",
-    "category": "objective"
-  },
-  {
     "name": "Elise",
     "category": "champion"
-  },
-  {
-    "name": "Elixir of Iron",
-    "category": "item"
-  },
-  {
-    "name": "Elixir of Sorcery",
-    "category": "item"
-  },
-  {
-    "name": "Elixir of Wrath",
-    "category": "item"
-  },
-  {
-    "name": "Elk",
-    "category": "player"
-  },
-  {
-    "name": "Endless Hunger",
-    "category": "item"
-  },
-  {
-    "name": "Essence Reaver",
-    "category": "item"
   },
   {
     "name": "Evelynn",
     "category": "champion"
   },
   {
-    "name": "Evil Geniuses",
-    "category": "team"
-  },
-  {
-    "name": "Exhaust",
-    "category": "summoner-spell"
-  },
-  {
-    "name": "Experimental Hexplate",
-    "category": "item"
-  },
-  {
     "name": "Ezreal",
     "category": "champion"
   },
   {
-    "name": "Faker",
-    "category": "player"
-  },
-  {
     "name": "Fiddlesticks",
     "category": "champion"
-  },
-  {
-    "name": "Fiendhunter Bolts",
-    "category": "item"
   },
   {
     "name": "Fiora",
@@ -536,64 +144,8 @@
     "category": "champion"
   },
   {
-    "name": "Flandre",
-    "category": "player"
-  },
-  {
-    "name": "Flash",
-    "category": "summoner-spell"
-  },
-  {
-    "name": "Flash Wolves",
-    "category": "team"
-  },
-  {
-    "name": "Flesheater",
-    "category": "item"
-  },
-  {
-    "name": "FlyQuest",
-    "category": "team"
-  },
-  {
-    "name": "Fnatic",
-    "category": "team"
-  },
-  {
-    "name": "Force of Nature",
-    "category": "item"
-  },
-  {
-    "name": "Freljord",
-    "category": "region"
-  },
-  {
-    "name": "Frozen Heart",
-    "category": "item"
-  },
-  {
-    "name": "FunPlus Phoenix",
-    "category": "team"
-  },
-  {
-    "name": "G2 Esports",
-    "category": "team"
-  },
-  {
-    "name": "GALA",
-    "category": "player"
-  },
-  {
     "name": "Galio",
     "category": "champion"
-  },
-  {
-    "name": "GAM Esports",
-    "category": "team"
-  },
-  {
-    "name": "Gambler's Blade",
-    "category": "item"
   },
   {
     "name": "Gangplank",
@@ -602,26 +154,6 @@
   {
     "name": "Garen",
     "category": "champion"
-  },
-  {
-    "name": "Gargoyle Stoneplate",
-    "category": "item"
-  },
-  {
-    "name": "Gen.G",
-    "category": "team"
-  },
-  {
-    "name": "Ghost",
-    "category": "summoner-spell"
-  },
-  {
-    "name": "GimGoon",
-    "category": "player"
-  },
-  {
-    "name": "Gluttonous Greaves",
-    "category": "item"
   },
   {
     "name": "Gnar",
@@ -636,56 +168,8 @@
     "category": "champion"
   },
   {
-    "name": "Guardian Angel",
-    "category": "item"
-  },
-  {
-    "name": "Guardian's Blade",
-    "category": "item"
-  },
-  {
-    "name": "Guardian's Hammer",
-    "category": "item"
-  },
-  {
-    "name": "Guardian's Horn",
-    "category": "item"
-  },
-  {
-    "name": "Guardian's Orb",
-    "category": "item"
-  },
-  {
-    "name": "Guinsoo's Rageblade",
-    "category": "item"
-  },
-  {
-    "name": "Gumayusi",
-    "category": "player"
-  },
-  {
-    "name": "Gunmetal Greaves",
-    "category": "item"
-  },
-  {
-    "name": "Gustwalker Hatchling",
-    "category": "item"
-  },
-  {
     "name": "Gwen",
     "category": "champion"
-  },
-  {
-    "name": "Hanwha Life Esports",
-    "category": "team"
-  },
-  {
-    "name": "Heal",
-    "category": "summoner-spell"
-  },
-  {
-    "name": "Heartsteel",
-    "category": "item"
   },
   {
     "name": "Hecarim",
@@ -696,96 +180,12 @@
     "category": "champion"
   },
   {
-    "name": "Hexoptics C44",
-    "category": "item"
-  },
-  {
-    "name": "Hextech",
-    "category": "dragon"
-  },
-  {
-    "name": "Hextech Gunblade",
-    "category": "item"
-  },
-  {
-    "name": "Hextech Rocketbelt",
-    "category": "item"
-  },
-  {
-    "name": "Hollow Radiance",
-    "category": "item"
-  },
-  {
-    "name": "Horizon Focus",
-    "category": "item"
-  },
-  {
-    "name": "Hubris",
-    "category": "item"
-  },
-  {
-    "name": "Hullbreaker",
-    "category": "item"
-  },
-  {
     "name": "Hwei",
     "category": "champion"
   },
   {
-    "name": "Iceborn Gauntlet",
-    "category": "item"
-  },
-  {
-    "name": "Ignite",
-    "category": "summoner-spell"
-  },
-  {
     "name": "Illaoi",
     "category": "champion"
-  },
-  {
-    "name": "Immortal Path",
-    "category": "item"
-  },
-  {
-    "name": "Immortal Shieldbow",
-    "category": "item"
-  },
-  {
-    "name": "Imp",
-    "category": "player"
-  },
-  {
-    "name": "Impact",
-    "category": "player"
-  },
-  {
-    "name": "Imperial Mandate",
-    "category": "item"
-  },
-  {
-    "name": "Infernal",
-    "category": "dragon"
-  },
-  {
-    "name": "Infinity Edge",
-    "category": "item"
-  },
-  {
-    "name": "Inhibitor",
-    "category": "objective"
-  },
-  {
-    "name": "Invictus Gaming",
-    "category": "team"
-  },
-  {
-    "name": "Ionia",
-    "category": "region"
-  },
-  {
-    "name": "Ionian Boots of Lucidity",
-    "category": "item"
   },
   {
     "name": "Irelia",
@@ -794,22 +194,6 @@
   {
     "name": "Ivern",
     "category": "champion"
-  },
-  {
-    "name": "Ixtal",
-    "category": "region"
-  },
-  {
-    "name": "JackeyLove",
-    "category": "player"
-  },
-  {
-    "name": "Jak'Sho, The Protean",
-    "category": "item"
-  },
-  {
-    "name": "Jankos",
-    "category": "player"
   },
   {
     "name": "Janna",
@@ -828,16 +212,8 @@
     "category": "champion"
   },
   {
-    "name": "JD Gaming",
-    "category": "team"
-  },
-  {
     "name": "Jhin",
     "category": "champion"
-  },
-  {
-    "name": "JieJie",
-    "category": "player"
   },
   {
     "name": "Jinx",
@@ -846,10 +222,6 @@
   {
     "name": "K'Sante",
     "category": "champion"
-  },
-  {
-    "name": "Kaenic Rookern",
-    "category": "item"
   },
   {
     "name": "Kai'Sa",
@@ -888,52 +260,20 @@
     "category": "champion"
   },
   {
-    "name": "Keria",
-    "category": "player"
-  },
-  {
     "name": "Kha'Zix",
     "category": "champion"
-  },
-  {
-    "name": "Khan",
-    "category": "player"
   },
   {
     "name": "Kindred",
     "category": "champion"
   },
   {
-    "name": "Kingen",
-    "category": "player"
-  },
-  {
     "name": "Kled",
     "category": "champion"
   },
   {
-    "name": "knight",
-    "category": "player"
-  },
-  {
-    "name": "Knight's Vow",
-    "category": "item"
-  },
-  {
     "name": "Kog'Maw",
     "category": "champion"
-  },
-  {
-    "name": "Kraken Slayer",
-    "category": "item"
-  },
-  {
-    "name": "KT Rolster",
-    "category": "team"
-  },
-  {
-    "name": "Kwangdong Freecs",
-    "category": "team"
   },
   {
     "name": "LeBlanc",
@@ -944,20 +284,8 @@
     "category": "champion"
   },
   {
-    "name": "Lehends",
-    "category": "player"
-  },
-  {
     "name": "Leona",
     "category": "champion"
-  },
-  {
-    "name": "Liandry's Torment",
-    "category": "item"
-  },
-  {
-    "name": "Lich Bane",
-    "category": "item"
   },
   {
     "name": "Lillia",
@@ -968,36 +296,12 @@
     "category": "champion"
   },
   {
-    "name": "LNG Esports",
-    "category": "team"
-  },
-  {
     "name": "Locke",
     "category": "champion"
   },
   {
-    "name": "Locket of the Iron Solari",
-    "category": "item"
-  },
-  {
-    "name": "Looper",
-    "category": "player"
-  },
-  {
-    "name": "Lord Dominik's Regards",
-    "category": "item"
-  },
-  {
-    "name": "LOUD",
-    "category": "team"
-  },
-  {
     "name": "Lucian",
     "category": "champion"
-  },
-  {
-    "name": "Luden's Echo",
-    "category": "item"
   },
   {
     "name": "Lulu",
@@ -1008,18 +312,6 @@
     "category": "champion"
   },
   {
-    "name": "LWX",
-    "category": "player"
-  },
-  {
-    "name": "MAD Lions",
-    "category": "team"
-  },
-  {
-    "name": "Malignance",
-    "category": "item"
-  },
-  {
     "name": "Malphite",
     "category": "champion"
   },
@@ -1028,100 +320,32 @@
     "category": "champion"
   },
   {
-    "name": "Manamune",
-    "category": "item"
-  },
-  {
     "name": "Maokai",
     "category": "champion"
-  },
-  {
-    "name": "MaRin",
-    "category": "player"
   },
   {
     "name": "Master Yi",
     "category": "champion"
   },
   {
-    "name": "Mata",
-    "category": "player"
-  },
-  {
-    "name": "Maw of Malmortius",
-    "category": "item"
-  },
-  {
-    "name": "Meiko",
-    "category": "player"
-  },
-  {
-    "name": "Mejai's Soulstealer",
-    "category": "item"
-  },
-  {
     "name": "Mel",
     "category": "champion"
-  },
-  {
-    "name": "Mercurial Scimitar",
-    "category": "item"
-  },
-  {
-    "name": "Mercury's Treads",
-    "category": "item"
-  },
-  {
-    "name": "Mikael's Blessing",
-    "category": "item"
-  },
-  {
-    "name": "Mikyx",
-    "category": "player"
   },
   {
     "name": "Milio",
     "category": "champion"
   },
   {
-    "name": "Ming",
-    "category": "player"
-  },
-  {
-    "name": "Misfits Gaming",
-    "category": "team"
-  },
-  {
     "name": "Miss Fortune",
     "category": "champion"
-  },
-  {
-    "name": "Moonstone Renewer",
-    "category": "item"
   },
   {
     "name": "Mordekaiser",
     "category": "champion"
   },
   {
-    "name": "Morellonomicon",
-    "category": "item"
-  },
-  {
     "name": "Morgana",
     "category": "champion"
-  },
-  {
-    "name": "Mortal Reminder",
-    "category": "item"
-  },
-  {
-    "name": "Mosstomper Seedling",
-    "category": "item"
-  },
-  {
-    "name": "Mountain",
-    "category": "dragon"
   },
   {
     "name": "Naafiri",
@@ -1132,10 +356,6 @@
     "category": "champion"
   },
   {
-    "name": "Nashor's Tooth",
-    "category": "item"
-  },
-  {
     "name": "Nasus",
     "category": "champion"
   },
@@ -1144,16 +364,8 @@
     "category": "champion"
   },
   {
-    "name": "Navori Flickerblade",
-    "category": "item"
-  },
-  {
     "name": "Neeko",
     "category": "champion"
-  },
-  {
-    "name": "Nexus",
-    "category": "objective"
   },
   {
     "name": "Nidalee",
@@ -1164,52 +376,16 @@
     "category": "champion"
   },
   {
-    "name": "Ning",
-    "category": "player"
-  },
-  {
     "name": "Nocturne",
     "category": "champion"
-  },
-  {
-    "name": "Nongshim RedForce",
-    "category": "team"
-  },
-  {
-    "name": "Noxus",
-    "category": "region"
-  },
-  {
-    "name": "Nuguri",
-    "category": "player"
   },
   {
     "name": "Nunu & Willump",
     "category": "champion"
   },
   {
-    "name": "Ocean",
-    "category": "dragon"
-  },
-  {
-    "name": "Oh My God",
-    "category": "team"
-  },
-  {
-    "name": "OKSavingsBank BRION",
-    "category": "team"
-  },
-  {
     "name": "Olaf",
     "category": "champion"
-  },
-  {
-    "name": "ON",
-    "category": "player"
-  },
-  {
-    "name": "Oner",
-    "category": "player"
   },
   {
     "name": "Orianna",
@@ -1220,72 +396,16 @@
     "category": "champion"
   },
   {
-    "name": "Overlord's Bloodmail",
-    "category": "item"
-  },
-  {
-    "name": "paiN Gaming",
-    "category": "team"
-  },
-  {
     "name": "Pantheon",
     "category": "champion"
-  },
-  {
-    "name": "PawN",
-    "category": "player"
-  },
-  {
-    "name": "Perkz",
-    "category": "player"
-  },
-  {
-    "name": "Peyz",
-    "category": "player"
-  },
-  {
-    "name": "Phantom Dancer",
-    "category": "item"
-  },
-  {
-    "name": "Piglet",
-    "category": "player"
-  },
-  {
-    "name": "Piltover",
-    "category": "region"
-  },
-  {
-    "name": "Plated Steelcaps",
-    "category": "item"
-  },
-  {
-    "name": "PoohManDu",
-    "category": "player"
   },
   {
     "name": "Poppy",
     "category": "champion"
   },
   {
-    "name": "Profane Hydra",
-    "category": "item"
-  },
-  {
-    "name": "Protoplasm Harness",
-    "category": "item"
-  },
-  {
-    "name": "PSG Talon",
-    "category": "team"
-  },
-  {
     "name": "Pyke",
     "category": "champion"
-  },
-  {
-    "name": "Pyosik",
-    "category": "player"
   },
   {
     "name": "Qiyana",
@@ -1296,10 +416,6 @@
     "category": "champion"
   },
   {
-    "name": "Rabadon's Deathcap",
-    "category": "item"
-  },
-  {
     "name": "Rakan",
     "category": "champion"
   },
@@ -1308,32 +424,8 @@
     "category": "champion"
   },
   {
-    "name": "Randuin's Omen",
-    "category": "item"
-  },
-  {
-    "name": "Rapid Firecannon",
-    "category": "item"
-  },
-  {
-    "name": "Ravenous Hydra",
-    "category": "item"
-  },
-  {
-    "name": "Red Buff",
-    "category": "objective"
-  },
-  {
-    "name": "Redemption",
-    "category": "item"
-  },
-  {
     "name": "Rek'Sai",
     "category": "champion"
-  },
-  {
-    "name": "Rekkles",
-    "category": "player"
   },
   {
     "name": "Rell",
@@ -1352,52 +444,12 @@
     "category": "champion"
   },
   {
-    "name": "Rift Herald",
-    "category": "objective"
-  },
-  {
-    "name": "Riftmaker",
-    "category": "item"
-  },
-  {
     "name": "Riven",
     "category": "champion"
   },
   {
-    "name": "Rod of Ages",
-    "category": "item"
-  },
-  {
-    "name": "Rogue",
-    "category": "team"
-  },
-  {
-    "name": "Rookie",
-    "category": "player"
-  },
-  {
-    "name": "Royal Never Give Up",
-    "category": "team"
-  },
-  {
-    "name": "Ruler",
-    "category": "player"
-  },
-  {
     "name": "Rumble",
     "category": "champion"
-  },
-  {
-    "name": "Runaan's Hurricane",
-    "category": "item"
-  },
-  {
-    "name": "Runeterra",
-    "category": "region"
-  },
-  {
-    "name": "Rylai's Crystal Scepter",
-    "category": "item"
   },
   {
     "name": "Ryze",
@@ -1406,22 +458,6 @@
   {
     "name": "Samira",
     "category": "champion"
-  },
-  {
-    "name": "Samsung Galaxy",
-    "category": "team"
-  },
-  {
-    "name": "Scorchclaw Pup",
-    "category": "item"
-  },
-  {
-    "name": "Scout",
-    "category": "player"
-  },
-  {
-    "name": "Scuttle Crab",
-    "category": "objective"
   },
   {
     "name": "Sejuani",
@@ -1436,14 +472,6 @@
     "category": "champion"
   },
   {
-    "name": "Serpent's Fang",
-    "category": "item"
-  },
-  {
-    "name": "Serylda's Grudge",
-    "category": "item"
-  },
-  {
     "name": "Sett",
     "category": "champion"
   },
@@ -1452,32 +480,8 @@
     "category": "champion"
   },
   {
-    "name": "Shadow Isles",
-    "category": "region"
-  },
-  {
-    "name": "Shadowflame",
-    "category": "item"
-  },
-  {
     "name": "Shen",
     "category": "champion"
-  },
-  {
-    "name": "Shield of Molten Stone",
-    "category": "item"
-  },
-  {
-    "name": "ShowMaker",
-    "category": "player"
-  },
-  {
-    "name": "Shurelya's Battlesong",
-    "category": "item"
-  },
-  {
-    "name": "Shurima",
-    "category": "region"
   },
   {
     "name": "Shyvana",
@@ -1496,36 +500,12 @@
     "category": "champion"
   },
   {
-    "name": "SK Gaming",
-    "category": "team"
-  },
-  {
     "name": "Skarner",
     "category": "champion"
   },
   {
-    "name": "Smite",
-    "category": "summoner-spell"
-  },
-  {
     "name": "Smolder",
     "category": "champion"
-  },
-  {
-    "name": "Sneaky",
-    "category": "player"
-  },
-  {
-    "name": "Snowball",
-    "category": "summoner-spell"
-  },
-  {
-    "name": "sOAZ",
-    "category": "player"
-  },
-  {
-    "name": "Solstice Sleigh",
-    "category": "item"
   },
   {
     "name": "Sona",
@@ -1536,11 +516,903 @@
     "category": "champion"
   },
   {
+    "name": "Swain",
+    "category": "champion"
+  },
+  {
+    "name": "Sylas",
+    "category": "champion"
+  },
+  {
+    "name": "Syndra",
+    "category": "champion"
+  },
+  {
+    "name": "Tahm Kench",
+    "category": "champion"
+  },
+  {
+    "name": "Taliyah",
+    "category": "champion"
+  },
+  {
+    "name": "Talon",
+    "category": "champion"
+  },
+  {
+    "name": "Taric",
+    "category": "champion"
+  },
+  {
+    "name": "Teemo",
+    "category": "champion"
+  },
+  {
+    "name": "Thresh",
+    "category": "champion"
+  },
+  {
+    "name": "Tristana",
+    "category": "champion"
+  },
+  {
+    "name": "Trundle",
+    "category": "champion"
+  },
+  {
+    "name": "Tryndamere",
+    "category": "champion"
+  },
+  {
+    "name": "Twisted Fate",
+    "category": "champion"
+  },
+  {
+    "name": "Twitch",
+    "category": "champion"
+  },
+  {
+    "name": "Udyr",
+    "category": "champion"
+  },
+  {
+    "name": "Urgot",
+    "category": "champion"
+  },
+  {
+    "name": "Varus",
+    "category": "champion"
+  },
+  {
+    "name": "Vayne",
+    "category": "champion"
+  },
+  {
+    "name": "Veigar",
+    "category": "champion"
+  },
+  {
+    "name": "Vel'Koz",
+    "category": "champion"
+  },
+  {
+    "name": "Vex",
+    "category": "champion"
+  },
+  {
+    "name": "Vi",
+    "category": "champion"
+  },
+  {
+    "name": "Viego",
+    "category": "champion"
+  },
+  {
+    "name": "Viktor",
+    "category": "champion"
+  },
+  {
+    "name": "Vladimir",
+    "category": "champion"
+  },
+  {
+    "name": "Volibear",
+    "category": "champion"
+  },
+  {
+    "name": "Warwick",
+    "category": "champion"
+  },
+  {
+    "name": "Wukong",
+    "category": "champion"
+  },
+  {
+    "name": "Xayah",
+    "category": "champion"
+  },
+  {
+    "name": "Xerath",
+    "category": "champion"
+  },
+  {
+    "name": "Xin Zhao",
+    "category": "champion"
+  },
+  {
+    "name": "Yasuo",
+    "category": "champion"
+  },
+  {
+    "name": "Yone",
+    "category": "champion"
+  },
+  {
+    "name": "Yorick",
+    "category": "champion"
+  },
+  {
+    "name": "Yunara",
+    "category": "champion"
+  },
+  {
+    "name": "Yuumi",
+    "category": "champion"
+  },
+  {
+    "name": "Zaahen",
+    "category": "champion"
+  },
+  {
+    "name": "Zac",
+    "category": "champion"
+  },
+  {
+    "name": "Zed",
+    "category": "champion"
+  },
+  {
+    "name": "Zeri",
+    "category": "champion"
+  },
+  {
+    "name": "Ziggs",
+    "category": "champion"
+  },
+  {
+    "name": "Zilean",
+    "category": "champion"
+  },
+  {
+    "name": "Zoe",
+    "category": "champion"
+  },
+  {
+    "name": "Zyra",
+    "category": "champion"
+  },
+  {
+    "name": "Abyssal Mask",
+    "category": "item"
+  },
+  {
+    "name": "Actualizer",
+    "category": "item"
+  },
+  {
+    "name": "Aegis of the Legion",
+    "category": "item"
+  },
+  {
+    "name": "Aether Wisp",
+    "category": "item"
+  },
+  {
+    "name": "Amplifying Tome",
+    "category": "item"
+  },
+  {
+    "name": "Archangel's Staff",
+    "category": "item"
+  },
+  {
+    "name": "Ardent Censer",
+    "category": "item"
+  },
+  {
+    "name": "Armored Advance",
+    "category": "item"
+  },
+  {
+    "name": "Atma's Reckoning",
+    "category": "item"
+  },
+  {
+    "name": "Axiom Arc",
+    "category": "item"
+  },
+  {
+    "name": "B. F. Sword",
+    "category": "item"
+  },
+  {
+    "name": "Bami's Cinder",
+    "category": "item"
+  },
+  {
+    "name": "Bandleglass Mirror",
+    "category": "item"
+  },
+  {
+    "name": "Bandlepipes",
+    "category": "item"
+  },
+  {
+    "name": "Banshee's Veil",
+    "category": "item"
+  },
+  {
+    "name": "Bastionbreaker",
+    "category": "item"
+  },
+  {
+    "name": "Berserker's Greaves",
+    "category": "item"
+  },
+  {
+    "name": "Black Cleaver",
+    "category": "item"
+  },
+  {
+    "name": "Blackfire Torch",
+    "category": "item"
+  },
+  {
+    "name": "Blade of The Ruined King",
+    "category": "item"
+  },
+  {
+    "name": "Blasting Wand",
+    "category": "item"
+  },
+  {
+    "name": "Blighting Jewel",
+    "category": "item"
+  },
+  {
+    "name": "Bloodletter's Curse",
+    "category": "item"
+  },
+  {
+    "name": "Bloodsong",
+    "category": "item"
+  },
+  {
+    "name": "Bloodthirster",
+    "category": "item"
+  },
+  {
+    "name": "Boots",
+    "category": "item"
+  },
+  {
+    "name": "Boots of Swiftness",
+    "category": "item"
+  },
+  {
+    "name": "Bramble Vest",
+    "category": "item"
+  },
+  {
+    "name": "Catalyst of Aeons",
+    "category": "item"
+  },
+  {
+    "name": "Caulfield's Warhammer",
+    "category": "item"
+  },
+  {
+    "name": "Celestial Opposition",
+    "category": "item"
+  },
+  {
+    "name": "Chain Vest",
+    "category": "item"
+  },
+  {
+    "name": "Chainlaced Crushers",
+    "category": "item"
+  },
+  {
+    "name": "Chalice of Blessing",
+    "category": "item"
+  },
+  {
+    "name": "Chempunk Chainsword",
+    "category": "item"
+  },
+  {
+    "name": "Cloak of Agility",
+    "category": "item"
+  },
+  {
+    "name": "Cloak of Starry Night",
+    "category": "item"
+  },
+  {
+    "name": "Cloth Armor",
+    "category": "item"
+  },
+  {
+    "name": "Control Ward",
+    "category": "item"
+  },
+  {
+    "name": "Cosmic Drive",
+    "category": "item"
+  },
+  {
+    "name": "Crimson Lucidity",
+    "category": "item"
+  },
+  {
+    "name": "Crown of the Shattered Queen",
+    "category": "item"
+  },
+  {
+    "name": "Cruelty",
+    "category": "item"
+  },
+  {
+    "name": "Cryptbloom",
+    "category": "item"
+  },
+  {
+    "name": "Crystalline Bracer",
+    "category": "item"
+  },
+  {
+    "name": "Cull",
+    "category": "item"
+  },
+  {
+    "name": "Dagger",
+    "category": "item"
+  },
+  {
+    "name": "Dark Seal",
+    "category": "item"
+  },
+  {
+    "name": "Dawncore",
+    "category": "item"
+  },
+  {
+    "name": "Dead Man's Plate",
+    "category": "item"
+  },
+  {
+    "name": "Death's Dance",
+    "category": "item"
+  },
+  {
+    "name": "Demon King's Crown",
+    "category": "item"
+  },
+  {
+    "name": "Diadem of Songs",
+    "category": "item"
+  },
+  {
+    "name": "Doran's Blade",
+    "category": "item"
+  },
+  {
+    "name": "Doran's Bow",
+    "category": "item"
+  },
+  {
+    "name": "Doran's Helm",
+    "category": "item"
+  },
+  {
+    "name": "Doran's Ring",
+    "category": "item"
+  },
+  {
+    "name": "Doran's Shield",
+    "category": "item"
+  },
+  {
+    "name": "Dream Maker",
+    "category": "item"
+  },
+  {
+    "name": "Dusk and Dawn",
+    "category": "item"
+  },
+  {
+    "name": "Echoes of Helia",
+    "category": "item"
+  },
+  {
+    "name": "Eclipse",
+    "category": "item"
+  },
+  {
+    "name": "Edge of Night",
+    "category": "item"
+  },
+  {
+    "name": "Elixir of Iron",
+    "category": "item"
+  },
+  {
+    "name": "Elixir of Sorcery",
+    "category": "item"
+  },
+  {
+    "name": "Elixir of Wrath",
+    "category": "item"
+  },
+  {
+    "name": "Endless Hunger",
+    "category": "item"
+  },
+  {
+    "name": "Essence Reaver",
+    "category": "item"
+  },
+  {
+    "name": "Executioner's Calling",
+    "category": "item"
+  },
+  {
+    "name": "Experimental Hexplate",
+    "category": "item"
+  },
+  {
+    "name": "Fated Ashes",
+    "category": "item"
+  },
+  {
+    "name": "Fiendhunter Bolts",
+    "category": "item"
+  },
+  {
+    "name": "Fiendish Codex",
+    "category": "item"
+  },
+  {
+    "name": "Fimbulwinter",
+    "category": "item"
+  },
+  {
+    "name": "Flesheater",
+    "category": "item"
+  },
+  {
+    "name": "Forbidden Idol",
+    "category": "item"
+  },
+  {
+    "name": "Force of Nature",
+    "category": "item"
+  },
+  {
+    "name": "Frozen Heart",
+    "category": "item"
+  },
+  {
+    "name": "Gambler's Blade",
+    "category": "item"
+  },
+  {
+    "name": "Gargoyle Stoneplate",
+    "category": "item"
+  },
+  {
+    "name": "Giant's Belt",
+    "category": "item"
+  },
+  {
+    "name": "Glacial Buckler",
+    "category": "item"
+  },
+  {
+    "name": "Gluttonous Greaves",
+    "category": "item"
+  },
+  {
+    "name": "Guardian Angel",
+    "category": "item"
+  },
+  {
+    "name": "Guardian's Blade",
+    "category": "item"
+  },
+  {
+    "name": "Guardian's Hammer",
+    "category": "item"
+  },
+  {
+    "name": "Guardian's Horn",
+    "category": "item"
+  },
+  {
+    "name": "Guardian's Orb",
+    "category": "item"
+  },
+  {
+    "name": "Guinsoo's Rageblade",
+    "category": "item"
+  },
+  {
+    "name": "Gunmetal Greaves",
+    "category": "item"
+  },
+  {
+    "name": "Gustwalker Hatchling",
+    "category": "item"
+  },
+  {
+    "name": "Haunting Guise",
+    "category": "item"
+  },
+  {
+    "name": "Health Potion",
+    "category": "item"
+  },
+  {
+    "name": "Hearthbound Axe",
+    "category": "item"
+  },
+  {
+    "name": "Heartsteel",
+    "category": "item"
+  },
+  {
+    "name": "Hexdrinker",
+    "category": "item"
+  },
+  {
+    "name": "Hexoptics C44",
+    "category": "item"
+  },
+  {
+    "name": "Hextech Alternator",
+    "category": "item"
+  },
+  {
+    "name": "Hextech Gunblade",
+    "category": "item"
+  },
+  {
+    "name": "Hextech Rocketbelt",
+    "category": "item"
+  },
+  {
+    "name": "Hollow Radiance",
+    "category": "item"
+  },
+  {
+    "name": "Horizon Focus",
+    "category": "item"
+  },
+  {
+    "name": "Hubris",
+    "category": "item"
+  },
+  {
+    "name": "Hullbreaker",
+    "category": "item"
+  },
+  {
+    "name": "Iceborn Gauntlet",
+    "category": "item"
+  },
+  {
+    "name": "Immortal Path",
+    "category": "item"
+  },
+  {
+    "name": "Immortal Shieldbow",
+    "category": "item"
+  },
+  {
+    "name": "Imperial Mandate",
+    "category": "item"
+  },
+  {
+    "name": "Infinity Edge",
+    "category": "item"
+  },
+  {
+    "name": "Ionian Boots of Lucidity",
+    "category": "item"
+  },
+  {
+    "name": "Jak'Sho, The Protean",
+    "category": "item"
+  },
+  {
+    "name": "Kaenic Rookern",
+    "category": "item"
+  },
+  {
+    "name": "Kindlegem",
+    "category": "item"
+  },
+  {
+    "name": "Knight's Vow",
+    "category": "item"
+  },
+  {
+    "name": "Kraken Slayer",
+    "category": "item"
+  },
+  {
+    "name": "Last Whisper",
+    "category": "item"
+  },
+  {
+    "name": "Liandry's Torment",
+    "category": "item"
+  },
+  {
+    "name": "Lich Bane",
+    "category": "item"
+  },
+  {
+    "name": "Locket of the Iron Solari",
+    "category": "item"
+  },
+  {
+    "name": "Long Sword",
+    "category": "item"
+  },
+  {
+    "name": "Lord Dominik's Regards",
+    "category": "item"
+  },
+  {
+    "name": "Lost Chapter",
+    "category": "item"
+  },
+  {
+    "name": "Luden's Echo",
+    "category": "item"
+  },
+  {
+    "name": "Malignance",
+    "category": "item"
+  },
+  {
+    "name": "Manamune",
+    "category": "item"
+  },
+  {
+    "name": "Maw of Malmortius",
+    "category": "item"
+  },
+  {
+    "name": "Mejai's Soulstealer",
+    "category": "item"
+  },
+  {
+    "name": "Mercurial Scimitar",
+    "category": "item"
+  },
+  {
+    "name": "Mercury's Treads",
+    "category": "item"
+  },
+  {
+    "name": "Mikael's Blessing",
+    "category": "item"
+  },
+  {
+    "name": "Moonstone Renewer",
+    "category": "item"
+  },
+  {
+    "name": "Morellonomicon",
+    "category": "item"
+  },
+  {
+    "name": "Mortal Reminder",
+    "category": "item"
+  },
+  {
+    "name": "Mosstomper Seedling",
+    "category": "item"
+  },
+  {
+    "name": "Muramana",
+    "category": "item"
+  },
+  {
+    "name": "Nashor's Tooth",
+    "category": "item"
+  },
+  {
+    "name": "Navori Flickerblade",
+    "category": "item"
+  },
+  {
+    "name": "Needlessly Large Rod",
+    "category": "item"
+  },
+  {
+    "name": "Negatron Cloak",
+    "category": "item"
+  },
+  {
+    "name": "Noonquiver",
+    "category": "item"
+  },
+  {
+    "name": "Null-Magic Mantle",
+    "category": "item"
+  },
+  {
+    "name": "Oblivion Orb",
+    "category": "item"
+  },
+  {
+    "name": "Opportunity",
+    "category": "item"
+  },
+  {
+    "name": "Overlord's Bloodmail",
+    "category": "item"
+  },
+  {
+    "name": "Phage",
+    "category": "item"
+  },
+  {
+    "name": "Phantom Dancer",
+    "category": "item"
+  },
+  {
+    "name": "Pickaxe",
+    "category": "item"
+  },
+  {
+    "name": "Plated Steelcaps",
+    "category": "item"
+  },
+  {
+    "name": "Profane Hydra",
+    "category": "item"
+  },
+  {
+    "name": "Protoplasm Harness",
+    "category": "item"
+  },
+  {
+    "name": "Quicksilver Sash",
+    "category": "item"
+  },
+  {
+    "name": "Rabadon's Deathcap",
+    "category": "item"
+  },
+  {
+    "name": "Randuin's Omen",
+    "category": "item"
+  },
+  {
+    "name": "Rapid Firecannon",
+    "category": "item"
+  },
+  {
+    "name": "Ravenous Hydra",
+    "category": "item"
+  },
+  {
+    "name": "Rectrix",
+    "category": "item"
+  },
+  {
+    "name": "Recurve Bow",
+    "category": "item"
+  },
+  {
+    "name": "Redemption",
+    "category": "item"
+  },
+  {
+    "name": "Refillable Potion",
+    "category": "item"
+  },
+  {
+    "name": "Rejuvenation Bead",
+    "category": "item"
+  },
+  {
+    "name": "Riftmaker",
+    "category": "item"
+  },
+  {
+    "name": "Rod of Ages",
+    "category": "item"
+  },
+  {
+    "name": "Ruby Crystal",
+    "category": "item"
+  },
+  {
+    "name": "Runaan's Hurricane",
+    "category": "item"
+  },
+  {
+    "name": "Rylai's Crystal Scepter",
+    "category": "item"
+  },
+  {
+    "name": "Sapphire Crystal",
+    "category": "item"
+  },
+  {
+    "name": "Scorchclaw Pup",
+    "category": "item"
+  },
+  {
+    "name": "Scout's Slingshot",
+    "category": "item"
+  },
+  {
+    "name": "Seeker's Armguard",
+    "category": "item"
+  },
+  {
+    "name": "Seraph's Embrace",
+    "category": "item"
+  },
+  {
+    "name": "Serpent's Fang",
+    "category": "item"
+  },
+  {
+    "name": "Serrated Dirk",
+    "category": "item"
+  },
+  {
+    "name": "Serylda's Grudge",
+    "category": "item"
+  },
+  {
+    "name": "Shadowflame",
+    "category": "item"
+  },
+  {
+    "name": "Sheen",
+    "category": "item"
+  },
+  {
+    "name": "Shield of Molten Stone",
+    "category": "item"
+  },
+  {
+    "name": "Shurelya's Battlesong",
+    "category": "item"
+  },
+  {
+    "name": "Solstice Sleigh",
+    "category": "item"
+  },
+  {
     "name": "Sorcerer's Shoes",
     "category": "item"
   },
   {
     "name": "Spear of Shojin",
+    "category": "item"
+  },
+  {
+    "name": "Spectre's Cowl",
     "category": "item"
   },
   {
@@ -1557,6 +1429,10 @@
   },
   {
     "name": "Statikk Shiv",
+    "category": "item"
+  },
+  {
+    "name": "Steel Sigil",
     "category": "item"
   },
   {
@@ -1584,14 +1460,6 @@
     "category": "item"
   },
   {
-    "name": "Suning",
-    "category": "team"
-  },
-  {
-    "name": "Swain",
-    "category": "champion"
-  },
-  {
     "name": "Swiftmarch",
     "category": "item"
   },
@@ -1604,71 +1472,19 @@
     "category": "item"
   },
   {
-    "name": "Sylas",
-    "category": "champion"
+    "name": "Symbiotic Soles",
+    "category": "item"
   },
   {
-    "name": "Syndra",
-    "category": "champion"
-  },
-  {
-    "name": "T1",
-    "category": "team"
-  },
-  {
-    "name": "Tahm Kench",
-    "category": "champion"
-  },
-  {
-    "name": "Taipei Assassins",
-    "category": "team"
-  },
-  {
-    "name": "Taliyah",
-    "category": "champion"
-  },
-  {
-    "name": "Talon",
-    "category": "champion"
-  },
-  {
-    "name": "Targon",
-    "category": "region"
-  },
-  {
-    "name": "Taric",
-    "category": "champion"
-  },
-  {
-    "name": "Team BDS",
-    "category": "team"
-  },
-  {
-    "name": "Team Dignitas",
-    "category": "team"
-  },
-  {
-    "name": "Team Liquid",
-    "category": "team"
-  },
-  {
-    "name": "Team Vitality",
-    "category": "team"
-  },
-  {
-    "name": "Team WE",
-    "category": "team"
-  },
-  {
-    "name": "Teemo",
-    "category": "champion"
-  },
-  {
-    "name": "Teleport",
-    "category": "summoner-spell"
+    "name": "Tear of the Goddess",
+    "category": "item"
   },
   {
     "name": "Terminus",
+    "category": "item"
+  },
+  {
+    "name": "The Brutalizer",
     "category": "item"
   },
   {
@@ -1676,68 +1492,28 @@
     "category": "item"
   },
   {
-    "name": "TheShy",
-    "category": "player"
-  },
-  {
     "name": "Thornmail",
     "category": "item"
   },
   {
-    "name": "Thresh",
-    "category": "champion"
-  },
-  {
-    "name": "Tian",
-    "category": "player"
+    "name": "Tiamat",
+    "category": "item"
   },
   {
     "name": "Titanic Hydra",
     "category": "item"
   },
   {
-    "name": "Top Esports",
-    "category": "team"
-  },
-  {
-    "name": "Toyz",
-    "category": "player"
+    "name": "Trailblazer",
+    "category": "item"
   },
   {
     "name": "Trinity Force",
     "category": "item"
   },
   {
-    "name": "Tristana",
-    "category": "champion"
-  },
-  {
-    "name": "Trundle",
-    "category": "champion"
-  },
-  {
-    "name": "Tryndamere",
-    "category": "champion"
-  },
-  {
-    "name": "TSM",
-    "category": "team"
-  },
-  {
-    "name": "Turret",
-    "category": "objective"
-  },
-  {
-    "name": "Twisted Fate",
-    "category": "champion"
-  },
-  {
-    "name": "Twitch",
-    "category": "champion"
-  },
-  {
-    "name": "Udyr",
-    "category": "champion"
+    "name": "Tunneler",
+    "category": "item"
   },
   {
     "name": "Umbral Glaive",
@@ -1748,75 +1524,27 @@
     "category": "item"
   },
   {
-    "name": "Urgot",
-    "category": "champion"
-  },
-  {
-    "name": "Uzi",
-    "category": "player"
-  },
-  {
-    "name": "Varus",
-    "category": "champion"
-  },
-  {
-    "name": "Vayne",
-    "category": "champion"
-  },
-  {
-    "name": "Veigar",
-    "category": "champion"
+    "name": "Vampiric Scepter",
+    "category": "item"
   },
   {
     "name": "Veigar's Talisman of Ascension",
     "category": "item"
   },
   {
-    "name": "Vel'Koz",
-    "category": "champion"
-  },
-  {
-    "name": "Vex",
-    "category": "champion"
-  },
-  {
-    "name": "Vi",
-    "category": "champion"
-  },
-  {
-    "name": "Viego",
-    "category": "champion"
-  },
-  {
-    "name": "Viktor",
-    "category": "champion"
-  },
-  {
-    "name": "Viper",
-    "category": "player"
-  },
-  {
-    "name": "Vladimir",
-    "category": "champion"
-  },
-  {
-    "name": "Void",
-    "category": "region"
+    "name": "Verdant Barrier",
+    "category": "item"
   },
   {
     "name": "Void Staff",
     "category": "item"
   },
   {
-    "name": "Voidgrubs",
-    "category": "objective"
-  },
-  {
-    "name": "Volibear",
-    "category": "champion"
-  },
-  {
     "name": "Voltaic Cyclosword",
+    "category": "item"
+  },
+  {
+    "name": "Warden's Mail",
     "category": "item"
   },
   {
@@ -1824,16 +1552,12 @@
     "category": "item"
   },
   {
-    "name": "Warwick",
-    "category": "champion"
+    "name": "Whispering Circlet",
+    "category": "item"
   },
   {
-    "name": "Wei",
-    "category": "player"
-  },
-  {
-    "name": "Weibo Gaming",
-    "category": "team"
+    "name": "Winged Moonplate",
+    "category": "item"
   },
   {
     "name": "Winter's Approach",
@@ -1844,60 +1568,8 @@
     "category": "item"
   },
   {
-    "name": "Wolf",
-    "category": "player"
-  },
-  {
     "name": "World Atlas",
     "category": "item"
-  },
-  {
-    "name": "Wukong",
-    "category": "champion"
-  },
-  {
-    "name": "Wunder",
-    "category": "player"
-  },
-  {
-    "name": "Xayah",
-    "category": "champion"
-  },
-  {
-    "name": "Xerath",
-    "category": "champion"
-  },
-  {
-    "name": "Xiaohu",
-    "category": "player"
-  },
-  {
-    "name": "Xin Zhao",
-    "category": "champion"
-  },
-  {
-    "name": "xPeke",
-    "category": "player"
-  },
-  {
-    "name": "Yagao",
-    "category": "player"
-  },
-  {
-    "name": "Yasuo",
-    "category": "champion"
-  },
-  {
-    "name": "Yellowstar",
-    "category": "player"
-  },
-  {
-    "name": "Yone",
-    "category": "champion"
-  },
-  {
-    "name": "Yorick",
-    "category": "champion"
   },
   {
     "name": "Youmuu's Ghostblade",
@@ -1908,36 +1580,12 @@
     "category": "item"
   },
   {
-    "name": "Yunara",
-    "category": "champion"
-  },
-  {
-    "name": "Yuumi",
-    "category": "champion"
-  },
-  {
-    "name": "Zaahen",
-    "category": "champion"
-  },
-  {
-    "name": "Zac",
-    "category": "champion"
-  },
-  {
-    "name": "Zaun",
-    "category": "region"
-  },
-  {
     "name": "Zaz'Zak's Realmspike",
     "category": "item"
   },
   {
-    "name": "Zed",
-    "category": "champion"
-  },
-  {
-    "name": "Zeka",
-    "category": "player"
+    "name": "Zeal",
+    "category": "item"
   },
   {
     "name": "Zeke's Convergence",
@@ -1948,35 +1596,899 @@
     "category": "item"
   },
   {
-    "name": "Zeri",
-    "category": "champion"
+    "name": "Zhonya's Hourglass",
+    "category": "item"
+  },
+  {
+    "name": "Faerie Charm",
+    "category": "item"
+  },
+  {
+    "name": "Glowing Mote",
+    "category": "item"
+  },
+  {
+    "name": "Runic Compass",
+    "category": "item"
+  },
+  {
+    "name": "Bounty of Worlds",
+    "category": "item"
+  },
+  {
+    "name": "Watchful Wardstone",
+    "category": "item"
+  },
+  {
+    "name": "Vigilant Wardstone",
+    "category": "item"
+  },
+  {
+    "name": "T1",
+    "category": "team"
+  },
+  {
+    "name": "Gen.G",
+    "category": "team"
+  },
+  {
+    "name": "DRX",
+    "category": "team"
+  },
+  {
+    "name": "DAMWON Gaming",
+    "category": "team"
+  },
+  {
+    "name": "KT Rolster",
+    "category": "team"
+  },
+  {
+    "name": "Hanwha Life Esports",
+    "category": "team"
+  },
+  {
+    "name": "Nongshim RedForce",
+    "category": "team"
+  },
+  {
+    "name": "Kwangdong Freecs",
+    "category": "team"
+  },
+  {
+    "name": "BNK FearX",
+    "category": "team"
+  },
+  {
+    "name": "OKSavingsBank BRION",
+    "category": "team"
+  },
+  {
+    "name": "EDward Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Royal Never Give Up",
+    "category": "team"
+  },
+  {
+    "name": "Invictus Gaming",
+    "category": "team"
+  },
+  {
+    "name": "FunPlus Phoenix",
+    "category": "team"
+  },
+  {
+    "name": "JD Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Bilibili Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Weibo Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Top Esports",
+    "category": "team"
+  },
+  {
+    "name": "LNG Esports",
+    "category": "team"
+  },
+  {
+    "name": "Oh My God",
+    "category": "team"
+  },
+  {
+    "name": "Suning",
+    "category": "team"
+  },
+  {
+    "name": "Team WE",
+    "category": "team"
+  },
+  {
+    "name": "Rare Atom",
+    "category": "team"
+  },
+  {
+    "name": "Fnatic",
+    "category": "team"
+  },
+  {
+    "name": "G2 Esports",
+    "category": "team"
+  },
+  {
+    "name": "MAD Lions",
+    "category": "team"
+  },
+  {
+    "name": "Rogue",
+    "category": "team"
+  },
+  {
+    "name": "Team Vitality",
+    "category": "team"
+  },
+  {
+    "name": "Misfits Gaming",
+    "category": "team"
+  },
+  {
+    "name": "SK Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Team BDS",
+    "category": "team"
+  },
+  {
+    "name": "Shifters",
+    "category": "team"
+  },
+  {
+    "name": "Ninjas in Pyjamas",
+    "category": "team"
+  },
+  {
+    "name": "Unicorns of Love",
+    "category": "team"
+  },
+  {
+    "name": "Karmine Corp",
+    "category": "team"
+  },
+  {
+    "name": "Movistar KOI",
+    "category": "team"
+  },
+  {
+    "name": "Team Heretics",
+    "category": "team"
+  },
+  {
+    "name": "GIANTX",
+    "category": "team"
+  },
+  {
+    "name": "Origen",
+    "category": "team"
+  },
+  {
+    "name": "Splyce",
+    "category": "team"
+  },
+  {
+    "name": "FC Schalke 04",
+    "category": "team"
+  },
+  {
+    "name": "H2k-Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Astralis",
+    "category": "team"
+  },
+  {
+    "name": "Cloud9",
+    "category": "team"
+  },
+  {
+    "name": "Team Liquid",
+    "category": "team"
+  },
+  {
+    "name": "TSM",
+    "category": "team"
+  },
+  {
+    "name": "100 Thieves",
+    "category": "team"
+  },
+  {
+    "name": "FlyQuest",
+    "category": "team"
+  },
+  {
+    "name": "Evil Geniuses",
+    "category": "team"
+  },
+  {
+    "name": "Counter Logic Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Team Dignitas",
+    "category": "team"
+  },
+  {
+    "name": "Taipei Assassins",
+    "category": "team"
+  },
+  {
+    "name": "Flash Wolves",
+    "category": "team"
+  },
+  {
+    "name": "PSG Talon",
+    "category": "team"
+  },
+  {
+    "name": "GAM Esports",
+    "category": "team"
+  },
+  {
+    "name": "LOUD",
+    "category": "team"
+  },
+  {
+    "name": "paiN Gaming",
+    "category": "team"
+  },
+  {
+    "name": "DetonatioN FocusMe",
+    "category": "team"
+  },
+  {
+    "name": "ROX Tigers",
+    "category": "team"
+  },
+  {
+    "name": "Azubu Frost",
+    "category": "team"
+  },
+  {
+    "name": "CJ Entus",
+    "category": "team"
+  },
+  {
+    "name": "Griffin",
+    "category": "team"
+  },
+  {
+    "name": "Jin Air Green Wings",
+    "category": "team"
+  },
+  {
+    "name": "NaJin Black Sword",
+    "category": "team"
+  },
+  {
+    "name": "MVP",
+    "category": "team"
+  },
+  {
+    "name": "Anyone's Legend",
+    "category": "team"
+  },
+  {
+    "name": "LGD Gaming",
+    "category": "team"
+  },
+  {
+    "name": "ThunderTalk Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Ultra Prime",
+    "category": "team"
+  },
+  {
+    "name": "Vici Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Victory Five",
+    "category": "team"
+  },
+  {
+    "name": "Rogue Warriors",
+    "category": "team"
+  },
+  {
+    "name": "Snake Esports",
+    "category": "team"
+  },
+  {
+    "name": "Natus Vincere",
+    "category": "team"
+  },
+  {
+    "name": "Alliance",
+    "category": "team"
+  },
+  {
+    "name": "Gambit Gaming",
+    "category": "team"
+  },
+  {
+    "name": "against All authority",
+    "category": "team"
+  },
+  {
+    "name": "Copenhagen Wolves",
+    "category": "team"
+  },
+  {
+    "name": "Team ROCCAT",
+    "category": "team"
+  },
+  {
+    "name": "Giants Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Excel Esports",
+    "category": "team"
+  },
+  {
+    "name": "Elements",
+    "category": "team"
+  },
+  {
+    "name": "NRG",
+    "category": "team"
+  },
+  {
+    "name": "Immortals",
+    "category": "team"
+  },
+  {
+    "name": "Shopify Rebellion",
+    "category": "team"
+  },
+  {
+    "name": "Golden Guardians",
+    "category": "team"
+  },
+  {
+    "name": "Echo Fox",
+    "category": "team"
+  },
+  {
+    "name": "Clutch Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Team Curse",
+    "category": "team"
+  },
+  {
+    "name": "Disguised",
+    "category": "team"
+  },
+  {
+    "name": "LYON",
+    "category": "team"
+  },
+  {
+    "name": "OpTic Gaming",
+    "category": "team"
+  },
+  {
+    "name": "Phoenix1",
+    "category": "team"
+  },
+  {
+    "name": "LMQ",
+    "category": "team"
+  },
+  {
+    "name": "Faker",
+    "category": "player"
+  },
+  {
+    "name": "Bengi",
+    "category": "player"
+  },
+  {
+    "name": "Bang",
+    "category": "player"
+  },
+  {
+    "name": "Wolf",
+    "category": "player"
+  },
+  {
+    "name": "MaRin",
+    "category": "player"
+  },
+  {
+    "name": "Duke",
+    "category": "player"
+  },
+  {
+    "name": "Impact",
+    "category": "player"
+  },
+  {
+    "name": "Piglet",
+    "category": "player"
+  },
+  {
+    "name": "PoohManDu",
+    "category": "player"
+  },
+  {
+    "name": "Gumayusi",
+    "category": "player"
+  },
+  {
+    "name": "Keria",
+    "category": "player"
+  },
+  {
+    "name": "Oner",
+    "category": "player"
   },
   {
     "name": "Zeus",
     "category": "player"
   },
   {
-    "name": "Zhonya's Hourglass",
-    "category": "item"
+    "name": "Ruler",
+    "category": "player"
   },
   {
-    "name": "Ziggs",
-    "category": "champion"
+    "name": "CoreJJ",
+    "category": "player"
   },
   {
-    "name": "Zilean",
-    "category": "champion"
+    "name": "CuVee",
+    "category": "player"
   },
   {
-    "name": "Zoe",
-    "category": "champion"
+    "name": "Ambition",
+    "category": "player"
   },
   {
-    "name": "Zyra",
-    "category": "champion"
+    "name": "Crown",
+    "category": "player"
+  },
+  {
+    "name": "Canyon",
+    "category": "player"
+  },
+  {
+    "name": "ShowMaker",
+    "category": "player"
+  },
+  {
+    "name": "Ghost",
+    "category": "player"
+  },
+  {
+    "name": "BeryL",
+    "category": "player"
+  },
+  {
+    "name": "Khan",
+    "category": "player"
+  },
+  {
+    "name": "Nuguri",
+    "category": "player"
+  },
+  {
+    "name": "Deft",
+    "category": "player"
+  },
+  {
+    "name": "Zeka",
+    "category": "player"
+  },
+  {
+    "name": "Pyosik",
+    "category": "player"
+  },
+  {
+    "name": "Kingen",
+    "category": "player"
+  },
+  {
+    "name": "BDD",
+    "category": "player"
+  },
+  {
+    "name": "Chovy",
+    "category": "player"
+  },
+  {
+    "name": "Viper",
+    "category": "player"
+  },
+  {
+    "name": "Meiko",
+    "category": "player"
+  },
+  {
+    "name": "Scout",
+    "category": "player"
+  },
+  {
+    "name": "JieJie",
+    "category": "player"
+  },
+  {
+    "name": "Flandre",
+    "category": "player"
+  },
+  {
+    "name": "TheShy",
+    "category": "player"
+  },
+  {
+    "name": "Rookie",
+    "category": "player"
+  },
+  {
+    "name": "JackeyLove",
+    "category": "player"
+  },
+  {
+    "name": "Ning",
+    "category": "player"
+  },
+  {
+    "name": "Baolan",
+    "category": "player"
+  },
+  {
+    "name": "Tian",
+    "category": "player"
+  },
+  {
+    "name": "DoinB",
+    "category": "player"
+  },
+  {
+    "name": "LWX",
+    "category": "player"
+  },
+  {
+    "name": "Crisp",
+    "category": "player"
+  },
+  {
+    "name": "GimGoon",
+    "category": "player"
+  },
+  {
+    "name": "Uzi",
+    "category": "player"
+  },
+  {
+    "name": "Mata",
+    "category": "player"
+  },
+  {
+    "name": "Imp",
+    "category": "player"
+  },
+  {
+    "name": "Looper",
+    "category": "player"
+  },
+  {
+    "name": "DanDy",
+    "category": "player"
+  },
+  {
+    "name": "PawN",
+    "category": "player"
+  },
+  {
+    "name": "xPeke",
+    "category": "player"
+  },
+  {
+    "name": "Caps",
+    "category": "player"
+  },
+  {
+    "name": "Jankos",
+    "category": "player"
+  },
+  {
+    "name": "Perkz",
+    "category": "player"
+  },
+  {
+    "name": "Wunder",
+    "category": "player"
+  },
+  {
+    "name": "Mikyx",
+    "category": "player"
+  },
+  {
+    "name": "Rekkles",
+    "category": "player"
+  },
+  {
+    "name": "sOAZ",
+    "category": "player"
+  },
+  {
+    "name": "Yellowstar",
+    "category": "player"
+  },
+  {
+    "name": "Doublelift",
+    "category": "player"
+  },
+  {
+    "name": "Bjergsen",
+    "category": "player"
+  },
+  {
+    "name": "Sneaky",
+    "category": "player"
+  },
+  {
+    "name": "Blaber",
+    "category": "player"
+  },
+  {
+    "name": "Bin",
+    "category": "player"
+  },
+  {
+    "name": "Elk",
+    "category": "player"
+  },
+  {
+    "name": "ON",
+    "category": "player"
+  },
+  {
+    "name": "Wei",
+    "category": "player"
+  },
+  {
+    "name": "GALA",
+    "category": "player"
+  },
+  {
+    "name": "Xiaohu",
+    "category": "player"
+  },
+  {
+    "name": "Ming",
+    "category": "player"
+  },
+  {
+    "name": "Toyz",
+    "category": "player"
+  },
+  {
+    "name": "Bebe",
+    "category": "player"
+  },
+  {
+    "name": "Peyz",
+    "category": "player"
+  },
+  {
+    "name": "Lehends",
+    "category": "player"
+  },
+  {
+    "name": "Knight",
+    "category": "player"
+  },
+  {
+    "name": "369",
+    "category": "player"
+  },
+  {
+    "name": "Yagao",
+    "category": "player"
   },
   {
     "name": "LaMiaZeaLoT",
+    "category": "player"
+  },
+  {
+    "name": "Xun",
+    "category": "player"
+  },
+  {
+    "name": "Cyanide",
+    "category": "player"
+  },
+  {
+    "name": "Lilballz",
+    "category": "player"
+  },
+  {
+    "name": "Mellisan",
+    "category": "player"
+  },
+  {
+    "name": "MiSTakE",
+    "category": "player"
+  },
+  {
+    "name": "Shushei",
+    "category": "player"
+  },
+  {
+    "name": "Easyhoon",
+    "category": "player"
+  },
+  {
+    "name": "Haru",
+    "category": "player"
+  },
+  {
+    "name": "Blank",
+    "category": "player"
+  },
+  {
+    "name": "Juhan",
+    "category": "player"
+  },
+  {
+    "name": "Stanley",
+    "category": "player"
+  },
+  {
+    "name": "JunJia",
+    "category": "player"
+  },
+  {
+    "name": "Doran",
+    "category": "player"
+  },
+  {
+    "name": "Jojopyun",
+    "category": "player"
+  },
+  {
+    "name": "BrokenBlade",
+    "category": "player"
+  },
+  {
+    "name": "Hans Sama",
+    "category": "player"
+  },
+  {
+    "name": "Bwipo",
+    "category": "player"
+  },
+  {
+    "name": "Hylissang",
+    "category": "player"
+  },
+  {
+    "name": "Broxah",
+    "category": "player"
+  },
+  {
+    "name": "Humanoid",
+    "category": "player"
+  },
+  {
+    "name": "Elyoya",
+    "category": "player"
+  },
+  {
+    "name": "Upset",
+    "category": "player"
+  },
+  {
+    "name": "Razork",
+    "category": "player"
+  },
+  {
+    "name": "Larssen",
+    "category": "player"
+  },
+  {
+    "name": "Odoamne",
+    "category": "player"
+  },
+  {
+    "name": "Nisqy",
+    "category": "player"
+  },
+  {
+    "name": "Carzzy",
+    "category": "player"
+  },
+  {
+    "name": "Yike",
+    "category": "player"
+  },
+  {
+    "name": "Zven",
+    "category": "player"
+  },
+  {
+    "name": "Mithy",
+    "category": "player"
+  },
+  {
+    "name": "Froggen",
+    "category": "player"
+  },
+  {
+    "name": "Diamondprox",
+    "category": "player"
+  },
+  {
+    "name": "Alex Ich",
+    "category": "player"
+  },
+  {
+    "name": "Febiven",
+    "category": "player"
+  },
+  {
+    "name": "FORG1VEN",
+    "category": "player"
+  },
+  {
+    "name": "Nemesis",
+    "category": "player"
+  },
+  {
+    "name": "Inspired",
+    "category": "player"
+  },
+  {
+    "name": "Alphari",
+    "category": "player"
+  },
+  {
+    "name": "Caliste",
+    "category": "player"
+  },
+  {
+    "name": "Labrov",
+    "category": "player"
+  },
+  {
+    "name": "Trymbi",
+    "category": "player"
+  },
+  {
+    "name": "Nukeduck",
+    "category": "player"
+  },
+  {
+    "name": "Vizicsacsi",
+    "category": "player"
+  },
+  {
+    "name": "Kobbe",
     "category": "player"
   },
   {
@@ -2060,811 +2572,2847 @@
     "category": "player"
   },
   {
-    "name": "PROJECT",
-    "category": "skinline"
+    "name": "Kiin",
+    "category": "player"
   },
   {
-    "name": "Star Guardian",
-    "category": "skinline"
+    "name": "Kanavi",
+    "category": "player"
   },
   {
-    "name": "K/DA",
-    "category": "skinline"
+    "name": "Delight",
+    "category": "player"
   },
   {
-    "name": "Spirit Blossom",
-    "category": "skinline"
+    "name": "Duro",
+    "category": "player"
   },
   {
-    "name": "High Noon",
-    "category": "skinline"
+    "name": "Peanut",
+    "category": "player"
   },
   {
-    "name": "Pool Party",
-    "category": "skinline"
+    "name": "Cuzz",
+    "category": "player"
   },
   {
-    "name": "Blood Moon",
-    "category": "skinline"
+    "name": "deokdam",
+    "category": "player"
   },
   {
-    "name": "Dark Star",
-    "category": "skinline"
+    "name": "PerfecT",
+    "category": "player"
   },
   {
-    "name": "Arcane",
-    "category": "skinline"
+    "name": "Peter",
+    "category": "player"
   },
   {
-    "name": "Coven",
-    "category": "skinline"
+    "name": "Smeb",
+    "category": "player"
   },
   {
-    "name": "Arcade",
-    "category": "skinline"
+    "name": "PraY",
+    "category": "player"
   },
   {
-    "name": "Battle Academia",
-    "category": "skinline"
+    "name": "GorillA",
+    "category": "player"
   },
   {
-    "name": "Nightbringer and Dawnbringer",
-    "category": "skinline"
+    "name": "Kuro",
+    "category": "player"
+  },
+  {
+    "name": "MadLife",
+    "category": "player"
+  },
+  {
+    "name": "Shy",
+    "category": "player"
+  },
+  {
+    "name": "Score",
+    "category": "player"
+  },
+  {
+    "name": "Tarzan",
+    "category": "player"
+  },
+  {
+    "name": "InSec",
+    "category": "player"
+  },
+  {
+    "name": "Flame",
+    "category": "player"
+  },
+  {
+    "name": "KakAO",
+    "category": "player"
+  },
+  {
+    "name": "Aiming",
+    "category": "player"
+  },
+  {
+    "name": "Teddy",
+    "category": "player"
+  },
+  {
+    "name": "Clid",
+    "category": "player"
+  },
+  {
+    "name": "Morgan",
+    "category": "player"
+  },
+  {
+    "name": "Kellin",
+    "category": "player"
+  },
+  {
+    "name": "Lucid",
+    "category": "player"
+  },
+  {
+    "name": "Siwoo",
+    "category": "player"
+  },
+  {
+    "name": "Diable",
+    "category": "player"
+  },
+  {
+    "name": "Clozer",
+    "category": "player"
+  },
+  {
+    "name": "Life",
+    "category": "player"
+  },
+  {
+    "name": "Clearlove",
+    "category": "player"
+  },
+  {
+    "name": "Koro1",
+    "category": "player"
+  },
+  {
+    "name": "Mlxg",
+    "category": "player"
+  },
+  {
+    "name": "Karsa",
+    "category": "player"
+  },
+  {
+    "name": "Letme",
+    "category": "player"
+  },
+  {
+    "name": "Cryin",
+    "category": "player"
+  },
+  {
+    "name": "MISSING",
+    "category": "player"
+  },
+  {
+    "name": "SofM",
+    "category": "player"
+  },
+  {
+    "name": "huanfeng",
+    "category": "player"
+  },
+  {
+    "name": "SwordArt",
+    "category": "player"
+  },
+  {
+    "name": "Angel",
+    "category": "player"
+  },
+  {
+    "name": "Light",
+    "category": "player"
+  },
+  {
+    "name": "Weiwei",
+    "category": "player"
+  },
+  {
+    "name": "Creme",
+    "category": "player"
+  },
+  {
+    "name": "Shanks",
+    "category": "player"
+  },
+  {
+    "name": "Hope",
+    "category": "player"
+  },
+  {
+    "name": "Breathe",
+    "category": "player"
+  },
+  {
+    "name": "Zika",
+    "category": "player"
+  },
+  {
+    "name": "Ale",
+    "category": "player"
+  },
+  {
+    "name": "Hang",
+    "category": "player"
+  },
+  {
+    "name": "Kael",
+    "category": "player"
+  },
+  {
+    "name": "WeiXiao",
+    "category": "player"
+  },
+  {
+    "name": "Misaya",
+    "category": "player"
+  },
+  {
+    "name": "xiye",
+    "category": "player"
+  },
+  {
+    "name": "Zero",
+    "category": "player"
+  },
+  {
+    "name": "Tabe",
+    "category": "player"
+  },
+  {
+    "name": "Meteos",
+    "category": "player"
+  },
+  {
+    "name": "Hai",
+    "category": "player"
+  },
+  {
+    "name": "WildTurtle",
+    "category": "player"
+  },
+  {
+    "name": "Xmithie",
+    "category": "player"
+  },
+  {
+    "name": "Aphromoo",
+    "category": "player"
+  },
+  {
+    "name": "Dyrus",
+    "category": "player"
+  },
+  {
+    "name": "Jensen",
+    "category": "player"
+  },
+  {
+    "name": "Svenskeren",
+    "category": "player"
+  },
+  {
+    "name": "Santorin",
+    "category": "player"
+  },
+  {
+    "name": "Vulcan",
+    "category": "player"
+  },
+  {
+    "name": "Licorice",
+    "category": "player"
+  },
+  {
+    "name": "FBI",
+    "category": "player"
+  },
+  {
+    "name": "Spica",
+    "category": "player"
+  },
+  {
+    "name": "Biofrost",
+    "category": "player"
+  },
+  {
+    "name": "Hauntzer",
+    "category": "player"
+  },
+  {
+    "name": "Pobelter",
+    "category": "player"
+  },
+  {
+    "name": "Stixxay",
+    "category": "player"
+  },
+  {
+    "name": "Darshan",
+    "category": "player"
+  },
+  {
+    "name": "LemonNation",
+    "category": "player"
+  },
+  {
+    "name": "Balls",
+    "category": "player"
+  },
+  {
+    "name": "Contractz",
+    "category": "player"
+  },
+  {
+    "name": "APA",
+    "category": "player"
+  },
+  {
+    "name": "Yeon",
+    "category": "player"
+  },
+  {
+    "name": "Massu",
+    "category": "player"
+  },
+  {
+    "name": "Busio",
+    "category": "player"
+  },
+  {
+    "name": "Quad",
+    "category": "player"
+  },
+  {
+    "name": "Berserker",
+    "category": "player"
+  },
+  {
+    "name": "Fudge",
+    "category": "player"
+  },
+  {
+    "name": "Closer",
+    "category": "player"
+  },
+  {
+    "name": "River",
+    "category": "player"
+  },
+  {
+    "name": "Sniper",
+    "category": "player"
+  },
+  {
+    "name": "Selfmade",
+    "category": "player"
+  },
+  {
+    "name": "Trick",
+    "category": "player"
+  },
+  {
+    "name": "SkewMond",
+    "category": "player"
+  },
+  {
+    "name": "Sheo",
+    "category": "player"
+  },
+  {
+    "name": "Malrang",
+    "category": "player"
+  },
+  {
+    "name": "Vetheo",
+    "category": "player"
+  },
+  {
+    "name": "Abbedagge",
+    "category": "player"
+  },
+  {
+    "name": "Vladi",
+    "category": "player"
+  },
+  {
+    "name": "Jackies",
+    "category": "player"
+  },
+  {
+    "name": "nuc",
+    "category": "player"
+  },
+  {
+    "name": "PowerOfEvil",
+    "category": "player"
+  },
+  {
+    "name": "Patrik",
+    "category": "player"
+  },
+  {
+    "name": "Comp",
+    "category": "player"
+  },
+  {
+    "name": "Supa",
+    "category": "player"
+  },
+  {
+    "name": "Noah",
+    "category": "player"
+  },
+  {
+    "name": "Ice",
+    "category": "player"
+  },
+  {
+    "name": "Crownie",
+    "category": "player"
+  },
+  {
+    "name": "Flakked",
+    "category": "player"
+  },
+  {
+    "name": "Genja",
+    "category": "player"
+  },
+  {
+    "name": "Edward",
+    "category": "player"
+  },
+  {
+    "name": "Kaiser",
+    "category": "player"
+  },
+  {
+    "name": "Alvaro",
+    "category": "player"
+  },
+  {
+    "name": "Jun",
+    "category": "player"
+  },
+  {
+    "name": "Targamas",
+    "category": "player"
+  },
+  {
+    "name": "Vander",
+    "category": "player"
+  },
+  {
+    "name": "IgNar",
+    "category": "player"
+  },
+  {
+    "name": "Flash",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Ignite",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Teleport",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Smite",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Heal",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Exhaust",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Ghost",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Barrier",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Cleanse",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Clarity",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Snowball",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Revive",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Clairvoyance",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Fortify",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Promote",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Surge",
+    "category": "summoner-spells"
+  },
+  {
+    "name": "Garrison",
+    "category": "summoner-spells"
   },
   {
     "name": "Infernal",
-    "category": "skinline"
+    "category": "dragon-types"
   },
   {
-    "name": "Pulsefire",
-    "category": "skinline"
+    "name": "Mountain",
+    "category": "dragon-types"
   },
   {
-    "name": "Cosmic",
-    "category": "skinline"
+    "name": "Ocean",
+    "category": "dragon-types"
   },
   {
-    "name": "True Damage",
-    "category": "skinline"
-  },
-  {
-    "name": "Pentakill",
-    "category": "skinline"
-  },
-  {
-    "name": "HEARTSTEEL",
-    "category": "skinline"
-  },
-  {
-    "name": "Victorious",
-    "category": "skinline"
+    "name": "Cloud",
+    "category": "dragon-types"
   },
   {
     "name": "Hextech",
-    "category": "skinline"
+    "category": "dragon-types"
   },
   {
-    "name": "Odyssey",
-    "category": "skinline"
+    "name": "Chemtech",
+    "category": "dragon-types"
   },
   {
-    "name": "Bewitching",
-    "category": "skinline"
+    "name": "Baron Nashor",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Winterblessed",
-    "category": "skinline"
+    "name": "Dragon",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Elderwood",
-    "category": "skinline"
+    "name": "Turret",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Anima Squad",
-    "category": "skinline"
+    "name": "Nexus",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Empyrean",
-    "category": "skinline"
+    "name": "Rift Herald",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Soul Fighter",
-    "category": "skinline"
+    "name": "Elder Dragon",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Elementalist",
-    "category": "skinline"
+    "name": "Inhibitor",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "DJ",
-    "category": "skinline"
+    "name": "Blue Buff",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Spirit Guard",
-    "category": "skinline"
+    "name": "Red Buff",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Space Groove",
-    "category": "skinline"
+    "name": "Voidgrubs",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Dragonmancers",
-    "category": "skinline"
+    "name": "Turret Plating",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Porcelain",
-    "category": "skinline"
+    "name": "Atakhan",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Arcana",
-    "category": "skinline"
+    "name": "Blood Roses",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Fright Night",
-    "category": "skinline"
+    "name": "Feats of Strength",
+    "category": "objectives-on-rift"
   },
   {
-    "name": "Inkshadow",
-    "category": "skinline"
-  },
-  {
-    "name": "Faerie Court",
-    "category": "skinline"
-  },
-  {
-    "name": "Cafe Cuties",
-    "category": "skinline"
-  },
-  {
-    "name": "Crime City",
-    "category": "skinline"
-  },
-  {
-    "name": "Battlecast",
-    "category": "skinline"
-  },
-  {
-    "name": "Astronauts",
-    "category": "skinline"
-  },
-  {
-    "name": "Bees!",
-    "category": "skinline"
-  },
-  {
-    "name": "Cats Versus Dogs",
-    "category": "skinline"
-  },
-  {
-    "name": "Debonair",
-    "category": "skinline"
-  },
-  {
-    "name": "Snowdown Showdown",
-    "category": "skinline"
-  },
-  {
-    "name": "Immortal Journey",
-    "category": "skinline"
-  },
-  {
-    "name": "Rift Quest",
-    "category": "skinline"
-  },
-  {
-    "name": "Lunar Revel: Firecracker",
-    "category": "skinline"
-  },
-  {
-    "name": "Lunar Revel",
-    "category": "skinline"
-  },
-  {
-    "name": "Lunar Revel: Warring Kingdoms",
-    "category": "skinline"
-  },
-  {
-    "name": "Dragon World",
-    "category": "skinline"
-  },
-  {
-    "name": "Battle Queens",
-    "category": "skinline"
-  },
-  {
-    "name": "Mythmaker",
-    "category": "skinline"
-  },
-  {
-    "name": "Steel Valkyries",
-    "category": "skinline"
-  },
-  {
-    "name": "Death Sworn",
-    "category": "skinline"
-  },
-  {
-    "name": "Heavenscale",
-    "category": "skinline"
-  },
-  {
-    "name": "Ruined",
-    "category": "skinline"
-  },
-  {
-    "name": "Sentinels of Light",
-    "category": "skinline"
-  },
-  {
-    "name": "Mecha",
-    "category": "skinline"
-  },
-  {
-    "name": "Super Galaxy",
-    "category": "skinline"
-  },
-  {
-    "name": "PsyOps",
-    "category": "skinline"
-  },
-  {
-    "name": "Blackfrost",
-    "category": "skinline"
-  },
-  {
-    "name": "Snow Day",
-    "category": "skinline"
-  },
-  {
-    "name": "Definitely Not",
-    "category": "skinline"
-  },
-  {
-    "name": "Dunkmaster",
-    "category": "skinline"
-  },
-  {
-    "name": "World Championship",
-    "category": "skinline"
-  },
-  {
-    "name": "Winter Wonder",
-    "category": "skinline"
-  },
-  {
-    "name": "Arcade: Battle Bosses",
-    "category": "skinline"
-  },
-  {
-    "name": "Risen Legends",
-    "category": "skinline"
-  },
-  {
-    "name": "Battle of the God-Kings",
-    "category": "skinline"
-  },
-  {
-    "name": "Mecha Kingdoms",
-    "category": "skinline"
-  },
-  {
-    "name": "Eclipse",
-    "category": "skinline"
-  },
-  {
-    "name": "Ashen Knights",
-    "category": "skinline"
-  },
-  {
-    "name": "Toy Box",
-    "category": "skinline"
-  },
-  {
-    "name": "Shan Hai Scrolls",
-    "category": "skinline"
-  },
-  {
-    "name": "Ocean Song",
-    "category": "skinline"
-  },
-  {
-    "name": "Snow Moon",
-    "category": "skinline"
-  },
-  {
-    "name": "Crystal Rose",
-    "category": "skinline"
-  },
-  {
-    "name": "Withered Rose",
-    "category": "skinline"
-  },
-  {
-    "name": "Broken Covenant",
-    "category": "skinline"
-  },
-  {
-    "name": "Crime City Nightmare",
-    "category": "skinline"
-  },
-  {
-    "name": "Day Job",
-    "category": "skinline"
-  },
-  {
-    "name": "Trick-or-Treat",
-    "category": "skinline"
-  },
-  {
-    "name": "Wonders of the World",
-    "category": "skinline"
-  },
-  {
-    "name": "Bilgewater: Burning Tides",
-    "category": "skinline"
-  },
-  {
-    "name": "Heartbreakers",
-    "category": "skinline"
-  },
-  {
-    "name": "Fables",
-    "category": "skinline"
-  },
-  {
-    "name": "Silver Age",
-    "category": "skinline"
-  },
-  {
-    "name": "Soccer Cup",
-    "category": "skinline"
-  },
-  {
-    "name": "Guardian of the Sands",
-    "category": "skinline"
-  },
-  {
-    "name": "Prehistoric Hunters",
-    "category": "skinline"
-  },
-  {
-    "name": "Otherroads",
-    "category": "skinline"
-  },
-  {
-    "name": "Worldbreaker",
-    "category": "skinline"
-  },
-  {
-    "name": "Lunar Beast",
-    "category": "skinline"
-  },
-  {
-    "name": "Culinary Masters",
-    "category": "skinline"
-  },
-  {
-    "name": "High Society",
-    "category": "skinline"
-  },
-  {
-    "name": "Cops and Robbers",
-    "category": "skinline"
-  },
-  {
-    "name": "Omen of the Dark",
-    "category": "skinline"
-  },
-  {
-    "name": "Winter Sports",
-    "category": "skinline"
-  },
-  {
-    "name": "Sugar Rush",
-    "category": "skinline"
-  },
-  {
-    "name": "Spirit Blossom Springs",
-    "category": "skinline"
-  },
-  {
-    "name": "Road Warrior",
-    "category": "skinline"
-  },
-  {
-    "name": "Medieval",
-    "category": "skinline"
-  },
-  {
-    "name": "Forgotten Depths",
-    "category": "skinline"
-  },
-  {
-    "name": "Marauder",
-    "category": "skinline"
-  },
-  {
-    "name": "Commando",
-    "category": "skinline"
-  },
-  {
-    "name": "Bloodstone",
-    "category": "skinline"
-  },
-  {
-    "name": "Freljord",
-    "category": "skinline"
-  },
-  {
-    "name": "La Ilusión",
-    "category": "skinline"
-  },
-  {
-    "name": "Storybook",
-    "category": "skinline"
-  },
-  {
-    "name": "Chronicle",
-    "category": "skinline"
-  },
-  {
-    "name": "Program",
-    "category": "skinline"
-  },
-  {
-    "name": "Vandal",
-    "category": "skinline"
-  },
-  {
-    "name": "Academy",
-    "category": "skinline"
-  },
-  {
-    "name": "Masque of the Black Rose",
-    "category": "skinline"
-  },
-  {
-    "name": "Riot",
-    "category": "skinline"
+    "name": "Scuttle Crab",
+    "category": "objectives-on-rift"
   },
   {
     "name": "Conqueror",
-    "category": "skinline"
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Electrocute",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Lethal Tempo",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Grasp of the Undying",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Press the Attack",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Dark Harvest",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Arcane Comet",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Fleet Footwork",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Summon Aery",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Phase Rush",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Hail of Blades",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "First Strike",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Aftershock",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Guardian",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Glacial Augment",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Unsealed Spellbook",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Predator",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Kleptomancy",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Thunderlord's Decree",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Fervor of Battle",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Stormraider's Surge",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Deathfire Touch",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Windspeaker's Blessing",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Warlord's Bloodlust",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Strength of the Ages",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Courage of the Colossus",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Bond of Stone",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Prototype: Omnistone",
+    "category": "keystone-runes"
+  },
+  {
+    "name": "Ionia",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Noxus",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Demacia",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Piltover",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Zaun",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Freljord",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Shurima",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Bilgewater",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Shadow Isles",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "The Void",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Targon",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Bandle City",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Ixtal",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Camavor",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "Icathia",
+    "category": "runeterra-regions"
+  },
+  {
+    "name": "PROJECT",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Star Guardian",
+    "category": "skin-lines"
+  },
+  {
+    "name": "K/DA",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Spirit Blossom",
+    "category": "skin-lines"
+  },
+  {
+    "name": "High Noon",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Pool Party",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Blood Moon",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Dark Star",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Arcane",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Coven",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Arcade",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Battle Academia",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Nightbringer and Dawnbringer",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Pulsefire",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Cosmic",
+    "category": "skin-lines"
+  },
+  {
+    "name": "True Damage",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Pentakill",
+    "category": "skin-lines"
+  },
+  {
+    "name": "HEARTSTEEL",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Victorious",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Odyssey",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Bewitching",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Winterblessed",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Elderwood",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Anima Squad",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Empyrean",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Soul Fighter",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Elementalist",
+    "category": "skin-lines"
+  },
+  {
+    "name": "DJ",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Spirit Guard",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Space Groove",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Dragonmancers",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Porcelain",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Arcana",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Fright Night",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Inkshadow",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Faerie Court",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Cafe Cuties",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Crime City",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Battlecast",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Astronauts",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Bees!",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Cats Versus Dogs",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Debonair",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Snowdown Showdown",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Immortal Journey",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Rift Quest",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Lunar Revel: Firecracker",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Lunar Revel",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Lunar Revel: Warring Kingdoms",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Dragon World",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Battle Queens",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Mythmaker",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Steel Valkyries",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Death Sworn",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Heavenscale",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Ruined",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Sentinels of Light",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Mecha",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Super Galaxy",
+    "category": "skin-lines"
+  },
+  {
+    "name": "PsyOps",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Blackfrost",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Snow Day",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Definitely Not",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Dunkmaster",
+    "category": "skin-lines"
+  },
+  {
+    "name": "World Championship",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Winter Wonder",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Arcade: Battle Bosses",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Risen Legends",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Battle of the God-Kings",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Mecha Kingdoms",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Eclipse",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Ashen Knights",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Toy Box",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Shan Hai Scrolls",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Ocean Song",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Snow Moon",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Crystal Rose",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Withered Rose",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Broken Covenant",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Crime City Nightmare",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Day Job",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Trick-or-Treat",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Wonders of the World",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Bilgewater: Burning Tides",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Heartbreakers",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Fables",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Silver Age",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Soccer Cup",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Guardian of the Sands",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Prehistoric Hunters",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Otherroads",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Worldbreaker",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Lunar Beast",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Culinary Masters",
+    "category": "skin-lines"
+  },
+  {
+    "name": "High Society",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Cops and Robbers",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Omen of the Dark",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Winter Sports",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Sugar Rush",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Spirit Blossom Springs",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Road Warrior",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Medieval",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Forgotten Depths",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Marauder",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Commando",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Bloodstone",
+    "category": "skin-lines"
+  },
+  {
+    "name": "La Ilusión",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Storybook",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Chronicle",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Program",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Vandal",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Academy",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Masque of the Black Rose",
+    "category": "skin-lines"
+  },
+  {
+    "name": "Riot",
+    "category": "skin-lines"
   },
   {
     "name": "Warden",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Arcanists",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Street Demons",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Arctic Ops",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Chosen of the Wolf",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Demonic",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "PAX",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Highstakes",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Woad",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Black Rose Group",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Headhunter",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Zombies VS Slayers",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Grand Reckoning",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Omega Squad",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Urf the Manatee",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Heavy Metal",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Mad Scientists",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "The Laws of Stone",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Traditional",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Petals of Spring",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Arclight",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Surprise Party",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Glacial",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Albion",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Primal Ambush",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Rain Shepherd",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Food Fight",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Phoenixmancers",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Luchador",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Curse of the Void",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Shockblade",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Demacia Vice",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Superfans",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Lancer",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Legacy",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Goth",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Bilgewater: Curse of the Drowned",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Flora Fatalis",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Collector's Edition",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Warhounds",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Crystalis Motus",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Visions of the Fallen",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Pharaoh",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Heartthrobs and Heartaches",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Dumpling Darlings",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Piltover Customs",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Fatemakers and Fatebreakers",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Monster Tamers",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Zenith Games",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Eternum",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Galactic",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Rift Hospital",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Three Honors",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Crystalis Indomitus",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Primordian",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Masked Justice",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Aegis Frame",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Soulstealer",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Praetorian",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Cottontail",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Papercraft",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Order of the Lotus",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Dreadnova",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Invaders",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Death Blossom",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Dreadknights",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Challenger",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Steel Legion",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Crimson Elite",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Thunder Lord",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Justicar",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Cyber Pop",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Kaiju",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Triumphant",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Fist Bumps and Festivities",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Beta",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Bilgewater: Mercs",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Popstar",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "The Eternal Aspects",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Ruination",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Revenant Reign",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Stargazer",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Modern Mythos",
-    "category": "skinline"
+    "category": "skin-lines"
   },
   {
     "name": "Sunken Shadows",
-    "category": "skinline"
+    "category": "skin-lines"
+  },
+  {
+    "name": "Blue Sentinel",
+    "category": "jungle-camps"
+  },
+  {
+    "name": "Red Brambleback",
+    "category": "jungle-camps"
+  },
+  {
+    "name": "Raptors",
+    "category": "jungle-camps"
+  },
+  {
+    "name": "Murk Wolves",
+    "category": "jungle-camps"
+  },
+  {
+    "name": "Gromp",
+    "category": "jungle-camps"
+  },
+  {
+    "name": "Krugs",
+    "category": "jungle-camps"
+  },
+  {
+    "name": "Rift Scuttler",
+    "category": "jungle-camps"
+  },
+  {
+    "name": "Wight",
+    "category": "jungle-camps"
+  },
+  {
+    "name": "Jinx",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Vi",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Caitlyn",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Jayce",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Viktor",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Ekko",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Silco",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Vander",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Mel",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Heimerdinger",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Ambessa",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Singed",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Sevika",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Warwick",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Isha",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "LeBlanc",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Orianna",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Mylo",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Claggor",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Marcus",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Grayson",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Sky",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Benzo",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Maddie",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Loris",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Rictus",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Cassandra Kiramman",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Tobias Kiramman",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Salo",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Bolbok",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Shoola",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Hoskel",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Elora",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Finn",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Renni",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Smeech",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Deckard",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Scar",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Jericho",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Babette",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Huck",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Steb",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Felicia",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Kino Medarda",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Chross",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Margot",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Lest",
+    "category": "arcane-characters"
+  },
+  {
+    "name": "Duskblade of Draktharr",
+    "category": "removed-items"
+  },
+  {
+    "name": "Galeforce",
+    "category": "removed-items"
+  },
+  {
+    "name": "Goredrinker",
+    "category": "removed-items"
+  },
+  {
+    "name": "Divine Sunderer",
+    "category": "removed-items"
+  },
+  {
+    "name": "Hextech Gunblade",
+    "category": "removed-items"
+  },
+  {
+    "name": "Deathfire Grasp",
+    "category": "removed-items"
+  },
+  {
+    "name": "Everfrost",
+    "category": "removed-items"
+  },
+  {
+    "name": "Prowler's Claw",
+    "category": "removed-items"
+  },
+  {
+    "name": "Zz'Rot Portal",
+    "category": "removed-items"
+  },
+  {
+    "name": "Banner of Command",
+    "category": "removed-items"
+  },
+  {
+    "name": "Frozen Mallet",
+    "category": "removed-items"
+  },
+  {
+    "name": "Gargoyle Stoneplate",
+    "category": "removed-items"
+  },
+  {
+    "name": "Demonic Embrace",
+    "category": "removed-items"
+  },
+  {
+    "name": "Stopwatch",
+    "category": "removed-items"
+  },
+  {
+    "name": "Corrupting Potion",
+    "category": "removed-items"
+  },
+  {
+    "name": "Night Harvester",
+    "category": "removed-items"
+  },
+  {
+    "name": "Crown of the Shattered Queen",
+    "category": "removed-items"
+  },
+  {
+    "name": "Turbo Chemtank",
+    "category": "removed-items"
+  },
+  {
+    "name": "Radiant Virtue",
+    "category": "removed-items"
+  },
+  {
+    "name": "Evenshroud",
+    "category": "removed-items"
+  },
+  {
+    "name": "Chemtech Putrifier",
+    "category": "removed-items"
+  },
+  {
+    "name": "Anathema's Chains",
+    "category": "removed-items"
+  },
+  {
+    "name": "Frostfire Gauntlet",
+    "category": "removed-items"
+  },
+  {
+    "name": "Navori Quickblades",
+    "category": "removed-items"
+  },
+  {
+    "name": "Stormrazor",
+    "category": "removed-items"
+  },
+  {
+    "name": "Luden's Tempest",
+    "category": "removed-items"
+  },
+  {
+    "name": "Liandry's Anguish",
+    "category": "removed-items"
+  },
+  {
+    "name": "Sanguine Blade",
+    "category": "removed-items"
+  },
+  {
+    "name": "Athene's Unholy Grail",
+    "category": "removed-items"
+  },
+  {
+    "name": "Adaptive Helm",
+    "category": "removed-items"
+  },
+  {
+    "name": "Hextech GLP-800",
+    "category": "removed-items"
+  },
+  {
+    "name": "Twin Shadows",
+    "category": "removed-items"
+  },
+  {
+    "name": "Spellbinder",
+    "category": "removed-items"
+  },
+  {
+    "name": "Heart of Gold",
+    "category": "removed-items"
+  },
+  {
+    "name": "Wriggle's Lantern",
+    "category": "removed-items"
+  },
+  {
+    "name": "Feral Flare",
+    "category": "removed-items"
+  },
+  {
+    "name": "Sightstone",
+    "category": "removed-items"
+  },
+  {
+    "name": "Mana Potion",
+    "category": "removed-items"
+  },
+  {
+    "name": "Pink Ward",
+    "category": "removed-items"
+  },
+  {
+    "name": "Green Ward",
+    "category": "removed-items"
+  },
+  {
+    "name": "Righteous Glory",
+    "category": "removed-items"
+  },
+  {
+    "name": "Will of the Ancients",
+    "category": "removed-items"
+  },
+  {
+    "name": "Sword of the Occult",
+    "category": "removed-items"
+  },
+  {
+    "name": "Sword of the Divine",
+    "category": "removed-items"
+  },
+  {
+    "name": "Atma's Impaler",
+    "category": "removed-items"
+  },
+  {
+    "name": "Philosopher's Stone",
+    "category": "removed-items"
+  },
+  {
+    "name": "Silvermere Dawn",
+    "category": "removed-items"
+  },
+  {
+    "name": "Cinderhulk",
+    "category": "removed-items"
+  },
+  {
+    "name": "Runic Echoes",
+    "category": "removed-items"
+  },
+  {
+    "name": "Warrior",
+    "category": "removed-items"
+  },
+  {
+    "name": "Bloodrazor",
+    "category": "removed-items"
+  },
+  {
+    "name": "Devourer",
+    "category": "removed-items"
+  },
+  {
+    "name": "Stalker's Blade",
+    "category": "removed-items"
+  },
+  {
+    "name": "Skirmisher's Sabre",
+    "category": "removed-items"
+  },
+  {
+    "name": "Tracker's Knife",
+    "category": "removed-items"
+  },
+  {
+    "name": "Spirit of the Elder Lizard",
+    "category": "removed-items"
+  },
+  {
+    "name": "Spirit of the Ancient Golem",
+    "category": "removed-items"
+  },
+  {
+    "name": "Spirit of the Spectral Wraith",
+    "category": "removed-items"
+  },
+  {
+    "name": "Relic Shield",
+    "category": "removed-items"
+  },
+  {
+    "name": "Spellthief's Edge",
+    "category": "removed-items"
+  },
+  {
+    "name": "Steel Shoulderguards",
+    "category": "removed-items"
+  },
+  {
+    "name": "Spectral Sickle",
+    "category": "removed-items"
+  },
+  {
+    "name": "Frost Queen's Claim",
+    "category": "removed-items"
+  },
+  {
+    "name": "Talisman of Ascension",
+    "category": "removed-items"
+  },
+  {
+    "name": "Face of the Mountain",
+    "category": "removed-items"
+  },
+  {
+    "name": "Bilgewater Cutlass",
+    "category": "removed-items"
+  },
+  {
+    "name": "Stinger",
+    "category": "removed-items"
+  },
+  {
+    "name": "Kircheis Shard",
+    "category": "removed-items"
+  },
+  {
+    "name": "Crystalline Flask",
+    "category": "removed-items"
+  },
+  {
+    "name": "Oracle's Elixir",
+    "category": "removed-items"
+  },
+  {
+    "name": "Zephyr",
+    "category": "removed-items"
+  },
+  {
+    "name": "Leviathan",
+    "category": "removed-items"
+  },
+  {
+    "name": "Kage's Lucky Pick",
+    "category": "removed-items"
+  },
+  {
+    "name": "Avarice Blade",
+    "category": "removed-items"
+  },
+  {
+    "name": "Ionic Spark",
+    "category": "removed-items"
+  },
+  {
+    "name": "Runic Bulwark",
+    "category": "removed-items"
+  },
+  {
+    "name": "Raptor Cloak",
+    "category": "removed-items"
+  },
+  {
+    "name": "Poacher's Dirk",
+    "category": "removed-items"
+  },
+  {
+    "name": "Malady",
+    "category": "removed-items"
+  },
+  {
+    "name": "Stark's Fervor",
+    "category": "removed-items"
+  },
+  {
+    "name": "Chalice of Harmony",
+    "category": "removed-items"
+  },
+  {
+    "name": "Innervating Locket",
+    "category": "removed-items"
+  },
+  {
+    "name": "Eleisa's Miracle",
+    "category": "removed-items"
+  },
+  {
+    "name": "Cloak and Dagger",
+    "category": "removed-items"
+  },
+  {
+    "name": "Soul Shroud",
+    "category": "removed-items"
+  },
+  {
+    "name": "Regrowth Pendant",
+    "category": "removed-items"
+  },
+  {
+    "name": "Meki Pendant",
+    "category": "removed-items"
+  },
+  {
+    "name": "Brawler's Gloves",
+    "category": "removed-items"
+  },
+  {
+    "name": "Wooglet's Witchcap",
+    "category": "removed-items"
+  },
+  {
+    "name": "Moonflair Spellblade",
+    "category": "removed-items"
+  },
+  {
+    "name": "Ohmwrecker",
+    "category": "removed-items"
+  },
+  {
+    "name": "Stun",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Slow",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Root",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Knockup",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Silence",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Fear",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Taunt",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Charm",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Suppression",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Blind",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Knockback",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Pull",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Polymorph",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Sleep",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Drowsy",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Grounded",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Cripple",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Disarm",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Stasis",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Berserk",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Suspension",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Nearsight",
+    "category": "crowd-control-types"
+  },
+  {
+    "name": "Summoner's Rift",
+    "category": "game-modes"
+  },
+  {
+    "name": "ARAM",
+    "category": "game-modes"
+  },
+  {
+    "name": "URF",
+    "category": "game-modes"
+  },
+  {
+    "name": "Arena",
+    "category": "game-modes"
+  },
+  {
+    "name": "One For All",
+    "category": "game-modes"
+  },
+  {
+    "name": "ARURF",
+    "category": "game-modes"
+  },
+  {
+    "name": "Teamfight Tactics",
+    "category": "game-modes"
+  },
+  {
+    "name": "Twisted Treeline",
+    "category": "game-modes"
+  },
+  {
+    "name": "Nexus Blitz",
+    "category": "game-modes"
+  },
+  {
+    "name": "Ultimate Spellbook",
+    "category": "game-modes"
+  },
+  {
+    "name": "Clash",
+    "category": "game-modes"
+  },
+  {
+    "name": "Swarm",
+    "category": "game-modes"
+  },
+  {
+    "name": "Dominion",
+    "category": "game-modes"
+  },
+  {
+    "name": "Swiftplay",
+    "category": "game-modes"
+  },
+  {
+    "name": "Brawl",
+    "category": "game-modes"
+  },
+  {
+    "name": "Doom Bots",
+    "category": "game-modes"
+  },
+  {
+    "name": "Hexakill",
+    "category": "game-modes"
+  },
+  {
+    "name": "Legend of the Poro King",
+    "category": "game-modes"
+  },
+  {
+    "name": "Odyssey: Extraction",
+    "category": "game-modes"
+  },
+  {
+    "name": "Star Guardian: Invasion",
+    "category": "game-modes"
+  },
+  {
+    "name": "Dark Star: Singularity",
+    "category": "game-modes"
+  },
+  {
+    "name": "Black Market Brawlers",
+    "category": "game-modes"
+  },
+  {
+    "name": "Hunt of the Blood Moon",
+    "category": "game-modes"
+  },
+  {
+    "name": "Nemesis Draft",
+    "category": "game-modes"
+  },
+  {
+    "name": "Nexus Siege",
+    "category": "game-modes"
+  },
+  {
+    "name": "PROJECT: Overcharge",
+    "category": "game-modes"
+  },
+  {
+    "name": "Practice Tool",
+    "category": "game-modes"
+  },
+  {
+    "name": "Co-op vs. AI",
+    "category": "game-modes"
+  },
+  {
+    "name": "Ascension",
+    "category": "game-modes"
+  },
+  {
+    "name": "Triumph",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Presence of Mind",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Coup de Grace",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Manaflow Band",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Bone Plating",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Second Wind",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Demolish",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Last Stand",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Legend: Alacrity",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Biscuit Delivery",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Magical Footwear",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Cosmic Insight",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Scorch",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Gathering Storm",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Transcendence",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Sudden Impact",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Cheap Shot",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Taste of Blood",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Ultimate Hunter",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Cut Down",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Overgrowth",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Conditioning",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Revitalize",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Nimbus Cloak",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Treasure Hunter",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Relentless Hunter",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Legend: Bloodline",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Legend: Haste",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Celerity",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Waterwalking",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Absolute Focus",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Shield Bash",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Font of Life",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Unflinching",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Hextech Flashtraption",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Approach Velocity",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Absorb Life",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Axiom Arcanist",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Cash Back",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Triple Tonic",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Jack of All Trades",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Time Warp Tonic",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Sixth Sense",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Grisly Mementos",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Deep Ward",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Eyeball Collection",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Zombie Ward",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Ghost Poro",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Ingenious Hunter",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Ravenous Hunter",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Overheal",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Nullifying Orb",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Minion Dematerializer",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Future's Market",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Perfect Timing",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Legend: Tenacity",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Chrysalis",
+    "category": "minor-runes"
+  },
+  {
+    "name": "Iron",
+    "category": "ranked-tiers"
+  },
+  {
+    "name": "Bronze",
+    "category": "ranked-tiers"
+  },
+  {
+    "name": "Silver",
+    "category": "ranked-tiers"
+  },
+  {
+    "name": "Gold",
+    "category": "ranked-tiers"
+  },
+  {
+    "name": "Platinum",
+    "category": "ranked-tiers"
+  },
+  {
+    "name": "Diamond",
+    "category": "ranked-tiers"
+  },
+  {
+    "name": "Emerald",
+    "category": "ranked-tiers"
+  },
+  {
+    "name": "Master",
+    "category": "ranked-tiers"
+  },
+  {
+    "name": "Grandmaster",
+    "category": "ranked-tiers"
+  },
+  {
+    "name": "Health Potion",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Control Ward",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Stealth Ward",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Refillable Potion",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Oracle Lens",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Farsight Alteration",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Elixir of Wrath",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Elixir of Sorcery",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Elixir of Iron",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Total Biscuit of Everlasting Will",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Poro-Snax",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Elixir of Avarice",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Elixir of Force",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Elixir of Skill",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Scarecrow Effigy",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Your Cut",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Black Spear",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Oracle's Extract",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Cappa Juice",
+    "category": "consumables-trinkets"
+  },
+  {
+    "name": "Enemy Missing",
+    "category": "rift-pings"
+  },
+  {
+    "name": "On My Way",
+    "category": "rift-pings"
+  },
+  {
+    "name": "Danger",
+    "category": "rift-pings"
+  },
+  {
+    "name": "Assist Me",
+    "category": "rift-pings"
+  },
+  {
+    "name": "Retreat",
+    "category": "rift-pings"
+  },
+  {
+    "name": "Push",
+    "category": "rift-pings"
+  },
+  {
+    "name": "All-In",
+    "category": "rift-pings"
+  },
+  {
+    "name": "Enemy Vision",
+    "category": "rift-pings"
+  },
+  {
+    "name": "Need Vision",
+    "category": "rift-pings"
+  },
+  {
+    "name": "Vision Cleared",
+    "category": "rift-pings"
+  },
+  {
+    "name": "Bait",
+    "category": "rift-pings"
+  },
+  {
+    "name": "Hold",
+    "category": "rift-pings"
+  },
+  {
+    "name": "South Korea",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "China",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "United States",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "France",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "Germany",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "United Kingdom",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "Sweden",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "Iceland",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "Mexico",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "Spain",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "Taiwan",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "Singapore",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "Belgium",
+    "category": "worlds-host-countries"
+  },
+  {
+    "name": "Legends Never Die",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "Warriors",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "RISE",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "GODS",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "Heavy Is The Crown",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "Know My Name",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "Phoenix",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "STAR WALKIN'",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "Burn It All Down",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "Take Over",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "Sacrifice",
+    "category": "worlds-anthems"
+  },
+  {
+    "name": "Worlds Collide",
+    "category": "worlds-anthems"
   }
 ]

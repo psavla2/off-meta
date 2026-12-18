@@ -6104,6 +6104,102 @@
         "Seeker's Armguard"
       ],
       "buildsInto": []
+    },
+    {
+      "name": "Faerie Charm",
+      "aliases": [],
+      "fame": 3,
+      "goldTotal": 200,
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": false,
+      "tags": [
+        "ManaRegen"
+      ],
+      "buildsFrom": []
+    },
+    {
+      "name": "Glowing Mote",
+      "aliases": [],
+      "fame": 4,
+      "goldTotal": 250,
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": false,
+      "tags": [
+        "AbilityHaste"
+      ],
+      "buildsFrom": []
+    },
+    {
+      "name": "Runic Compass",
+      "aliases": [],
+      "fame": 4,
+      "goldTotal": 400,
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": true,
+      "tags": [
+        "Health",
+        "HealthRegen",
+        "ManaRegen"
+      ],
+      "buildsFrom": [
+        "World Atlas"
+      ]
+    },
+    {
+      "name": "Bounty of Worlds",
+      "aliases": [],
+      "fame": 5,
+      "goldTotal": 400,
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": true,
+      "tags": [
+        "Health",
+        "HealthRegen",
+        "ManaRegen"
+      ],
+      "buildsFrom": [
+        "Runic Compass"
+      ]
+    },
+    {
+      "name": "Watchful Wardstone",
+      "aliases": [
+        "wardstone"
+      ],
+      "fame": 4,
+      "goldTotal": 1100,
+      "isCompleted": false,
+      "isBoots": false,
+      "hasActive": false,
+      "tags": [
+        "Health",
+        "Armor",
+        "SpellBlock",
+        "AbilityHaste"
+      ],
+      "buildsFrom": []
+    },
+    {
+      "name": "Vigilant Wardstone",
+      "aliases": [],
+      "fame": 4,
+      "goldTotal": 2300,
+      "isCompleted": true,
+      "isBoots": false,
+      "hasActive": false,
+      "tags": [
+        "Health",
+        "Armor",
+        "SpellBlock",
+        "AbilityHaste"
+      ],
+      "buildsFrom": [
+        "Watchful Wardstone"
+      ]
     }
   ]
 }

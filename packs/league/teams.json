@@ -15,7 +15,8 @@
         "worlds-winner",
         "worlds-finalist",
         "msi-winner",
-        "lck-champion"
+        "lck-champion",
+        "msi-finalist"
       ]
     },
     {
@@ -34,7 +35,9 @@
       "tags": [
         "worlds-winner",
         "worlds-finalist",
-        "lck-champion"
+        "lck-champion",
+        "msi-winner",
+        "msi-finalist"
       ]
     },
     {
@@ -48,7 +51,8 @@
       "region": "lck",
       "tags": [
         "worlds-winner",
-        "worlds-finalist"
+        "worlds-finalist",
+        "msi-finalist"
       ]
     },
     {
@@ -65,8 +69,8 @@
       "tags": [
         "worlds-winner",
         "worlds-finalist",
-        "msi-winner",
-        "lck-champion"
+        "lck-champion",
+        "msi-finalist"
       ]
     },
     {
@@ -92,7 +96,8 @@
       "fame": 4,
       "region": "lck",
       "tags": [
-        "worlds-finalist"
+        "msi-winner",
+        "msi-finalist"
       ]
     },
     {
@@ -149,7 +154,8 @@
         "worlds-winner",
         "worlds-finalist",
         "msi-winner",
-        "lpl-champion"
+        "lpl-champion",
+        "msi-finalist"
       ]
     },
     {
@@ -165,7 +171,8 @@
       "tags": [
         "worlds-finalist",
         "msi-winner",
-        "lpl-champion"
+        "lpl-champion",
+        "msi-finalist"
       ]
     },
     {
@@ -205,8 +212,8 @@
       "region": "lpl",
       "tags": [
         "msi-winner",
-        "worlds-finalist",
-        "lpl-champion"
+        "lpl-champion",
+        "msi-finalist"
       ]
     },
     {
@@ -220,7 +227,8 @@
       "tags": [
         "worlds-winner",
         "worlds-finalist",
-        "lpl-champion"
+        "lpl-champion",
+        "msi-finalist"
       ]
     },
     {
@@ -232,9 +240,7 @@
       "fame": 6,
       "region": "lpl",
       "tags": [
-        "worlds-winner",
-        "worlds-finalist",
-        "lpl-champion"
+        "worlds-finalist"
       ]
     },
     {
@@ -245,7 +251,6 @@
       "fame": 4,
       "region": "lpl",
       "tags": [
-        "worlds-finalist",
         "lpl-champion"
       ]
     },
@@ -256,9 +261,7 @@
       ],
       "fame": 6,
       "region": "lpl",
-      "tags": [
-        "lpl-champion"
-      ]
+      "tags": []
     },
     {
       "name": "Oh My God",
@@ -268,7 +271,7 @@
       "fame": 6,
       "region": "lpl",
       "tags": [
-        "worlds-finalist"
+        "lpl-champion"
       ]
     },
     {
@@ -316,7 +319,8 @@
       "tags": [
         "worlds-winner",
         "worlds-finalist",
-        "lec-champion"
+        "lec-champion",
+        "lec-finalist"
       ]
     },
     {
@@ -329,7 +333,9 @@
       "tags": [
         "worlds-finalist",
         "msi-winner",
-        "lec-champion"
+        "lec-champion",
+        "msi-finalist",
+        "lec-finalist"
       ]
     },
     {
@@ -340,8 +346,8 @@
       "fame": 5,
       "region": "lec",
       "tags": [
-        "msi-winner",
-        "lec-champion"
+        "lec-champion",
+        "lec-finalist"
       ]
     },
     {
@@ -352,7 +358,8 @@
       "fame": 4,
       "region": "lec",
       "tags": [
-        "lec-champion"
+        "lec-champion",
+        "lec-finalist"
       ]
     },
     {
@@ -363,9 +370,7 @@
       ],
       "fame": 4,
       "region": "lec",
-      "tags": [
-        "lec-champion"
-      ]
+      "tags": []
     },
     {
       "name": "Misfits Gaming",
@@ -375,7 +380,9 @@
       ],
       "fame": 6,
       "region": "lec",
-      "tags": []
+      "tags": [
+        "lec-finalist"
+      ]
     },
     {
       "name": "SK Gaming",
@@ -385,7 +392,7 @@
       "fame": 5,
       "region": "lec",
       "tags": [
-        "lec-champion"
+        "lec-finalist"
       ]
     },
     {
@@ -395,7 +402,9 @@
       ],
       "fame": 6,
       "region": "lec",
-      "tags": []
+      "tags": [
+        "lec-finalist"
+      ]
     },
     {
       "name": "Shifters",
@@ -426,7 +435,9 @@
       ],
       "fame": 5,
       "region": "lec",
-      "tags": []
+      "tags": [
+        "lec-finalist"
+      ]
     },
     {
       "name": "Karmine Corp",
@@ -438,7 +449,8 @@
       "fame": 2,
       "region": "lec",
       "tags": [
-        "lec-champion"
+        "lec-champion",
+        "lec-finalist"
       ]
     },
     {
@@ -451,7 +463,8 @@
       "fame": 3,
       "region": "lec",
       "tags": [
-        "lec-champion"
+        "lec-champion",
+        "lec-finalist"
       ]
     },
     {
@@ -484,7 +497,9 @@
       ],
       "fame": 4,
       "region": "lec",
-      "tags": []
+      "tags": [
+        "lec-finalist"
+      ]
     },
     {
       "name": "Splyce",
@@ -493,7 +508,9 @@
       ],
       "fame": 5,
       "region": "lec",
-      "tags": []
+      "tags": [
+        "lec-finalist"
+      ]
     },
     {
       "name": "FC Schalke 04",
@@ -504,7 +521,9 @@
       ],
       "fame": 5,
       "region": "lec",
-      "tags": []
+      "tags": [
+        "lec-finalist"
+      ]
     },
     {
       "name": "H2k-Gaming",
@@ -533,7 +552,6 @@
       "fame": 2,
       "region": "lcs",
       "tags": [
-        "worlds-finalist",
         "lcs-champion"
       ]
     },
@@ -546,7 +564,8 @@
       "fame": 2,
       "region": "lcs",
       "tags": [
-        "lcs-champion"
+        "lcs-champion",
+        "msi-finalist"
       ]
     },
     {
@@ -579,7 +598,6 @@
       "fame": 5,
       "region": "lcs",
       "tags": [
-        "worlds-finalist",
         "lcs-champion"
       ]
     },
@@ -602,8 +620,8 @@
       "fame": 3,
       "region": "lcs",
       "tags": [
-        "msi-winner",
-        "lcs-champion"
+        "lcs-champion",
+        "msi-finalist"
       ]
     },
     {
@@ -636,9 +654,7 @@
       ],
       "fame": 4,
       "region": "pcs",
-      "tags": [
-        "msi-winner"
-      ]
+      "tags": []
     },
     {
       "name": "PSG Talon",
@@ -647,9 +663,7 @@
       ],
       "fame": 6,
       "region": "pcs",
-      "tags": [
-        "msi-winner"
-      ]
+      "tags": []
     },
     {
       "name": "GAM Esports",
@@ -684,6 +698,363 @@
       ],
       "fame": 6,
       "region": "ljl",
+      "tags": []
+    },
+    {
+      "name": "ROX Tigers",
+      "aliases": [
+        "rox",
+        "koo tigers",
+        "ge tigers"
+      ],
+      "fame": 3,
+      "region": "lck",
+      "tags": [
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Azubu Frost",
+      "aliases": [
+        "cj entus frost",
+        "mig frost"
+      ],
+      "fame": 4,
+      "region": "lck",
+      "tags": [
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "CJ Entus",
+      "aliases": [
+        "cj",
+        "azubu blaze",
+        "cj entus blaze"
+      ],
+      "fame": 4,
+      "region": "lck",
+      "tags": []
+    },
+    {
+      "name": "Griffin",
+      "aliases": [
+        "grf"
+      ],
+      "fame": 3,
+      "region": "lck",
+      "tags": []
+    },
+    {
+      "name": "Jin Air Green Wings",
+      "aliases": [
+        "jin air",
+        "jag"
+      ],
+      "fame": 4,
+      "region": "lck",
+      "tags": []
+    },
+    {
+      "name": "NaJin Black Sword",
+      "aliases": [
+        "najin",
+        "najin e-mfire",
+        "najin white shield"
+      ],
+      "fame": 5,
+      "region": "lck",
+      "tags": []
+    },
+    {
+      "name": "MVP",
+      "aliases": [
+        "mvp ozone"
+      ],
+      "fame": 5,
+      "region": "lck",
+      "tags": []
+    },
+    {
+      "name": "Anyone's Legend",
+      "aliases": [
+        "al",
+        "anyones legend"
+      ],
+      "fame": 3,
+      "region": "lpl",
+      "tags": []
+    },
+    {
+      "name": "LGD Gaming",
+      "aliases": [
+        "lgd"
+      ],
+      "fame": 3,
+      "region": "lpl",
+      "tags": [
+        "lpl-champion"
+      ]
+    },
+    {
+      "name": "ThunderTalk Gaming",
+      "aliases": [
+        "tt",
+        "tt gaming"
+      ],
+      "fame": 4,
+      "region": "lpl",
+      "tags": []
+    },
+    {
+      "name": "Ultra Prime",
+      "aliases": [
+        "up",
+        "estar"
+      ],
+      "fame": 5,
+      "region": "lpl",
+      "tags": []
+    },
+    {
+      "name": "Vici Gaming",
+      "aliases": [
+        "vg"
+      ],
+      "fame": 5,
+      "region": "lpl",
+      "tags": []
+    },
+    {
+      "name": "Victory Five",
+      "aliases": [
+        "v5"
+      ],
+      "fame": 4,
+      "region": "lpl",
+      "tags": []
+    },
+    {
+      "name": "Rogue Warriors",
+      "aliases": [
+        "rw"
+      ],
+      "fame": 5,
+      "region": "lpl",
+      "tags": []
+    },
+    {
+      "name": "Snake Esports",
+      "aliases": [
+        "snake"
+      ],
+      "fame": 5,
+      "region": "lpl",
+      "tags": []
+    },
+    {
+      "name": "Natus Vincere",
+      "aliases": [
+        "navi",
+        "na'vi"
+      ],
+      "fame": 3,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Alliance",
+      "aliases": [
+        "all"
+      ],
+      "fame": 4,
+      "region": "lec",
+      "tags": [
+        "lec-champion",
+        "lec-finalist"
+      ]
+    },
+    {
+      "name": "Gambit Gaming",
+      "aliases": [
+        "gambit",
+        "gmb",
+        "moscow five",
+        "m5"
+      ],
+      "fame": 3,
+      "region": "lec",
+      "tags": [
+        "lec-finalist"
+      ]
+    },
+    {
+      "name": "against All authority",
+      "aliases": [
+        "aaa"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": [
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Copenhagen Wolves",
+      "aliases": [
+        "cw"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Team ROCCAT",
+      "aliases": [
+        "roccat",
+        "roc"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Giants Gaming",
+      "aliases": [
+        "giants",
+        "gia"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Excel Esports",
+      "aliases": [
+        "excel",
+        "xl"
+      ],
+      "fame": 4,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "Elements",
+      "aliases": [
+        "el"
+      ],
+      "fame": 5,
+      "region": "lec",
+      "tags": []
+    },
+    {
+      "name": "NRG",
+      "aliases": [
+        "nrg esports"
+      ],
+      "fame": 3,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "Immortals",
+      "aliases": [
+        "imt"
+      ],
+      "fame": 3,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "Shopify Rebellion",
+      "aliases": [
+        "shopify",
+        "sr"
+      ],
+      "fame": 4,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "Golden Guardians",
+      "aliases": [
+        "gg",
+        "ggs"
+      ],
+      "fame": 4,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "Echo Fox",
+      "aliases": [
+        "fox"
+      ],
+      "fame": 4,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "Clutch Gaming",
+      "aliases": [
+        "cg",
+        "clutch"
+      ],
+      "fame": 4,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "Team Curse",
+      "aliases": [
+        "curse",
+        "crs"
+      ],
+      "fame": 4,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "Disguised",
+      "aliases": [
+        "dsg"
+      ],
+      "fame": 4,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "LYON",
+      "aliases": [
+        "lyon gaming"
+      ],
+      "fame": 5,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "OpTic Gaming",
+      "aliases": [
+        "optic"
+      ],
+      "fame": 4,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "Phoenix1",
+      "aliases": [
+        "p1"
+      ],
+      "fame": 5,
+      "region": "lcs",
+      "tags": []
+    },
+    {
+      "name": "LMQ",
+      "aliases": [],
+      "fame": 5,
+      "region": "lcs",
       "tags": []
     }
   ]

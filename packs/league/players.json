@@ -16,7 +16,8 @@
         "worlds-winner",
         "msi-winner",
         "worlds-mvp",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -31,7 +32,9 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist",
+        "msi-winner"
       ]
     },
     {
@@ -47,7 +50,8 @@
       "tags": [
         "worlds-winner",
         "msi-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -63,7 +67,8 @@
       "tags": [
         "worlds-winner",
         "msi-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -79,7 +84,8 @@
       "tags": [
         "worlds-winner",
         "worlds-mvp",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -94,7 +100,9 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist",
+        "msi-winner"
       ]
     },
     {
@@ -110,7 +118,8 @@
       "tags": [
         "worlds-winner",
         "lck",
-        "lcs"
+        "lcs",
+        "worlds-finalist"
       ]
     },
     {
@@ -125,7 +134,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -138,7 +148,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -156,7 +167,8 @@
         "worlds-winner",
         "msi-winner",
         "lck",
-        "worlds-mvp"
+        "worlds-mvp",
+        "worlds-finalist"
       ]
     },
     {
@@ -171,8 +183,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "msi-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -187,8 +199,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "msi-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -205,7 +217,8 @@
         "worlds-winner",
         "msi-winner",
         "lck",
-        "worlds-mvp"
+        "worlds-mvp",
+        "worlds-finalist"
       ]
     },
     {
@@ -221,7 +234,9 @@
       "tags": [
         "worlds-winner",
         "worlds-mvp",
-        "lck"
+        "lck",
+        "worlds-finalist",
+        "msi-winner"
       ]
     },
     {
@@ -237,7 +252,8 @@
       "tags": [
         "worlds-winner",
         "lck",
-        "lcs"
+        "lcs",
+        "worlds-finalist"
       ]
     },
     {
@@ -252,7 +268,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -267,7 +284,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -282,7 +300,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -298,7 +317,9 @@
       "tags": [
         "worlds-winner",
         "worlds-mvp",
-        "lck"
+        "lck",
+        "worlds-finalist",
+        "msi-winner"
       ]
     },
     {
@@ -313,7 +334,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -328,7 +350,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -343,7 +366,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -357,8 +381,8 @@
         "top"
       ],
       "tags": [
-        "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -374,7 +398,8 @@
       "tags": [
         "worlds-winner",
         "lck",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -389,7 +414,9 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist",
+        "msi-winner"
       ]
     },
     {
@@ -404,7 +431,9 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist",
+        "msi-winner"
       ]
     },
     {
@@ -419,7 +448,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -435,7 +465,8 @@
       "tags": [
         "worlds-winner",
         "lck",
-        "worlds-mvp"
+        "worlds-mvp",
+        "worlds-finalist"
       ]
     },
     {
@@ -449,7 +480,8 @@
         "mid"
       ],
       "tags": [
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -464,7 +496,8 @@
       ],
       "tags": [
         "worlds-finalist",
-        "lck"
+        "lck",
+        "msi-winner"
       ]
     },
     {
@@ -480,7 +513,8 @@
       "tags": [
         "worlds-winner",
         "lck",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -496,7 +530,8 @@
       "tags": [
         "worlds-winner",
         "msi-winner",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -512,7 +547,8 @@
       "tags": [
         "worlds-winner",
         "worlds-mvp",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -527,7 +563,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -542,7 +579,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -557,7 +595,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -573,7 +612,8 @@
       "tags": [
         "worlds-winner",
         "lpl",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -606,7 +646,8 @@
       "tags": [
         "worlds-winner",
         "lpl",
-        "worlds-mvp"
+        "worlds-mvp",
+        "worlds-finalist"
       ]
     },
     {
@@ -621,7 +662,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -637,7 +679,8 @@
       "tags": [
         "worlds-winner",
         "worlds-mvp",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -652,7 +695,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -667,7 +711,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -682,7 +727,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -697,7 +743,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -729,7 +776,8 @@
       "tags": [
         "worlds-winner",
         "worlds-mvp",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -745,7 +793,8 @@
       "tags": [
         "worlds-winner",
         "lck",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -760,7 +809,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -775,7 +825,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -791,7 +842,8 @@
       "tags": [
         "worlds-winner",
         "msi-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -807,7 +859,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lec"
+        "lec",
+        "worlds-finalist"
       ]
     },
     {
@@ -918,7 +971,6 @@
         "top"
       ],
       "tags": [
-        "worlds-winner",
         "worlds-finalist",
         "lec"
       ]
@@ -978,7 +1030,6 @@
         "adc"
       ],
       "tags": [
-        "worlds-finalist",
         "lcs"
       ]
     },
@@ -1009,7 +1060,8 @@
       "tags": [
         "worlds-winner",
         "worlds-finalist",
-        "lpl"
+        "lpl",
+        "msi-winner"
       ]
     },
     {
@@ -1054,7 +1106,6 @@
         "jungle"
       ],
       "tags": [
-        "worlds-finalist",
         "msi-winner",
         "lpl"
       ]
@@ -1120,7 +1171,8 @@
       "tags": [
         "worlds-winner",
         "worlds-mvp",
-        "pcs"
+        "pcs",
+        "worlds-finalist"
       ]
     },
     {
@@ -1135,7 +1187,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "pcs"
+        "pcs",
+        "worlds-finalist"
       ]
     },
     {
@@ -1149,8 +1202,8 @@
         "adc"
       ],
       "tags": [
-        "worlds-finalist",
-        "lck"
+        "lck",
+        "msi-winner"
       ]
     },
     {
@@ -1164,8 +1217,8 @@
         "support"
       ],
       "tags": [
-        "worlds-finalist",
-        "lck"
+        "lck",
+        "msi-winner"
       ]
     },
     {
@@ -1183,7 +1236,8 @@
         "worlds-winner",
         "worlds-mvp",
         "worlds-finalist",
-        "lpl"
+        "lpl",
+        "msi-winner"
       ]
     },
     {
@@ -1197,8 +1251,8 @@
         "top"
       ],
       "tags": [
-        "worlds-finalist",
-        "lpl"
+        "lpl",
+        "msi-winner"
       ]
     },
     {
@@ -1212,8 +1266,6 @@
         "mid"
       ],
       "tags": [
-        "worlds-finalist",
-        "msi-winner",
         "lpl"
       ]
     },
@@ -1230,7 +1282,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lec"
+        "lec",
+        "worlds-finalist"
       ]
     },
     {
@@ -1263,7 +1316,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lec"
+        "lec",
+        "worlds-finalist"
       ]
     },
     {
@@ -1278,7 +1332,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "pcs"
+        "pcs",
+        "worlds-finalist"
       ]
     },
     {
@@ -1293,7 +1348,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lec"
+        "lec",
+        "worlds-finalist"
       ]
     },
     {
@@ -1309,7 +1365,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "pcs"
+        "pcs",
+        "worlds-finalist"
       ]
     },
     {
@@ -1326,7 +1383,8 @@
       "tags": [
         "worlds-winner",
         "worlds-mvp",
-        "lec"
+        "lec",
+        "worlds-finalist"
       ]
     },
     {
@@ -1343,7 +1401,8 @@
       "tags": [
         "worlds-winner",
         "lck",
-        "lpl"
+        "lpl",
+        "worlds-finalist"
       ]
     },
     {
@@ -1358,7 +1417,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -1373,7 +1433,9 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist",
+        "msi-winner"
       ]
     },
     {
@@ -1388,7 +1450,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -1403,7 +1466,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "pcs"
+        "pcs",
+        "worlds-finalist"
       ]
     },
     {
@@ -1420,7 +1484,8 @@
       "tags": [
         "worlds-winner",
         "lpl",
-        "pcs"
+        "pcs",
+        "worlds-finalist"
       ]
     },
     {
@@ -1435,7 +1500,8 @@
       ],
       "tags": [
         "worlds-winner",
-        "lck"
+        "lck",
+        "worlds-finalist"
       ]
     },
     {
@@ -2002,7 +2068,8 @@
         "lec",
         "lcs",
         "lck",
-        "worlds-finalist"
+        "worlds-finalist",
+        "msi-winner"
       ]
     },
     {
@@ -2187,6 +2254,1661 @@
       ],
       "tags": [
         "lec"
+      ]
+    },
+    {
+      "name": "Kiin",
+      "aliases": [
+        "kim gi-in"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lck",
+        "msi-winner",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Kanavi",
+      "aliases": [
+        "seo jin-hyeok"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lpl",
+        "lck",
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "Delight",
+      "aliases": [
+        "yoo hwan-joong"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lck",
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "Duro",
+      "aliases": [
+        "joo min-kyu"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lck",
+        "msi-winner",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Peanut",
+      "aliases": [
+        "han wang-ho"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lck",
+        "lpl",
+        "msi-winner",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Cuzz",
+      "aliases": [
+        "moon woo-chan"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lck",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "deokdam",
+      "aliases": [
+        "seo dae-gil"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lck",
+        "lpl",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "PerfecT",
+      "aliases": [
+        "lee seung-min"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lck",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Peter",
+      "aliases": [
+        "jeong yoon-su"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lck",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Smeb",
+      "aliases": [
+        "song kyung-ho"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lck",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "PraY",
+      "aliases": [
+        "kim jong-in"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lck",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "GorillA",
+      "aliases": [
+        "kang beom-hyun"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lck",
+        "lec",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Kuro",
+      "aliases": [
+        "lee seo-haeng"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lck",
+        "lpl",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "MadLife",
+      "aliases": [
+        "hong min-gi"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lck",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Shy",
+      "aliases": [
+        "park sang-myeon"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lck",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Score",
+      "aliases": [
+        "go dong-bin"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lck"
+      ]
+    },
+    {
+      "name": "Tarzan",
+      "aliases": [
+        "lee seung-yong"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lck",
+        "lpl"
+      ]
+    },
+    {
+      "name": "InSec",
+      "aliases": [
+        "choi in-seok"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lck",
+        "lpl",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Flame",
+      "aliases": [
+        "lee ho-jong"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lck",
+        "lpl",
+        "lcs"
+      ]
+    },
+    {
+      "name": "KakAO",
+      "aliases": [
+        "lee byeong-kwon"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lck",
+        "lpl",
+        "lec"
+      ]
+    },
+    {
+      "name": "Aiming",
+      "aliases": [
+        "kim ha-ram"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lck",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Teddy",
+      "aliases": [
+        "park jin-seong"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lck"
+      ]
+    },
+    {
+      "name": "Clid",
+      "aliases": [
+        "kim tae-min"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lck",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Morgan",
+      "aliases": [
+        "park ru-han"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lck",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Kellin",
+      "aliases": [
+        "kim hyeong-gyu"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lck"
+      ]
+    },
+    {
+      "name": "Lucid",
+      "aliases": [
+        "choi yong-hyeok"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lck"
+      ]
+    },
+    {
+      "name": "Siwoo",
+      "aliases": [
+        "jeon si-woo"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lck"
+      ]
+    },
+    {
+      "name": "Diable",
+      "aliases": [
+        "nam dae-geun"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lck"
+      ]
+    },
+    {
+      "name": "Clozer",
+      "aliases": [
+        "lee ju-hyeon"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lck"
+      ]
+    },
+    {
+      "name": "Life",
+      "aliases": [
+        "kim jeong-min"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lck",
+        "lpl"
+      ]
+    },
+    {
+      "name": "Clearlove",
+      "aliases": [
+        "ming kai"
+      ],
+      "fame": 2,
+      "country": "cn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lpl",
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "Koro1",
+      "aliases": [
+        "tong yang"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lpl",
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "Mlxg",
+      "aliases": [
+        "liu shiyu"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lpl",
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "Karsa",
+      "aliases": [
+        "hung hau-hsuan"
+      ],
+      "fame": 2,
+      "country": "tw",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lpl",
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "Letme",
+      "aliases": [
+        "yan junze"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lpl",
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "Cryin",
+      "aliases": [
+        "yuan chengwei"
+      ],
+      "fame": 5,
+      "country": "cn",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lpl",
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "MISSING",
+      "aliases": [
+        "lou yunfeng"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lpl",
+        "msi-winner"
+      ]
+    },
+    {
+      "name": "SofM",
+      "aliases": [
+        "le quang duy"
+      ],
+      "fame": 3,
+      "country": "vn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lpl",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "huanfeng",
+      "aliases": [
+        "tang huanfeng"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lpl",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "SwordArt",
+      "aliases": [
+        "hu shuo-chieh"
+      ],
+      "fame": 3,
+      "country": "tw",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lpl",
+        "lcs",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Angel",
+      "aliases": [
+        "xiang tao"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lpl",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Light",
+      "aliases": [
+        "wang guangyu"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lpl",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Weiwei",
+      "aliases": [
+        "wei bohan"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lpl",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Creme",
+      "aliases": [
+        "lin jian"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "Shanks",
+      "aliases": [
+        "cui xiaojun"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "Hope",
+      "aliases": [
+        "wang jie"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "Breathe",
+      "aliases": [
+        "chen chen"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "Zika",
+      "aliases": [
+        "tang huayu"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "Ale",
+      "aliases": [
+        "hu jiale"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "Hang",
+      "aliases": [
+        "fu minghang"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "Kael",
+      "aliases": [
+        "kim jin-hong"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lck",
+        "lpl"
+      ]
+    },
+    {
+      "name": "WeiXiao",
+      "aliases": [
+        "gao xuecheng"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "Misaya",
+      "aliases": [
+        "yu jingxi"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "xiye",
+      "aliases": [
+        "su hanwei"
+      ],
+      "fame": 4,
+      "country": "cn",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lpl"
+      ]
+    },
+    {
+      "name": "Zero",
+      "aliases": [
+        "yoon kyung-sub"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lpl",
+        "lck",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Tabe",
+      "aliases": [
+        "wong pak kan"
+      ],
+      "fame": 3,
+      "country": "hk",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lpl",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Meteos",
+      "aliases": [
+        "william hartman"
+      ],
+      "fame": 2,
+      "country": "us",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Hai",
+      "aliases": [
+        "hai du lam"
+      ],
+      "fame": 2,
+      "country": "us",
+      "roles": [
+        "mid",
+        "jungle",
+        "support"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "WildTurtle",
+      "aliases": [
+        "jason tran"
+      ],
+      "fame": 2,
+      "country": "ca",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Xmithie",
+      "aliases": [
+        "jake puchero"
+      ],
+      "fame": 2,
+      "country": "ph",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Aphromoo",
+      "aliases": [
+        "zaqueri black"
+      ],
+      "fame": 2,
+      "country": "us",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Dyrus",
+      "aliases": [
+        "marcus hill"
+      ],
+      "fame": 2,
+      "country": "us",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Jensen",
+      "aliases": [
+        "nicolaj jensen",
+        "incarnati0n"
+      ],
+      "fame": 2,
+      "country": "dk",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Svenskeren",
+      "aliases": [
+        "dennis johnsen"
+      ],
+      "fame": 3,
+      "country": "dk",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Santorin",
+      "aliases": [
+        "lucas tao kilmer larsen"
+      ],
+      "fame": 3,
+      "country": "dk",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lcs",
+        "lec"
+      ]
+    },
+    {
+      "name": "Vulcan",
+      "aliases": [
+        "philippe laflamme"
+      ],
+      "fame": 3,
+      "country": "ca",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Licorice",
+      "aliases": [
+        "eric ritchie"
+      ],
+      "fame": 3,
+      "country": "ca",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "FBI",
+      "aliases": [
+        "ian victor huang"
+      ],
+      "fame": 3,
+      "country": "au",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Spica",
+      "aliases": [
+        "mingyi lu"
+      ],
+      "fame": 3,
+      "country": "cn",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Biofrost",
+      "aliases": [
+        "vincent wang"
+      ],
+      "fame": 3,
+      "country": "ca",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Hauntzer",
+      "aliases": [
+        "kevin yarnell"
+      ],
+      "fame": 3,
+      "country": "us",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Pobelter",
+      "aliases": [
+        "eugene park"
+      ],
+      "fame": 3,
+      "country": "us",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Stixxay",
+      "aliases": [
+        "trevor hayes"
+      ],
+      "fame": 4,
+      "country": "us",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Darshan",
+      "aliases": [
+        "zionspartan",
+        "darshan upadhyaya"
+      ],
+      "fame": 4,
+      "country": "ca",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "LemonNation",
+      "aliases": [
+        "daerek hart"
+      ],
+      "fame": 4,
+      "country": "us",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Balls",
+      "aliases": [
+        "an le"
+      ],
+      "fame": 4,
+      "country": "us",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Contractz",
+      "aliases": [
+        "juan arturo garcia"
+      ],
+      "fame": 4,
+      "country": "us",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "APA",
+      "aliases": [
+        "eain stearns"
+      ],
+      "fame": 3,
+      "country": "us",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Yeon",
+      "aliases": [
+        "sean sung"
+      ],
+      "fame": 3,
+      "country": "us",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Massu",
+      "aliases": [
+        "fahad abdulmalek"
+      ],
+      "fame": 3,
+      "country": "ca",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Busio",
+      "aliases": [
+        "alan cwalina"
+      ],
+      "fame": 4,
+      "country": "us",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Quad",
+      "aliases": [
+        "song su-hyeong"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lck",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Berserker",
+      "aliases": [
+        "kim min-cheol"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lcs",
+        "lck"
+      ]
+    },
+    {
+      "name": "Fudge",
+      "aliases": [
+        "ibrahim allami"
+      ],
+      "fame": 3,
+      "country": "au",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Closer",
+      "aliases": [
+        "can celik"
+      ],
+      "fame": 4,
+      "country": "tr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lcs",
+        "lec"
+      ]
+    },
+    {
+      "name": "River",
+      "aliases": [
+        "kim dong-woo"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Sniper",
+      "aliases": [
+        "rayan shoura"
+      ],
+      "fame": 4,
+      "country": "ca",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lcs"
+      ]
+    },
+    {
+      "name": "Selfmade",
+      "aliases": [
+        "oskar boderek"
+      ],
+      "fame": 3,
+      "country": "pl",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Trick",
+      "aliases": [
+        "kim gang-yun"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec",
+        "lck"
+      ]
+    },
+    {
+      "name": "SkewMond",
+      "aliases": [
+        "rudy semaan"
+      ],
+      "fame": 4,
+      "country": "fr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Sheo",
+      "aliases": [
+        "theo borile"
+      ],
+      "fame": 4,
+      "country": "fr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Malrang",
+      "aliases": [
+        "kim geun-seong"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "jungle"
+      ],
+      "tags": [
+        "lec",
+        "lck"
+      ]
+    },
+    {
+      "name": "Vetheo",
+      "aliases": [
+        "vincent berrie"
+      ],
+      "fame": 4,
+      "country": "fr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Abbedagge",
+      "aliases": [
+        "felix braun"
+      ],
+      "fame": 4,
+      "country": "de",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Vladi",
+      "aliases": [
+        "vladimiros kourtidis"
+      ],
+      "fame": 4,
+      "country": "gr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Jackies",
+      "aliases": [
+        "adam jerabek"
+      ],
+      "fame": 4,
+      "country": "cz",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "nuc",
+      "aliases": [
+        "ilias bizriken"
+      ],
+      "fame": 4,
+      "country": "fr",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "PowerOfEvil",
+      "aliases": [
+        "poe",
+        "tristan schrage"
+      ],
+      "fame": 3,
+      "country": "de",
+      "roles": [
+        "mid"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Patrik",
+      "aliases": [
+        "patrik jiru"
+      ],
+      "fame": 4,
+      "country": "cz",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Comp",
+      "aliases": [
+        "markos stamkopoulos"
+      ],
+      "fame": 4,
+      "country": "gr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Supa",
+      "aliases": [
+        "david martinez garcia"
+      ],
+      "fame": 4,
+      "country": "es",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Noah",
+      "aliases": [
+        "oh hyeon-taek"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec",
+        "lck"
+      ]
+    },
+    {
+      "name": "Ice",
+      "aliases": [
+        "yoon sang-hoon"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec",
+        "lck"
+      ]
+    },
+    {
+      "name": "Crownie",
+      "aliases": [
+        "jus marusic"
+      ],
+      "fame": 4,
+      "country": "si",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Flakked",
+      "aliases": [
+        "victor lirola"
+      ],
+      "fame": 4,
+      "country": "es",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Genja",
+      "aliases": [
+        "evgeny andryushin"
+      ],
+      "fame": 4,
+      "country": "ru",
+      "roles": [
+        "adc"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Edward",
+      "aliases": [
+        "gosu pepper",
+        "edward abgaryan"
+      ],
+      "fame": 4,
+      "country": "am",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Kaiser",
+      "aliases": [
+        "norman kaiser"
+      ],
+      "fame": 3,
+      "country": "de",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Alvaro",
+      "aliases": [
+        "alvaro fernandez del amo"
+      ],
+      "fame": 4,
+      "country": "es",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Jun",
+      "aliases": [
+        "yoon se-jun"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec",
+        "lck"
+      ]
+    },
+    {
+      "name": "Targamas",
+      "aliases": [
+        "raphael crabbe"
+      ],
+      "fame": 4,
+      "country": "be",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Vander",
+      "aliases": [
+        "oskar bogdan"
+      ],
+      "fame": 4,
+      "country": "pl",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "IgNar",
+      "aliases": [
+        "lee dong-geun"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "support"
+      ],
+      "tags": [
+        "lec",
+        "lcs",
+        "lck"
       ]
     }
   ]
