@@ -332,7 +332,8 @@
       "isBoots": true
     },
     "fameOverrides": {
-      "Swiftmarch": 5
+      "Swiftmarch": 5,
+      "Armored Advance": 6
     }
   },
   {
@@ -341,6 +342,9 @@
     "source": "items",
     "filter": {
       "itemTag": "LifeSteal"
+    },
+    "fameOverrides": {
+      "Endless Hunger": 6
     }
   },
   {
@@ -351,9 +355,7 @@
       "itemTag": "CriticalStrike"
     },
     "fameOverrides": {
-      "Atma's Reckoning": 5,
-      "Fiendhunter Bolts": 5,
-      "Sword of the Divine": 5
+      "Fiendhunter Bolts": 5
     }
   },
   {
@@ -364,7 +366,6 @@
       "itemTag": "Armor"
     },
     "fameOverrides": {
-      "Demon King's Crown": 5,
       "Shield of Molten Stone": 5
     }
   },
@@ -376,7 +377,7 @@
       "itemTag": "SpellBlock"
     },
     "fameOverrides": {
-      "Bandlepipes": 5,
+      "Bandlepipes": 6,
       "Null-Magic Mantle": 2,
       "Negatron Cloak": 4,
       "Verdant Barrier": 5
@@ -398,8 +399,7 @@
       "itemTag": "AttackSpeed"
     },
     "fameOverrides": {
-      "Bandlepipes": 5,
-      "Demon King's Crown": 5
+      "Bandlepipes": 5
     }
   },
   {
@@ -410,8 +410,7 @@
       "itemTag": "MagicPenetration"
     },
     "fameOverrides": {
-      "Bloodletter's Curse": 5,
-      "Gambler's Blade": 5
+      "Bloodletter's Curse": 6
     }
   },
   {
@@ -420,10 +419,6 @@
     "source": "items",
     "filter": {
       "itemTag": "ArmorPenetration"
-    },
-    "fameOverrides": {
-      "Flesheater": 5,
-      "Gambler's Blade": 5
     }
   },
   {
@@ -575,7 +570,7 @@
   },
   {
     "id": "player-lec",
-    "text": "Name a European pro player",
+    "text": "Name a pro player who has played in the LEC / EU LCS",
     "hint": "Players who have competed in the LEC or EU LCS",
     "source": "players",
     "filter": {
@@ -969,7 +964,8 @@
     },
     "fameOverrides": {
       "Seraphine": 4,
-      "Milio": 5
+      "Milio": 5,
+      "Ivern": 5
     }
   },
   {
@@ -1016,7 +1012,7 @@
       "isCompleted": true
     },
     "fameOverrides": {
-      "Bandlepipes": 5,
+      "Bandlepipes": 6,
       "Fiendhunter Bolts": 5
     }
   },
@@ -2823,7 +2819,8 @@
       "champRole": "DIVER"
     },
     "fameOverrides": {
-      "Wukong": 6
+      "Wukong": 6,
+      "Kled": 5
     }
   },
   {
@@ -3029,18 +3026,12 @@
       "isBoots": false
     },
     "fameOverrides": {
-      "Atma's Reckoning": 5,
       "Bandlepipes": 5,
       "Bastionbreaker": 5,
       "Bloodletter's Curse": 5,
-      "Cloak of Starry Night": 5,
-      "Demon King's Crown": 5,
       "Fiendhunter Bolts": 5,
-      "Flesheater": 5,
-      "Gambler's Blade": 5,
       "Hexoptics C44": 5,
       "Shield of Molten Stone": 5,
-      "Sword of the Divine": 5,
       "Winter's Approach": 5
     }
   },
@@ -3052,11 +3043,8 @@
       "itemTag": "Health"
     },
     "fameOverrides": {
-      "Atma's Reckoning": 5,
       "Bandlepipes": 5,
       "Bloodletter's Curse": 5,
-      "Cloak of Starry Night": 5,
-      "Demon King's Crown": 5,
       "Shield of Molten Stone": 5,
       "Winter's Approach": 5
     }
@@ -3069,10 +3057,7 @@
       "itemTag": "Damage"
     },
     "fameOverrides": {
-      "Bastionbreaker": 5,
-      "Demon King's Crown": 5,
-      "Flesheater": 5,
-      "Gambler's Blade": 5,
+      "Bastionbreaker": 6,
       "Hexoptics C44": 5
     }
   },
@@ -3085,8 +3070,7 @@
     },
     "fameOverrides": {
       "Bloodletter's Curse": 5,
-      "Demon King's Crown": 5,
-      "Flesheater": 5
+      "Actualizer": 6
     }
   },
   {
@@ -3099,9 +3083,8 @@
     "fameOverrides": {
       "Bandlepipes": 5,
       "Bastionbreaker": 5,
-      "Demon King's Crown": 5,
       "Fiendhunter Bolts": 5,
-      "Gambler's Blade": 5
+      "Bloodletter's Curse": 5
     }
   },
   {
@@ -3114,14 +3097,8 @@
       "maxGold": 2500
     },
     "fameOverrides": {
-      "Atma's Reckoning": 5,
       "Bandlepipes": 5,
-      "Cloak of Starry Night": 5,
-      "Demon King's Crown": 5,
-      "Flesheater": 5,
-      "Gambler's Blade": 5,
       "Shield of Molten Stone": 5,
-      "Sword of the Divine": 5,
       "Winter's Approach": 5,
       "Bloodsong": 1,
       "Celestial Opposition": 2
@@ -6095,7 +6072,7 @@
       ]
     },
     "fameOverrides": {
-      "Bloodletter's Curse": 5,
+      "Bloodletter's Curse": 6,
       "Liandry's Torment": 1
     }
   },
@@ -6109,6 +6086,10 @@
         "Health",
         "Damage"
       ]
+    },
+    "fameOverrides": {
+      "Overlord's Bloodmail": 6,
+      "Chempunk Chainsword": 5
     }
   },
   {
@@ -6124,7 +6105,6 @@
     },
     "fameOverrides": {
       "Bandlepipes": 5,
-      "Demon King's Crown": 5,
       "Randuin's Omen": 1
     }
   },
@@ -6140,8 +6120,9 @@
       ]
     },
     "fameOverrides": {
-      "Bandlepipes": 5,
-      "Abyssal Mask": 1
+      "Bandlepipes": 6,
+      "Abyssal Mask": 1,
+      "Hollow Radiance": 5
     }
   },
   {
@@ -6166,6 +6147,10 @@
         "Damage",
         "AttackSpeed"
       ]
+    },
+    "fameOverrides": {
+      "Yun Tal Wildarrows": 6,
+      "Experimental Hexplate": 5
     }
   },
   {
@@ -6180,7 +6165,7 @@
       ]
     },
     "fameOverrides": {
-      "Hexoptics C44": 5
+      "Hexoptics C44": 6
     }
   },
   {
@@ -6211,30 +6196,30 @@
     },
     "fameOverrides": {
       "Experimental Hexplate": 3,
-      "Hullbreaker": 5
+      "Hullbreaker": 6,
+      "Mercurial Scimitar": 5
     }
   },
   {
     "id": "item-ap-mana",
-    "text": "Name a completed item that gives both AP and Mana",
+    "text": "Name an item that gives both AP and Mana",
     "source": "items",
     "filter": {
-      "isCompleted": true,
       "itemTags": [
         "SpellDamage",
         "Mana"
       ]
     },
     "fameOverrides": {
-      "Crown of the Shattered Queen": 6
+      "Actualizer": 6,
+      "Archangel's Staff": 5
     }
   },
   {
     "id": "item-ap-ms",
-    "text": "Name a completed item that gives both AP and Movement Speed",
+    "text": "Name an item that gives both AP and Movement Speed",
     "source": "items",
     "filter": {
-      "isCompleted": true,
       "itemTags": [
         "SpellDamage",
         "NonbootsMovement"
@@ -6242,8 +6227,8 @@
     },
     "fameOverrides": {
       "Shurelya's Battlesong": 6,
-      "Statikk Shiv": 1,
-      "Cosmic Drive": 5
+      "Cosmic Drive": 5,
+      "Ardent Censer": 1
     }
   },
   {
@@ -6273,8 +6258,9 @@
       ]
     },
     "fameOverrides": {
-      "Bandlepipes": 5,
-      "Death's Dance": 1
+      "Bandlepipes": 6,
+      "Death's Dance": 1,
+      "Iceborn Gauntlet": 5
     }
   },
   {
@@ -6289,7 +6275,8 @@
       ]
     },
     "fameOverrides": {
-      "Abyssal Mask": 1
+      "Abyssal Mask": 1,
+      "Hollow Radiance": 5
     }
   },
   {

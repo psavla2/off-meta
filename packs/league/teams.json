@@ -817,15 +817,6 @@
       "tags": []
     },
     {
-      "name": "Vici Gaming",
-      "aliases": [
-        "vg"
-      ],
-      "fame": 5,
-      "region": "lpl",
-      "tags": []
-    },
-    {
       "name": "Victory Five",
       "aliases": [
         "v5"
@@ -915,26 +906,6 @@
         "roc"
       ],
       "fame": 5,
-      "region": "lec",
-      "tags": []
-    },
-    {
-      "name": "Giants Gaming",
-      "aliases": [
-        "giants",
-        "gia"
-      ],
-      "fame": 5,
-      "region": "lec",
-      "tags": []
-    },
-    {
-      "name": "Excel Esports",
-      "aliases": [
-        "excel",
-        "xl"
-      ],
-      "fame": 4,
       "region": "lec",
       "tags": []
     },

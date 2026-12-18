@@ -724,10 +724,6 @@
     "category": "item"
   },
   {
-    "name": "Atma's Reckoning",
-    "category": "item"
-  },
-  {
     "name": "Axiom Arc",
     "category": "item"
   },
@@ -836,10 +832,6 @@
     "category": "item"
   },
   {
-    "name": "Cloak of Starry Night",
-    "category": "item"
-  },
-  {
     "name": "Cloth Armor",
     "category": "item"
   },
@@ -853,14 +845,6 @@
   },
   {
     "name": "Crimson Lucidity",
-    "category": "item"
-  },
-  {
-    "name": "Crown of the Shattered Queen",
-    "category": "item"
-  },
-  {
-    "name": "Cruelty",
     "category": "item"
   },
   {
@@ -896,23 +880,11 @@
     "category": "item"
   },
   {
-    "name": "Demon King's Crown",
-    "category": "item"
-  },
-  {
     "name": "Diadem of Songs",
     "category": "item"
   },
   {
     "name": "Doran's Blade",
-    "category": "item"
-  },
-  {
-    "name": "Doran's Bow",
-    "category": "item"
-  },
-  {
-    "name": "Doran's Helm",
     "category": "item"
   },
   {
@@ -988,10 +960,6 @@
     "category": "item"
   },
   {
-    "name": "Flesheater",
-    "category": "item"
-  },
-  {
     "name": "Forbidden Idol",
     "category": "item"
   },
@@ -1004,14 +972,6 @@
     "category": "item"
   },
   {
-    "name": "Gambler's Blade",
-    "category": "item"
-  },
-  {
-    "name": "Gargoyle Stoneplate",
-    "category": "item"
-  },
-  {
     "name": "Giant's Belt",
     "category": "item"
   },
@@ -1020,27 +980,7 @@
     "category": "item"
   },
   {
-    "name": "Gluttonous Greaves",
-    "category": "item"
-  },
-  {
     "name": "Guardian Angel",
-    "category": "item"
-  },
-  {
-    "name": "Guardian's Blade",
-    "category": "item"
-  },
-  {
-    "name": "Guardian's Hammer",
-    "category": "item"
-  },
-  {
-    "name": "Guardian's Horn",
-    "category": "item"
-  },
-  {
-    "name": "Guardian's Orb",
     "category": "item"
   },
   {
@@ -1109,10 +1049,6 @@
   },
   {
     "name": "Iceborn Gauntlet",
-    "category": "item"
-  },
-  {
-    "name": "Immortal Path",
     "category": "item"
   },
   {
@@ -1465,10 +1401,6 @@
   },
   {
     "name": "Sword of Blossoming Dawn",
-    "category": "item"
-  },
-  {
-    "name": "Sword of the Divine",
     "category": "item"
   },
   {
@@ -1900,10 +1832,6 @@
     "category": "team"
   },
   {
-    "name": "Vici Gaming",
-    "category": "team"
-  },
-  {
     "name": "Victory Five",
     "category": "team"
   },
@@ -1937,14 +1865,6 @@
   },
   {
     "name": "Team ROCCAT",
-    "category": "team"
-  },
-  {
-    "name": "Giants Gaming",
-    "category": "team"
-  },
-  {
-    "name": "Excel Esports",
     "category": "team"
   },
   {

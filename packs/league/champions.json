@@ -835,7 +835,8 @@
       "attackType": "MELEE",
       "roles": [
         "ASSASSIN",
-        "FIGHTER"
+        "FIGHTER",
+        "BURST"
       ],
       "releaseDate": "2011-11-15"
     },
@@ -1069,7 +1070,8 @@
       "roles": [
         "ARTILLERY",
         "MAGE",
-        "SUPPORT"
+        "SUPPORT",
+        "BURST"
       ],
       "releaseDate": "2023-12-05"
     },
@@ -1141,7 +1143,8 @@
       "roles": [
         "CATCHER",
         "MAGE",
-        "SUPPORT"
+        "SUPPORT",
+        "ENCHANTER"
       ],
       "releaseDate": "2016-10-05"
     },
@@ -1494,7 +1497,8 @@
       "roles": [
         "ASSASSIN",
         "FIGHTER",
-        "SKIRMISHER"
+        "SKIRMISHER",
+        "DIVER"
       ],
       "releaseDate": "2017-07-12"
     },
@@ -1590,7 +1594,8 @@
       "roles": [
         "FIGHTER",
         "SKIRMISHER",
-        "TANK"
+        "TANK",
+        "DIVER"
       ],
       "releaseDate": "2016-08-10"
     },
@@ -1946,7 +1951,8 @@
       "roles": [
         "ARTILLERY",
         "MAGE",
-        "SUPPORT"
+        "SUPPORT",
+        "BURST"
       ],
       "releaseDate": "2025-01-23"
     },
@@ -2229,7 +2235,8 @@
       "attackType": "MELEE",
       "roles": [
         "ASSASSIN",
-        "FIGHTER"
+        "FIGHTER",
+        "DIVER"
       ],
       "releaseDate": "2011-03-15"
     },
@@ -4004,7 +4011,8 @@
       "roles": [
         "MAGE",
         "SPECIALIST",
-        "SUPPORT"
+        "SUPPORT",
+        "ENCHANTER"
       ],
       "releaseDate": "2009-04-18"
     },

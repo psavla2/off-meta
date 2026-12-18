@@ -232,27 +232,6 @@
       "buildsInto": []
     },
     {
-      "name": "Atma's Reckoning",
-      "id": "663039",
-      "aliases": [],
-      "fame": 6,
-      "goldTotal": 2500,
-      "tags": [
-        "Health",
-        "CriticalStrike",
-        "Lane"
-      ],
-      "stats": [
-        "crit",
-        "health"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
       "name": "Axiom Arc",
       "id": "6696",
       "aliases": [
@@ -632,7 +611,8 @@
         "Health",
         "SpellDamage",
         "CooldownReduction",
-        "MagicPenetration"
+        "MagicPenetration",
+        "AbilityHaste"
       ],
       "stats": [
         "ap",
@@ -1015,26 +995,6 @@
       ]
     },
     {
-      "name": "Cloak of Starry Night",
-      "id": "663059",
-      "aliases": [],
-      "fame": 6,
-      "goldTotal": 2500,
-      "tags": [
-        "Health",
-        "SpellBlock"
-      ],
-      "stats": [
-        "health",
-        "mr"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
       "name": "Cloth Armor",
       "id": "1029",
       "aliases": [],
@@ -1123,7 +1083,8 @@
       "goldTotal": 900,
       "tags": [
         "CooldownReduction",
-        "Boots"
+        "Boots",
+        "AbilityHaste"
       ],
       "stats": [
         "moveSpeed"
@@ -1134,51 +1095,6 @@
       "buildsFrom": [
         "Ionian Boots of Lucidity"
       ],
-      "buildsInto": []
-    },
-    {
-      "name": "Crown of the Shattered Queen",
-      "id": "664644",
-      "aliases": [],
-      "fame": 5,
-      "goldTotal": 2500,
-      "tags": [
-        "Health",
-        "SpellDamage",
-        "Mana",
-        "AbilityHaste"
-      ],
-      "stats": [
-        "ap",
-        "health",
-        "mana"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
-      "name": "Cruelty",
-      "id": "667109",
-      "aliases": [],
-      "fame": 5,
-      "goldTotal": 2500,
-      "tags": [
-        "Armor",
-        "SpellDamage",
-        "MagicResist"
-      ],
-      "stats": [
-        "ap",
-        "armor",
-        "mr"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
       "buildsInto": []
     },
     {
@@ -1378,28 +1294,6 @@
       "buildsInto": []
     },
     {
-      "name": "Demon King's Crown",
-      "id": "663056",
-      "aliases": [],
-      "fame": 6,
-      "goldTotal": 2500,
-      "tags": [
-        "Health",
-        "Armor",
-        "Damage",
-        "AttackSpeed",
-        "SpellDamage",
-        "MagicResist",
-        "AbilityHaste"
-      ],
-      "stats": [],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
       "name": "Diadem of Songs",
       "id": "322530",
       "aliases": [
@@ -1443,51 +1337,6 @@
       "stats": [
         "ad",
         "health"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
-      "name": "Doran's Bow",
-      "id": "1086",
-      "aliases": [],
-      "fame": 3,
-      "goldTotal": 400,
-      "tags": [
-        "Damage",
-        "AttackSpeed",
-        "SpellVamp",
-        "Lane"
-      ],
-      "stats": [
-        "ad",
-        "attackSpeed"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
-      "name": "Doran's Helm",
-      "id": "1120",
-      "aliases": [],
-      "fame": 3,
-      "goldTotal": 450,
-      "tags": [
-        "Health",
-        "SpellBlock",
-        "Armor",
-        "Lane"
-      ],
-      "stats": [
-        "armor",
-        "health",
-        "mr"
       ],
       "isCompleted": true,
       "isBoots": false,
@@ -1952,27 +1801,6 @@
       "buildsInto": []
     },
     {
-      "name": "Flesheater",
-      "id": "667112",
-      "aliases": [],
-      "fame": 6,
-      "goldTotal": 2500,
-      "tags": [
-        "Damage",
-        "SpellDamage",
-        "MagicPenetration",
-        "ArmorPenetration"
-      ],
-      "stats": [
-        "health"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
       "name": "Forbidden Idol",
       "id": "3114",
       "aliases": [],
@@ -2063,52 +1891,6 @@
       "buildsInto": []
     },
     {
-      "name": "Gambler's Blade",
-      "id": "667101",
-      "aliases": [],
-      "fame": 6,
-      "goldTotal": 2500,
-      "tags": [
-        "Damage",
-        "NonbootsMovement",
-        "MagicPenetration",
-        "ArmorPenetration",
-        "AbilityHaste"
-      ],
-      "stats": [
-        "moveSpeed"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
-      "name": "Gargoyle Stoneplate",
-      "id": "663193",
-      "aliases": [],
-      "fame": 5,
-      "goldTotal": 2500,
-      "tags": [
-        "SpellBlock",
-        "Armor",
-        "Active",
-        "CooldownReduction",
-        "AbilityHaste"
-      ],
-      "stats": [
-        "armor",
-        "moveSpeed",
-        "mr"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": true,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
       "name": "Giant's Belt",
       "id": "1011",
       "aliases": [],
@@ -2175,30 +1957,6 @@
       ]
     },
     {
-      "name": "Gluttonous Greaves",
-      "id": "3008",
-      "aliases": [],
-      "fame": 5,
-      "goldTotal": 1100,
-      "tags": [
-        "LifeSteal",
-        "SpellVamp",
-        "Boots"
-      ],
-      "stats": [
-        "moveSpeed"
-      ],
-      "isCompleted": false,
-      "isBoots": true,
-      "hasActive": false,
-      "buildsFrom": [
-        "Boots"
-      ],
-      "buildsInto": [
-        "Immortal Path"
-      ]
-    },
-    {
       "name": "Guardian Angel",
       "id": "3026",
       "aliases": [
@@ -2221,94 +1979,6 @@
         "Steel Sigil",
         "B. F. Sword"
       ],
-      "buildsInto": []
-    },
-    {
-      "name": "Guardian's Blade",
-      "id": "3177",
-      "aliases": [],
-      "fame": 3,
-      "goldTotal": 950,
-      "tags": [
-        "Health",
-        "Damage",
-        "Lane",
-        "AbilityHaste"
-      ],
-      "stats": [
-        "ad",
-        "health"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
-      "name": "Guardian's Hammer",
-      "id": "3184",
-      "aliases": [],
-      "fame": 3,
-      "goldTotal": 950,
-      "tags": [
-        "Health",
-        "Damage",
-        "LifeSteal",
-        "Lane"
-      ],
-      "stats": [
-        "ad",
-        "health",
-        "lifeSteal"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
-      "name": "Guardian's Horn",
-      "id": "2051",
-      "aliases": [],
-      "fame": 3,
-      "goldTotal": 950,
-      "tags": [
-        "Health",
-        "HealthRegen",
-        "Lane"
-      ],
-      "stats": [
-        "health",
-        "healthRegen"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
-      "name": "Guardian's Orb",
-      "id": "3112",
-      "aliases": [],
-      "fame": 3,
-      "goldTotal": 950,
-      "tags": [
-        "Health",
-        "SpellDamage",
-        "ManaRegen",
-        "Lane"
-      ],
-      "stats": [
-        "ap",
-        "health"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
       "buildsInto": []
     },
     {
@@ -2750,28 +2420,6 @@
       "buildsInto": []
     },
     {
-      "name": "Immortal Path",
-      "id": "3168",
-      "aliases": [],
-      "fame": 6,
-      "goldTotal": 1100,
-      "tags": [
-        "LifeSteal",
-        "SpellVamp",
-        "Boots"
-      ],
-      "stats": [
-        "moveSpeed"
-      ],
-      "isCompleted": true,
-      "isBoots": true,
-      "hasActive": false,
-      "buildsFrom": [
-        "Gluttonous Greaves"
-      ],
-      "buildsInto": []
-    },
-    {
       "name": "Immortal Shieldbow",
       "id": "6673",
       "aliases": [
@@ -2859,7 +2507,8 @@
       "goldTotal": 900,
       "tags": [
         "Boots",
-        "CooldownReduction"
+        "CooldownReduction",
+        "AbilityHaste"
       ],
       "stats": [
         "moveSpeed"
@@ -4248,11 +3897,11 @@
       "fame": 3,
       "goldTotal": 2800,
       "tags": [
-        "SpellDamage",
         "ManaRegen",
         "CooldownReduction",
         "AbilityHaste",
-        "Active"
+        "Active",
+        "Health"
       ],
       "stats": [
         "ap",
@@ -4319,7 +3968,8 @@
         "Health",
         "SpellDamage",
         "CooldownReduction",
-        "SpellVamp"
+        "SpellVamp",
+        "AbilityHaste"
       ],
       "stats": [
         "ap",
@@ -4978,7 +4628,6 @@
       "tags": [
         "Damage",
         "AttackSpeed",
-        "SpellDamage",
         "OnHit",
         "NonbootsMovement"
       ],
@@ -5233,26 +4882,6 @@
       "buildsInto": []
     },
     {
-      "name": "Sword of the Divine",
-      "id": "663060",
-      "aliases": [],
-      "fame": 6,
-      "goldTotal": 2500,
-      "tags": [
-        "Damage",
-        "CriticalStrike",
-        "SpellDamage"
-      ],
-      "stats": [
-        "crit"
-      ],
-      "isCompleted": true,
-      "isBoots": false,
-      "hasActive": false,
-      "buildsFrom": [],
-      "buildsInto": []
-    },
-    {
       "name": "Symbiotic Soles",
       "id": "3010",
       "aliases": [
@@ -5336,7 +4965,8 @@
       "tags": [
         "Damage",
         "CooldownReduction",
-        "ArmorPenetration"
+        "ArmorPenetration",
+        "AbilityHaste"
       ],
       "stats": [
         "ad"
@@ -5768,7 +5398,8 @@
       "goldTotal": 3100,
       "tags": [
         "Health",
-        "HealthRegen"
+        "HealthRegen",
+        "NonbootsMovement"
       ],
       "stats": [
         "health"
@@ -6064,7 +5695,8 @@
         "CooldownReduction",
         "OnHit",
         "NonbootsMovement",
-        "Tenacity"
+        "Tenacity",
+        "AbilityHaste"
       ],
       "stats": [
         "attackSpeed",
