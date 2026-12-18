@@ -1233,14 +1233,22 @@
       {
         "canonical": "Star Guardian",
         "aliases": [
-          "star guardians"
+          "star guardians",
+          "pajama guardian",
+          "pajama guardians",
+          "star guardian season 1",
+          "star guardian season 2",
+          "star guardian season 3",
+          "star guardian season 4"
         ],
         "fame": 1
       },
       {
         "canonical": "K/DA",
         "aliases": [
-          "kda"
+          "kda",
+          "k/da all out",
+          "kda all out"
         ],
         "fame": 1
       },
@@ -1250,72 +1258,1141 @@
         "fame": 1
       },
       {
-        "canonical": "Pool Party",
-        "aliases": [],
-        "fame": 2
-      },
-      {
         "canonical": "High Noon",
         "aliases": [],
-        "fame": 2
+        "fame": 1
+      },
+      {
+        "canonical": "Pool Party",
+        "aliases": [],
+        "fame": 1
       },
       {
         "canonical": "Blood Moon",
         "aliases": [],
-        "fame": 2
+        "fame": 1
       },
       {
         "canonical": "Dark Star",
-        "aliases": [],
-        "fame": 3
+        "aliases": [
+          "dark cosmic"
+        ],
+        "fame": 1
       },
       {
-        "canonical": "Arcade",
+        "canonical": "Arcane",
         "aliases": [],
-        "fame": 3
+        "fame": 1
       },
       {
         "canonical": "Coven",
         "aliases": [],
-        "fame": 3
+        "fame": 2
       },
       {
-        "canonical": "Pulsefire",
-        "aliases": [],
-        "fame": 3
+        "canonical": "Arcade",
+        "aliases": [
+          "arcade: heroes",
+          "arcade heroes"
+        ],
+        "fame": 2
       },
       {
         "canonical": "Battle Academia",
         "aliases": [],
-        "fame": 4
+        "fame": 2
+      },
+      {
+        "canonical": "Nightbringer and Dawnbringer",
+        "aliases": [
+          "nightbringer",
+          "dawnbringer",
+          "nightbringer / dawnbringer"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Infernal",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Pulsefire",
+        "aliases": [],
+        "fame": 2
       },
       {
         "canonical": "Cosmic",
         "aliases": [],
-        "fame": 4
+        "fame": 2
       },
       {
         "canonical": "True Damage",
         "aliases": [],
-        "fame": 4
+        "fame": 2
       },
       {
-        "canonical": "Soul Fighter",
-        "aliases": [],
-        "fame": 5
+        "canonical": "Pentakill",
+        "aliases": [
+          "pentakill iii",
+          "pentakill iii: the lost chapter"
+        ],
+        "fame": 2
       },
       {
-        "canonical": "Empyrean",
+        "canonical": "HEARTSTEEL",
+        "aliases": [
+          "heartsteel"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Victorious",
         "aliases": [],
-        "fame": 5
+        "fame": 2
+      },
+      {
+        "canonical": "Hextech",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Odyssey",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Bewitching",
+        "aliases": [],
+        "fame": 2
       },
       {
         "canonical": "Winterblessed",
         "aliases": [],
-        "fame": 5
+        "fame": 2
+      },
+      {
+        "canonical": "Elderwood",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Anima Squad",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Empyrean",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Soul Fighter",
+        "aliases": [],
+        "fame": 2
+      },
+      {
+        "canonical": "Elementalist",
+        "aliases": [
+          "elementalist lux"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "DJ",
+        "aliases": [
+          "dj sona"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Spirit Guard",
+        "aliases": [
+          "spirit guard udyr"
+        ],
+        "fame": 2
+      },
+      {
+        "canonical": "Space Groove",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Dragonmancers",
+        "aliases": [
+          "dragonmancer"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Porcelain",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Arcana",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Fright Night",
+        "aliases": [],
+        "fame": 3
       },
       {
         "canonical": "Inkshadow",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Faerie Court",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Cafe Cuties",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Crime City",
+        "aliases": [
+          "mafia"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Battlecast",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Astronauts",
+        "aliases": [
+          "astronaut"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Bees!",
+        "aliases": [
+          "bees",
+          "bee"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Cats Versus Dogs",
+        "aliases": [
+          "cats vs dogs"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Debonair",
+        "aliases": [
+          "debonair 2.0"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Snowdown Showdown",
+        "aliases": [
+          "snowdown"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Immortal Journey",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Rift Quest",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Lunar Revel: Firecracker",
+        "aliases": [
+          "firecracker"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Lunar Revel",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Lunar Revel: Warring Kingdoms",
+        "aliases": [
+          "warring kingdoms"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Dragon World",
+        "aliases": [
+          "dragon trainer",
+          "dragonslayer"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Battle Queens",
+        "aliases": [
+          "battle queen"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Mythmaker",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Steel Valkyries",
+        "aliases": [
+          "gun goddess"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Death Sworn",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Heavenscale",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Ruined",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Sentinels of Light",
+        "aliases": [
+          "sentinel",
+          "sentinels"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Mecha",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Super Galaxy",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "PsyOps",
+        "aliases": [
+          "psy ops"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Blackfrost",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Snow Day",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Definitely Not",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Dunkmaster",
+        "aliases": [
+          "dunk master"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "World Championship",
+        "aliases": [
+          "worlds",
+          "championship",
+          "world champions"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Winter Wonder",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Arcade: Battle Bosses",
+        "aliases": [
+          "battle boss",
+          "battle bosses"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Risen Legends",
+        "aliases": [
+          "hall of legends",
+          "immortalized legend"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Battle of the God-Kings",
+        "aliases": [
+          "god-king",
+          "god king",
+          "god-kings",
+          "god kings"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Mecha Kingdoms",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Eclipse",
+        "aliases": [
+          "solar eclipse",
+          "lunar eclipse"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Ashen Knights",
+        "aliases": [
+          "ashen knight"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Toy Box",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Shan Hai Scrolls",
+        "aliases": [
+          "shan hai"
+        ],
+        "fame": 3
+      },
+      {
+        "canonical": "Ocean Song",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Snow Moon",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Crystal Rose",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Withered Rose",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Broken Covenant",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Crime City Nightmare",
+        "aliases": [],
+        "fame": 3
+      },
+      {
+        "canonical": "Day Job",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Trick-or-Treat",
+        "aliases": [
+          "trick or treat",
+          "harrowing"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Wonders of the World",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Bilgewater: Burning Tides",
+        "aliases": [
+          "burning tides",
+          "bilgewater"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Heartbreakers",
+        "aliases": [
+          "heartbreaker",
+          "heartseeker",
+          "sweetheart"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Fables",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Silver Age",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Soccer Cup",
+        "aliases": [
+          "football"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Guardian of the Sands",
+        "aliases": [
+          "guardians of the sands"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Prehistoric Hunters",
+        "aliases": [
+          "prehistoric"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Otherroads",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Worldbreaker",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Lunar Beast",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Culinary Masters",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "High Society",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Cops and Robbers",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Omen of the Dark",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Winter Sports",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Sugar Rush",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Spirit Blossom Springs",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Road Warrior",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Medieval",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Forgotten Depths",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Marauder",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Commando",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Bloodstone",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Freljord",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "La Ilusión",
+        "aliases": [
+          "la ilusion"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Storybook",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Chronicle",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Program",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Vandal",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Academy",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Masque of the Black Rose",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Riot",
+        "aliases": [
+          "riot squad"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Conqueror",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Warden",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Arcanists",
+        "aliases": [
+          "arcanist"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Street Demons",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Arctic Ops",
+        "aliases": [
+          "arcticops"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Chosen of the Wolf",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Demonic",
+        "aliases": [
+          "demon"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "PAX",
+        "aliases": [
+          "pax"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Highstakes",
+        "aliases": [
+          "high stakes"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Woad",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Black Rose Group",
+        "aliases": [
+          "black rose"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Headhunter",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Zombies VS Slayers",
+        "aliases": [
+          "zombies vs slayers",
+          "zombie",
+          "zombies",
+          "slayer",
+          "slayers"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Grand Reckoning",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Omega Squad",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Urf the Manatee",
+        "aliases": [
+          "urf"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Heavy Metal",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Mad Scientists",
+        "aliases": [
+          "mad scientist"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "The Laws of Stone",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Traditional",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Petals of Spring",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Arclight",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Surprise Party",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Glacial",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Albion",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Primal Ambush",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Rain Shepherd",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Food Fight",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Phoenixmancers",
+        "aliases": [
+          "phoenixmancer"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Luchador",
+        "aliases": [
+          "el tigre"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Curse of the Void",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Shockblade",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Demacia Vice",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Superfans",
+        "aliases": [
+          "superfan"
+        ],
+        "fame": 4
+      },
+      {
+        "canonical": "Lancer",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Legacy",
+        "aliases": [],
+        "fame": 4
+      },
+      {
+        "canonical": "Goth",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Bilgewater: Curse of the Drowned",
+        "aliases": [
+          "curse of the drowned"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Flora Fatalis",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Collector's Edition",
+        "aliases": [
+          "collectors edition"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Warhounds",
+        "aliases": [
+          "warhound"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Crystalis Motus",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Visions of the Fallen",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Pharaoh",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Heartthrobs and Heartaches",
+        "aliases": [
+          "heartthrob",
+          "heartache"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Dumpling Darlings",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Piltover Customs",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Fatemakers and Fatebreakers",
+        "aliases": [
+          "fatemaker",
+          "fatebreaker"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Monster Tamers",
+        "aliases": [
+          "monster tamer"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Zenith Games",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Eternum",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Galactic",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Rift Hospital",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Three Honors",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Crystalis Indomitus",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Primordian",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Masked Justice",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Aegis Frame",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Soulstealer",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Praetorian",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Cottontail",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Papercraft",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Order of the Lotus",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Dreadnova",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Invaders",
+        "aliases": [
+          "invader"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Death Blossom",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Dreadknights",
+        "aliases": [
+          "dreadknight"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Challenger",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Steel Legion",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Crimson Elite",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Thunder Lord",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Justicar",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Cyber Pop",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Kaiju",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Triumphant",
+        "aliases": [
+          "triumphant ryze"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Fist Bumps and Festivities",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Beta",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Bilgewater: Mercs",
+        "aliases": [
+          "mercs"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Popstar",
+        "aliases": [
+          "popstar ahri"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "The Eternal Aspects",
+        "aliases": [
+          "eternal aspects"
+        ],
+        "fame": 5
+      },
+      {
+        "canonical": "Ruination",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Revenant Reign",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Stargazer",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Modern Mythos",
+        "aliases": [],
+        "fame": 5
+      },
+      {
+        "canonical": "Sunken Shadows",
         "aliases": [],
         "fame": 6
       }

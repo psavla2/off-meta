@@ -1902,6 +1902,292 @@
         "lec",
         "lcs"
       ]
+    },
+    {
+      "name": "Myrwn",
+      "aliases": [
+        "alex pastor villarejo"
+      ],
+      "fame": 4,
+      "country": "es",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Oscarinin",
+      "aliases": [
+        "oscar munoz jimenez"
+      ],
+      "fame": 3,
+      "country": "es",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Canna",
+      "aliases": [
+        "kim chang-dong"
+      ],
+      "fame": 3,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lck",
+        "lec"
+      ]
+    },
+    {
+      "name": "Adam",
+      "aliases": [
+        "adam maana"
+      ],
+      "fame": 3,
+      "country": "fr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Irrelevant",
+      "aliases": [
+        "joel miro scharm"
+      ],
+      "fame": 4,
+      "country": "de",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Photon",
+      "aliases": [
+        "gyeong gyu-tae"
+      ],
+      "fame": 4,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Huni",
+      "aliases": [
+        "heo seung-hoon"
+      ],
+      "fame": 2,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec",
+        "lcs",
+        "lck",
+        "worlds-finalist"
+      ]
+    },
+    {
+      "name": "Cabochard",
+      "aliases": [
+        "lucas simon-meslet"
+      ],
+      "fame": 4,
+      "country": "fr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Darien",
+      "aliases": [
+        "evgeny mazaev"
+      ],
+      "fame": 4,
+      "country": "ru",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Wickd",
+      "aliases": [
+        "mike petersen"
+      ],
+      "fame": 4,
+      "country": "dk",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Finn",
+      "aliases": [
+        "finn wiestal"
+      ],
+      "fame": 4,
+      "country": "se",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Armut",
+      "aliases": [
+        "irfan berk tukek"
+      ],
+      "fame": 4,
+      "country": "tr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec",
+        "lcs"
+      ]
+    },
+    {
+      "name": "Naak Nako",
+      "aliases": [
+        "naaknako"
+      ],
+      "fame": 5,
+      "country": "tr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Lot",
+      "aliases": [
+        "eren yildiz"
+      ],
+      "fame": 5,
+      "country": "tr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Carlsen",
+      "aliases": [
+        "carl ulsted carlsen"
+      ],
+      "fame": 5,
+      "country": "dk",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Evi",
+      "aliases": [
+        "shunsuke murase"
+      ],
+      "fame": 4,
+      "country": "jp",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Expect",
+      "aliases": [
+        "ki dae-han"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Chasy",
+      "aliases": [
+        "kim dong-hyeon"
+      ],
+      "fame": 5,
+      "country": "kr",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Szygenda",
+      "aliases": [
+        "mathias jensen"
+      ],
+      "fame": 5,
+      "country": "dk",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
+    },
+    {
+      "name": "Th3Antonio",
+      "aliases": [
+        "antonio espinosa"
+      ],
+      "fame": 5,
+      "country": "es",
+      "roles": [
+        "top"
+      ],
+      "tags": [
+        "lec"
+      ]
     }
   ]
 }

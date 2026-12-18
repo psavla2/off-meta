@@ -1978,5 +1978,893 @@
   {
     "name": "LaMiaZeaLoT",
     "category": "player"
+  },
+  {
+    "name": "Myrwn",
+    "category": "player"
+  },
+  {
+    "name": "Oscarinin",
+    "category": "player"
+  },
+  {
+    "name": "Canna",
+    "category": "player"
+  },
+  {
+    "name": "Adam",
+    "category": "player"
+  },
+  {
+    "name": "Irrelevant",
+    "category": "player"
+  },
+  {
+    "name": "Photon",
+    "category": "player"
+  },
+  {
+    "name": "Huni",
+    "category": "player"
+  },
+  {
+    "name": "Cabochard",
+    "category": "player"
+  },
+  {
+    "name": "Darien",
+    "category": "player"
+  },
+  {
+    "name": "Wickd",
+    "category": "player"
+  },
+  {
+    "name": "Finn",
+    "category": "player"
+  },
+  {
+    "name": "Armut",
+    "category": "player"
+  },
+  {
+    "name": "Naak Nako",
+    "category": "player"
+  },
+  {
+    "name": "Lot",
+    "category": "player"
+  },
+  {
+    "name": "Carlsen",
+    "category": "player"
+  },
+  {
+    "name": "Evi",
+    "category": "player"
+  },
+  {
+    "name": "Expect",
+    "category": "player"
+  },
+  {
+    "name": "Chasy",
+    "category": "player"
+  },
+  {
+    "name": "Szygenda",
+    "category": "player"
+  },
+  {
+    "name": "Th3Antonio",
+    "category": "player"
+  },
+  {
+    "name": "PROJECT",
+    "category": "skinline"
+  },
+  {
+    "name": "Star Guardian",
+    "category": "skinline"
+  },
+  {
+    "name": "K/DA",
+    "category": "skinline"
+  },
+  {
+    "name": "Spirit Blossom",
+    "category": "skinline"
+  },
+  {
+    "name": "High Noon",
+    "category": "skinline"
+  },
+  {
+    "name": "Pool Party",
+    "category": "skinline"
+  },
+  {
+    "name": "Blood Moon",
+    "category": "skinline"
+  },
+  {
+    "name": "Dark Star",
+    "category": "skinline"
+  },
+  {
+    "name": "Arcane",
+    "category": "skinline"
+  },
+  {
+    "name": "Coven",
+    "category": "skinline"
+  },
+  {
+    "name": "Arcade",
+    "category": "skinline"
+  },
+  {
+    "name": "Battle Academia",
+    "category": "skinline"
+  },
+  {
+    "name": "Nightbringer and Dawnbringer",
+    "category": "skinline"
+  },
+  {
+    "name": "Infernal",
+    "category": "skinline"
+  },
+  {
+    "name": "Pulsefire",
+    "category": "skinline"
+  },
+  {
+    "name": "Cosmic",
+    "category": "skinline"
+  },
+  {
+    "name": "True Damage",
+    "category": "skinline"
+  },
+  {
+    "name": "Pentakill",
+    "category": "skinline"
+  },
+  {
+    "name": "HEARTSTEEL",
+    "category": "skinline"
+  },
+  {
+    "name": "Victorious",
+    "category": "skinline"
+  },
+  {
+    "name": "Hextech",
+    "category": "skinline"
+  },
+  {
+    "name": "Odyssey",
+    "category": "skinline"
+  },
+  {
+    "name": "Bewitching",
+    "category": "skinline"
+  },
+  {
+    "name": "Winterblessed",
+    "category": "skinline"
+  },
+  {
+    "name": "Elderwood",
+    "category": "skinline"
+  },
+  {
+    "name": "Anima Squad",
+    "category": "skinline"
+  },
+  {
+    "name": "Empyrean",
+    "category": "skinline"
+  },
+  {
+    "name": "Soul Fighter",
+    "category": "skinline"
+  },
+  {
+    "name": "Elementalist",
+    "category": "skinline"
+  },
+  {
+    "name": "DJ",
+    "category": "skinline"
+  },
+  {
+    "name": "Spirit Guard",
+    "category": "skinline"
+  },
+  {
+    "name": "Space Groove",
+    "category": "skinline"
+  },
+  {
+    "name": "Dragonmancers",
+    "category": "skinline"
+  },
+  {
+    "name": "Porcelain",
+    "category": "skinline"
+  },
+  {
+    "name": "Arcana",
+    "category": "skinline"
+  },
+  {
+    "name": "Fright Night",
+    "category": "skinline"
+  },
+  {
+    "name": "Inkshadow",
+    "category": "skinline"
+  },
+  {
+    "name": "Faerie Court",
+    "category": "skinline"
+  },
+  {
+    "name": "Cafe Cuties",
+    "category": "skinline"
+  },
+  {
+    "name": "Crime City",
+    "category": "skinline"
+  },
+  {
+    "name": "Battlecast",
+    "category": "skinline"
+  },
+  {
+    "name": "Astronauts",
+    "category": "skinline"
+  },
+  {
+    "name": "Bees!",
+    "category": "skinline"
+  },
+  {
+    "name": "Cats Versus Dogs",
+    "category": "skinline"
+  },
+  {
+    "name": "Debonair",
+    "category": "skinline"
+  },
+  {
+    "name": "Snowdown Showdown",
+    "category": "skinline"
+  },
+  {
+    "name": "Immortal Journey",
+    "category": "skinline"
+  },
+  {
+    "name": "Rift Quest",
+    "category": "skinline"
+  },
+  {
+    "name": "Lunar Revel: Firecracker",
+    "category": "skinline"
+  },
+  {
+    "name": "Lunar Revel",
+    "category": "skinline"
+  },
+  {
+    "name": "Lunar Revel: Warring Kingdoms",
+    "category": "skinline"
+  },
+  {
+    "name": "Dragon World",
+    "category": "skinline"
+  },
+  {
+    "name": "Battle Queens",
+    "category": "skinline"
+  },
+  {
+    "name": "Mythmaker",
+    "category": "skinline"
+  },
+  {
+    "name": "Steel Valkyries",
+    "category": "skinline"
+  },
+  {
+    "name": "Death Sworn",
+    "category": "skinline"
+  },
+  {
+    "name": "Heavenscale",
+    "category": "skinline"
+  },
+  {
+    "name": "Ruined",
+    "category": "skinline"
+  },
+  {
+    "name": "Sentinels of Light",
+    "category": "skinline"
+  },
+  {
+    "name": "Mecha",
+    "category": "skinline"
+  },
+  {
+    "name": "Super Galaxy",
+    "category": "skinline"
+  },
+  {
+    "name": "PsyOps",
+    "category": "skinline"
+  },
+  {
+    "name": "Blackfrost",
+    "category": "skinline"
+  },
+  {
+    "name": "Snow Day",
+    "category": "skinline"
+  },
+  {
+    "name": "Definitely Not",
+    "category": "skinline"
+  },
+  {
+    "name": "Dunkmaster",
+    "category": "skinline"
+  },
+  {
+    "name": "World Championship",
+    "category": "skinline"
+  },
+  {
+    "name": "Winter Wonder",
+    "category": "skinline"
+  },
+  {
+    "name": "Arcade: Battle Bosses",
+    "category": "skinline"
+  },
+  {
+    "name": "Risen Legends",
+    "category": "skinline"
+  },
+  {
+    "name": "Battle of the God-Kings",
+    "category": "skinline"
+  },
+  {
+    "name": "Mecha Kingdoms",
+    "category": "skinline"
+  },
+  {
+    "name": "Eclipse",
+    "category": "skinline"
+  },
+  {
+    "name": "Ashen Knights",
+    "category": "skinline"
+  },
+  {
+    "name": "Toy Box",
+    "category": "skinline"
+  },
+  {
+    "name": "Shan Hai Scrolls",
+    "category": "skinline"
+  },
+  {
+    "name": "Ocean Song",
+    "category": "skinline"
+  },
+  {
+    "name": "Snow Moon",
+    "category": "skinline"
+  },
+  {
+    "name": "Crystal Rose",
+    "category": "skinline"
+  },
+  {
+    "name": "Withered Rose",
+    "category": "skinline"
+  },
+  {
+    "name": "Broken Covenant",
+    "category": "skinline"
+  },
+  {
+    "name": "Crime City Nightmare",
+    "category": "skinline"
+  },
+  {
+    "name": "Day Job",
+    "category": "skinline"
+  },
+  {
+    "name": "Trick-or-Treat",
+    "category": "skinline"
+  },
+  {
+    "name": "Wonders of the World",
+    "category": "skinline"
+  },
+  {
+    "name": "Bilgewater: Burning Tides",
+    "category": "skinline"
+  },
+  {
+    "name": "Heartbreakers",
+    "category": "skinline"
+  },
+  {
+    "name": "Fables",
+    "category": "skinline"
+  },
+  {
+    "name": "Silver Age",
+    "category": "skinline"
+  },
+  {
+    "name": "Soccer Cup",
+    "category": "skinline"
+  },
+  {
+    "name": "Guardian of the Sands",
+    "category": "skinline"
+  },
+  {
+    "name": "Prehistoric Hunters",
+    "category": "skinline"
+  },
+  {
+    "name": "Otherroads",
+    "category": "skinline"
+  },
+  {
+    "name": "Worldbreaker",
+    "category": "skinline"
+  },
+  {
+    "name": "Lunar Beast",
+    "category": "skinline"
+  },
+  {
+    "name": "Culinary Masters",
+    "category": "skinline"
+  },
+  {
+    "name": "High Society",
+    "category": "skinline"
+  },
+  {
+    "name": "Cops and Robbers",
+    "category": "skinline"
+  },
+  {
+    "name": "Omen of the Dark",
+    "category": "skinline"
+  },
+  {
+    "name": "Winter Sports",
+    "category": "skinline"
+  },
+  {
+    "name": "Sugar Rush",
+    "category": "skinline"
+  },
+  {
+    "name": "Spirit Blossom Springs",
+    "category": "skinline"
+  },
+  {
+    "name": "Road Warrior",
+    "category": "skinline"
+  },
+  {
+    "name": "Medieval",
+    "category": "skinline"
+  },
+  {
+    "name": "Forgotten Depths",
+    "category": "skinline"
+  },
+  {
+    "name": "Marauder",
+    "category": "skinline"
+  },
+  {
+    "name": "Commando",
+    "category": "skinline"
+  },
+  {
+    "name": "Bloodstone",
+    "category": "skinline"
+  },
+  {
+    "name": "Freljord",
+    "category": "skinline"
+  },
+  {
+    "name": "La Ilusión",
+    "category": "skinline"
+  },
+  {
+    "name": "Storybook",
+    "category": "skinline"
+  },
+  {
+    "name": "Chronicle",
+    "category": "skinline"
+  },
+  {
+    "name": "Program",
+    "category": "skinline"
+  },
+  {
+    "name": "Vandal",
+    "category": "skinline"
+  },
+  {
+    "name": "Academy",
+    "category": "skinline"
+  },
+  {
+    "name": "Masque of the Black Rose",
+    "category": "skinline"
+  },
+  {
+    "name": "Riot",
+    "category": "skinline"
+  },
+  {
+    "name": "Conqueror",
+    "category": "skinline"
+  },
+  {
+    "name": "Warden",
+    "category": "skinline"
+  },
+  {
+    "name": "Arcanists",
+    "category": "skinline"
+  },
+  {
+    "name": "Street Demons",
+    "category": "skinline"
+  },
+  {
+    "name": "Arctic Ops",
+    "category": "skinline"
+  },
+  {
+    "name": "Chosen of the Wolf",
+    "category": "skinline"
+  },
+  {
+    "name": "Demonic",
+    "category": "skinline"
+  },
+  {
+    "name": "PAX",
+    "category": "skinline"
+  },
+  {
+    "name": "Highstakes",
+    "category": "skinline"
+  },
+  {
+    "name": "Woad",
+    "category": "skinline"
+  },
+  {
+    "name": "Black Rose Group",
+    "category": "skinline"
+  },
+  {
+    "name": "Headhunter",
+    "category": "skinline"
+  },
+  {
+    "name": "Zombies VS Slayers",
+    "category": "skinline"
+  },
+  {
+    "name": "Grand Reckoning",
+    "category": "skinline"
+  },
+  {
+    "name": "Omega Squad",
+    "category": "skinline"
+  },
+  {
+    "name": "Urf the Manatee",
+    "category": "skinline"
+  },
+  {
+    "name": "Heavy Metal",
+    "category": "skinline"
+  },
+  {
+    "name": "Mad Scientists",
+    "category": "skinline"
+  },
+  {
+    "name": "The Laws of Stone",
+    "category": "skinline"
+  },
+  {
+    "name": "Traditional",
+    "category": "skinline"
+  },
+  {
+    "name": "Petals of Spring",
+    "category": "skinline"
+  },
+  {
+    "name": "Arclight",
+    "category": "skinline"
+  },
+  {
+    "name": "Surprise Party",
+    "category": "skinline"
+  },
+  {
+    "name": "Glacial",
+    "category": "skinline"
+  },
+  {
+    "name": "Albion",
+    "category": "skinline"
+  },
+  {
+    "name": "Primal Ambush",
+    "category": "skinline"
+  },
+  {
+    "name": "Rain Shepherd",
+    "category": "skinline"
+  },
+  {
+    "name": "Food Fight",
+    "category": "skinline"
+  },
+  {
+    "name": "Phoenixmancers",
+    "category": "skinline"
+  },
+  {
+    "name": "Luchador",
+    "category": "skinline"
+  },
+  {
+    "name": "Curse of the Void",
+    "category": "skinline"
+  },
+  {
+    "name": "Shockblade",
+    "category": "skinline"
+  },
+  {
+    "name": "Demacia Vice",
+    "category": "skinline"
+  },
+  {
+    "name": "Superfans",
+    "category": "skinline"
+  },
+  {
+    "name": "Lancer",
+    "category": "skinline"
+  },
+  {
+    "name": "Legacy",
+    "category": "skinline"
+  },
+  {
+    "name": "Goth",
+    "category": "skinline"
+  },
+  {
+    "name": "Bilgewater: Curse of the Drowned",
+    "category": "skinline"
+  },
+  {
+    "name": "Flora Fatalis",
+    "category": "skinline"
+  },
+  {
+    "name": "Collector's Edition",
+    "category": "skinline"
+  },
+  {
+    "name": "Warhounds",
+    "category": "skinline"
+  },
+  {
+    "name": "Crystalis Motus",
+    "category": "skinline"
+  },
+  {
+    "name": "Visions of the Fallen",
+    "category": "skinline"
+  },
+  {
+    "name": "Pharaoh",
+    "category": "skinline"
+  },
+  {
+    "name": "Heartthrobs and Heartaches",
+    "category": "skinline"
+  },
+  {
+    "name": "Dumpling Darlings",
+    "category": "skinline"
+  },
+  {
+    "name": "Piltover Customs",
+    "category": "skinline"
+  },
+  {
+    "name": "Fatemakers and Fatebreakers",
+    "category": "skinline"
+  },
+  {
+    "name": "Monster Tamers",
+    "category": "skinline"
+  },
+  {
+    "name": "Zenith Games",
+    "category": "skinline"
+  },
+  {
+    "name": "Eternum",
+    "category": "skinline"
+  },
+  {
+    "name": "Galactic",
+    "category": "skinline"
+  },
+  {
+    "name": "Rift Hospital",
+    "category": "skinline"
+  },
+  {
+    "name": "Three Honors",
+    "category": "skinline"
+  },
+  {
+    "name": "Crystalis Indomitus",
+    "category": "skinline"
+  },
+  {
+    "name": "Primordian",
+    "category": "skinline"
+  },
+  {
+    "name": "Masked Justice",
+    "category": "skinline"
+  },
+  {
+    "name": "Aegis Frame",
+    "category": "skinline"
+  },
+  {
+    "name": "Soulstealer",
+    "category": "skinline"
+  },
+  {
+    "name": "Praetorian",
+    "category": "skinline"
+  },
+  {
+    "name": "Cottontail",
+    "category": "skinline"
+  },
+  {
+    "name": "Papercraft",
+    "category": "skinline"
+  },
+  {
+    "name": "Order of the Lotus",
+    "category": "skinline"
+  },
+  {
+    "name": "Dreadnova",
+    "category": "skinline"
+  },
+  {
+    "name": "Invaders",
+    "category": "skinline"
+  },
+  {
+    "name": "Death Blossom",
+    "category": "skinline"
+  },
+  {
+    "name": "Dreadknights",
+    "category": "skinline"
+  },
+  {
+    "name": "Challenger",
+    "category": "skinline"
+  },
+  {
+    "name": "Steel Legion",
+    "category": "skinline"
+  },
+  {
+    "name": "Crimson Elite",
+    "category": "skinline"
+  },
+  {
+    "name": "Thunder Lord",
+    "category": "skinline"
+  },
+  {
+    "name": "Justicar",
+    "category": "skinline"
+  },
+  {
+    "name": "Cyber Pop",
+    "category": "skinline"
+  },
+  {
+    "name": "Kaiju",
+    "category": "skinline"
+  },
+  {
+    "name": "Triumphant",
+    "category": "skinline"
+  },
+  {
+    "name": "Fist Bumps and Festivities",
+    "category": "skinline"
+  },
+  {
+    "name": "Beta",
+    "category": "skinline"
+  },
+  {
+    "name": "Bilgewater: Mercs",
+    "category": "skinline"
+  },
+  {
+    "name": "Popstar",
+    "category": "skinline"
+  },
+  {
+    "name": "The Eternal Aspects",
+    "category": "skinline"
+  },
+  {
+    "name": "Ruination",
+    "category": "skinline"
+  },
+  {
+    "name": "Revenant Reign",
+    "category": "skinline"
+  },
+  {
+    "name": "Stargazer",
+    "category": "skinline"
+  },
+  {
+    "name": "Modern Mythos",
+    "category": "skinline"
+  },
+  {
+    "name": "Sunken Shadows",
+    "category": "skinline"
   }
 ]
